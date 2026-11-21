@@ -57,7 +57,13 @@ We explain that Tesla's system would work because empty space, called the crude 
 - The crude aether is now called vacuum or empty space. 
 - The energy of empty space is now called vacuum energy.
 
-This vacuume energy is translated by virtual photons which then facilitates electromagnetism by drilling or corkscrewing into electrons which then makes those electrons spin.
+This vacuum energy is translated by **striated particles**, which are now called virtual photons. These facilitates electromagnetism by drilling or corkscrewing into electrons which then makes those electrons spin.
+
+![](/graphics/d/magnet.jpg)
+
+
+{{< i s="/graphics/physics/corkscrew.jpg" a="Corkscrew" c="The corkscrew motion of striated particles are now called the orbital angular momentum of light" >}}
+
 
 The big problem is that Eintein's Theory only accepts visible energy as light or matter. These then move independently sequentially across empty space. 
 
