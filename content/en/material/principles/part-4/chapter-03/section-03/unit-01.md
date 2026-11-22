@@ -3,7 +3,7 @@ heading: "Unit 1"
 title: "Intra-aetherspace"
 date: 2025-09-10
 image: /photos/physics/neutronstar.jpg
-description: "Intramolecular Forces."
+description: "We call Intramolecular Forces as Intra-aetherspace"
 writer:
   name: Juan
   url: https://www.linkedin.com/in/jundalisay/
@@ -24,7 +24,29 @@ Lower | Metallic | Gives Metals their characteristics
 
 ## Atomic Gravity instead of Electronegativity
 
-Atomic gravity is from the virtual space particles that pushes lesser atomic masses towards larger ones. 
+Physics sources the attraction of gravity and magnetism from "fields" such as:
+- gravitational field
+- magnetic field
+
+In Descartes' Physics both are from space particles called the 2nd Element which we call mor3, called vayu in Hindu Physics, and chi in Taoist Physics.
+
+Because Physics does not give importance to empty space, they instead source the attraction of atoms to the electrons which are visible in detectors. This leads to the concept of Electronegativity.
+
+But since we source the attraction from space, we assign it to the atomic space which we call the aetherspace som1, called 3rd Element by Descartes. 
+
+So we can call the attraction of atoms as atomic gravity just like the attraction of masses is gravity. 
+
+The main difference between gravity and atomic gravity is that:
+- gravity is based on material density (3rd element vs 2nd element)
+- atomic gravity is based on geometry
+
+This is because atomic space is just atomic space without empty space. And so the differences are from the different shapes of the atomic space with other atomic spaces. 
+
+Certain atoms have special shapes which give them special properties. Special shapes are most obvious in isotopes which have different neutrons which then change the shape of the overall atomic space. 
+
+
+
+ <!-- is from the virtual space particles that pushes lesser atomic masses towards larger ones.  -->
 
 
 

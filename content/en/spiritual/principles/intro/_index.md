@@ -4,5 +4,6 @@ description: "Spiritual Superphysics is the branch of Superphysics that deals wi
 c: "steelblue"
 weight: 3
 image: "/graphics/spirit.jpg"
+youtube: a_KOTP7pVYA
 ---
 

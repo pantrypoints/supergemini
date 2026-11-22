@@ -58,3 +58,12 @@ The smallness of the UAP drones means that it is likely unmanned.
 Cartesian Physics predicts that it would have fewer features than a manned model. It won't be able to zip around like the tic tac model because hypersonic and faster-than-light travel requires the aether, which needs a living detector, i.e. the living pilot is the one instructing the UFO to go hypersonic. 
 
 What likely happens is that the drones disappear and then fly back to a bigger ship which is capable of hypersonic travel
+
+
+
+### Update Nov 2026: Proof
+
+The video of the humanoid UFO traveling below hypersonic speed strengthens our assertions.
+
+{{< youtube S27zczNIzyM >}}
+

@@ -7,6 +7,8 @@ weight: 6
 image: /photos/physics/lightning.jpg
 description: "Electricity is the main substance of radiance"
 icon: "Juan"
+youtube: FVl6p0I0wkI
+tags: ['static electricity']
 writer:
   name: Juan
   url: https://www.linkedin.com/in/jundalisay/

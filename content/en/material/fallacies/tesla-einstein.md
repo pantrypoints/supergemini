@@ -59,8 +59,7 @@ We explain that Tesla's system would work because empty space, called the crude 
 
 This vacuum energy is translated by **striated particles**, which are now called virtual photons. These facilitates electromagnetism by drilling or corkscrewing into electrons which then makes those electrons spin.
 
-![](/graphics/d/magnet.jpg)
-
+{{< i s="/graphics/d/magnet.jpg" a="Descartes Corkscrew" >}}
 
 {{< i s="/graphics/physics/corkscrew.jpg" a="Corkscrew" c="The corkscrew motion of striated particles are now called the orbital angular momentum of light" >}}
 
@@ -138,6 +137,9 @@ Tesla only knew the 1st Element and had some vague idea of the 2nd Element.
 
 Our generation has a huge advantage over Einstein and Tesla because we not only have the internet, but also have AI. So there's no *intellectual* excuse to not know the properties of the aether.
 
+
+### The Real Problem or Obstacle to the Solution
+
 The real problem of today is the high cost of making experiments and of the many preoccupations of modern life.
 
 This is because experiments with the aether take a long time (since the aether is just above spacetime). But the quick modern life forces people to get instant results, since time has become more precious due to the increased opportunity cost of having many possible things to do. 
@@ -146,10 +148,19 @@ If there are no results after a day or two, then modern humans think it's a wast
 
 But this social pressure from time, as opportunity cost, is really a result of the economic system enshrining money which is static in Nature.
 
-This is why our first focus is developing and pushing for a moneyless system to say to the pressure of opportunity cost: "back off!"
+This is why our first focus, even before making experiments, is to develop and push for a moneyless system to counteract that static pressure of opportunity cost.
+
+This also gives provides a safety net to all those with science careers who want to jump ship and abandon the 3rd density science of Newton and Einstein for the 4th Density science of Descartes and Asia (Hinduism, Buddhism, Taoism). 
+- Right now they hesitate going against Physics because they will lose their jobs and money-revenue which they need to buy food or pay rent to maintain their physical existence.
+- This is also our solution to the people losing their jobs to AI and is why we are pushing for AI so people will lose jobs and try out our system eventually out of desperation.
+- This is because the key trait of the negative force and ego is self-preservation, which is the opposite of the selflessness of the positive force.
 
 The ancients did not use money so pervasively as we do now. This is why the Biblical Jews were able to waste 7 days blowing trumpets around Jericho to increase the gravity of the walls so they would collapse by the 7th day. 
 - If they were modern humans, they would probably quit by the 3rd day after seeing no results!
+
+So Supereconomics naturally comes first before Material Superphysics.
+
+
 
 <!-- is merely a test of equipment. 
 

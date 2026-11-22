@@ -5,6 +5,8 @@ date: 2024-12-28
 weight: 6
 image: /photos/meta/chakras.jpg
 description: ""
+tags: ['densities']
+youtube: cerRNeH561Y
 writer:
   name: Juan
   url: https://www.linkedin.com/in/jundalisay/
@@ -36,5 +38,3 @@ More importantly, these dimensions and densities give the soul a direction in li
 <!-- *The desire and formless realms are in the metaphysical domain while the
 form realm is in the physical domain. Desire makes up the 2 Forces which
 will be explained in Chapter 3. -->
-
-

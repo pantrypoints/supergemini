@@ -2,12 +2,14 @@
 heading: Articles 88-
 title: The Various Kinds of Desire
 weight: 26
-description: What is Passion in relation to one subject is always Action in another respect.
+description: ""
+# What is Passion in relation to one subject is always Action in another respect.
 c: "#DE3163"
 writer:
   name: Rene Descartes
   url: https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes
 icon: "Rene Descartes"
+tags: ['desire', 'horror', 'pleasure']
 ---
 
 

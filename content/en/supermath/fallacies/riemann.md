@@ -102,6 +102,19 @@ This is why we regard:
 Both of these are against Nature and so anyone who does them ends up merely wasting time. 
 
 
+
+### Update Nov 2026
+
+Alpöge has [claimed](https://alpo.ge/remark.pdf) that AI has produce a proof of the Riemann Hypothesis. However, as it is not understandable by humans, then it matches our assertion that it can be totally acceptable by those who create the rules for it, like a self-fulfilling prophecy. 
+
+{{< q a="Alpoge" >}}
+I am presenting the world with a complete argument before having mastered a massive neighbourhood around its mathematics
+{{< /q >}}
+
+<!-- https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/ -->
+
+
+
 <!--  ## Why Imaginary Numbers?
 
 "Imaginary" numbers sound scary, but they're just a way to describe **waves and oscillations**.

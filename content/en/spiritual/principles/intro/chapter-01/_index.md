@@ -8,5 +8,6 @@ writer:
   name: Lam
   url: https://www.linkedin.com/in/baolamnguyen/
 icon: "Lam"
+youtube: a_KOTP7pVYA
 weight: 3
 ---

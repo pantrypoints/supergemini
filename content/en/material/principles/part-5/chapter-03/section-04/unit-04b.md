@@ -49,6 +49,7 @@ This knowledge is useful for lobbying to mine the moon. This because the impact 
 
 This is different from the impact that destroyed the planet that now is seen as the asteroid belt. This is because that planet was already hardened and the energy dissipated instead of being absorbed to create new elements.   
 
+In fact, the Sassani assert that aliens have mined the moon and have bases there. The reason why the Americans stopped sending missions to the moon is that they found some alien activity there. 
 
 
 ## Where did Theia Come From?
