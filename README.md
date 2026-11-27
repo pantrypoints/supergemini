@@ -79,6 +79,8 @@ explain how schrodinger equation predicts color for gold and mercury and their s
 
 git remote add origin https://github.com/username/your-repo.git
 
+git remote add origin https://github.com/pantrypoints/quantum.git
+https://github.com/
       
 ## Tech Stack
 

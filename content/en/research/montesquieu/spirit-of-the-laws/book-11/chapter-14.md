@@ -15,15 +15,30 @@ The patricians had engrossed to themselves all public employments. An exorbitant
 
 1. It was regulated that the plebeians might aspire to some magistracies and by degrees they were rendered capable of them all, except that of interrex.
 
-2. The consulate was dissolved into several other magistraciesE280A1: prC3A6tors were created, on whom t he power was conferred of trying private causes; quC3A6stors were nominated for determining th ose of a criminal nature, C3A6diles were established for the civil admi nistration; treasurers were made for the management of the public money; and, in fin e, by the creation of censors, the consuls were divested of that part of th e legislative power which regulates the morals of the citizens, and the tra nsient polity of the different bodies of the state. The chief privileges le ft them were, to preside in the great meetings of the people, to assemble the senate, an d to command the armies.
+2. The consulate was dissolved into several other magistracies: 
+
+- praetors were created, on whom the power was conferred of trying private causes
+- quaestors were nominated for determining those of a criminal nature
+- caediles were established for the civil administration
+- treasurers were made for the management of the public money
+- by the creation of censors, the consuls were divested of that part of the legislative power which regulates the morals of the citizens
+
+The transient polity of the different bodies of the state. The chief privileges le ft them were, to preside in the great meetings of the people, to assemble the senate, and to command the armies.
+
 
 3. The sacred laws appointed tribunes, who had a power of checking the encroachments of the patricians, and prevented not only private, but likewise public, injuries.
 
-4.  the plebeians increased their i nfluence in the general assemblies. The people of Rome were divided in thre e different manners; by centuries, by curiC3A6, and by tribes; and, whene ver they gave their votes, they were convened one of those three ways.
+4. The plebeians increased their i nfluence in the general assemblies.
 
-In the first, the patricians, the leadin g men, the rich, and the senate, which was very near the same thing, had al most the whole authority; in the second they had less, and less still in th e third.
+The people of Rome were divided in three different manners.
 
-The division into centuries was a division rather of estates and fortunes than of persons. The whole people were di stributed into 193 centuries, which had each a single vote. The p atricians and leading men composed the first 98 centuries; and the other 95 consisted of the remainder of the citizens. In this div ision, therefore, the patricians were masters of the suffrages.
+By centuries, by curiae, and by tribes. Whenever they gave their votes, they were convened one of those 3 ways.
+
+In the first, the patricians, the leading men, the rich, and the senate, which was very near the same thing, had al most the whole authority; in the second they had less, and less still in th e third.
+
+The division into centuries was a division rather of estates and fortunes than of persons. The whole people were di stributed into 193 centuries, which had each a single vote. 
+
+The patricians and leading men composed the first 98 centuries; and the other 95 consisted of the remainder of the citizens. In this division, therefore, the patricians were masters of the suffrages.
 
 In the division into curi, the patricians had no t the same advantages: some, however, they had; for it was necessary to con sult the augurs, who were under the direction of the patricians; and no pro posal could be made there to the people unless it had been previously laid  before the senate, and approved of by a senatus consultum. But, in the divi sion into tribes, they had nothing to do either with the augurs or with the decrees of the senate; and the patricians were excluded.
 
@@ -52,4 +67,3 @@ The spectacle of Virginia's death, whom her father immolated to chastity and lib
 No people were so easily moved with publ ic spectacles as the Romans. That of the impurpled body of Lucretia put an  end to the regal government. The debtor, who appeared in the forum covered  with wounds, caused an alteration in the republic. The decemvirs owed their expulsion to the tragedy of Virginia. 
 
 To condemn Manlius, it was necessary to keep the people from seeing the Capitol. Caesar's bloody ga rment flung Rome again into slavery.
-

@@ -26,7 +26,9 @@ This discipline implies a goal. For example, the goal of:
 The goal and vision of Superphysics is a new reality which has freed itself from the shackles of ego, materialism, and the Negative Force.
 
 
-## Employing Humans for Service to the Physical and Biophysical Universe
+## Superphysics: Service to the Galaxy
+
+<!-- Employing Humans for Service to the Physical and Biophysical Universe -->
 
 This creates a transition period for learning the basics of how the universe really works. 
 
@@ -71,7 +73,7 @@ At that point, Superphysics itself will need to be overhauled to explain the nat
 
 
 
-## Supereconomics
+## Supereconomics: Global Moneyless Economic System
 
 Supereconomics is Superphysics applied to Economics and resource allocation. 
 
@@ -89,7 +91,7 @@ It also pushes for:
 
 
 
-## Supersociology 
+## Supersociology: Earth Government
 <!-- Social Superphysics -->
 
 Supersociology is Superphysics applied to Sociology, Politics (Government), and Law (including Criminology)
@@ -110,7 +112,7 @@ It also pushes for:
 <!-- **Coordinated governments instead of self-intereted governments** -->
 
 
-## Material Superphysics
+## Material Superphysics: Advanced Tech
 
 Material Superphysics is Superphysics applied to physical phenomena, including Classical and Quantum Mechanics. 
 
@@ -128,7 +130,9 @@ It also pushes for:
 - Tesla's wireless energy
 
 
-## Bio Superphysics
+## Bio Superphysics: Extended Lifespan
+
+The galaxy is huge. Serving it will require humans to have a longer lifespan. 
 
 Bio Superphysics is Superphysics applied to living things. This includes Biology, Animal Husbandry, Agriculture, Medicine, Environmentalism, and Mental Health.
 
@@ -145,9 +149,9 @@ It also pushes for:
 
  
 
-## Spiritual Superphysics
+## Spiritual Superphysics: Spiritual Advancement
 
-Spiritual Superphysics is Superphysics applied to sprituality. 
+Spiritual Superphysics is Superphysics applied to sprituality. This is the ultimate service to be done by humans. 
 
 {{< i s="/photos/meta/yoga.jpg" a="Yoga" >}}
 
