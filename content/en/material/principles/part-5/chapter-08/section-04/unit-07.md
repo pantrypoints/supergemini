@@ -28,10 +28,10 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( \tau \) | Shear stress at radius \( r \) | \( \text{Pa} \) |
-| \( T \) | Applied torque | \( \text{N} \cdot \text{m} \) |
-| \( r \) | Radial distance from axis | \( \text{m} \) |
-| \( J \) | Polar moment of inertia | \( \text{m}^4 \) |
+| $$ \tau $$ | Shear stress at radius $$ r $$ | $$ \text{Pa} $$ |
+| $$ T $$ | Applied torque | $$ \text{N} \cdot \text{m} $$ |
+| $$ r $$ | Radial distance from axis | $$ \text{m} $$ |
+| $$ J $$ | Polar moment of inertia | $$ \text{m}^4 $$ |
 
 ### Maximum Shear Stress (At Outer Surface)
 
@@ -43,8 +43,8 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( c \) | Outer radius of shaft | \( \text{m} \) |
-| \( \tau_{\text{max}} \) | Maximum shear stress | \( \text{Pa} \) |
+| $$ c $$ | Outer radius of shaft | $$ \text{m} $$ |
+| $$ \tau_{\text{max}} $$ | Maximum shear stress | $$ \text{Pa} $$ |
 
 ### Polar Moment of Inertia (Geometric Resistance)
 
@@ -58,7 +58,7 @@ $$
 J = \frac{\pi}{2} (r_o^4 - r_i^4)
 $$
 
-Where \( r_o \) is outer radius and \( r_i \) is inner radius.
+Where $$ r_o $$ is outer radius and $$ r_i $$ is inner radius.
 
 ### Angle of Twist (Torsional Deformation)
 
@@ -70,10 +70,10 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( \phi \) | Angle of twist | \( \text{rad} \) |
-| \( L \) | Length of shaft | \( \text{m} \) |
-| \( G \) | Shear modulus | \( \text{Pa} \) |
-| \( J \) | Polar moment of inertia | \( \text{m}^4 \) |
+| $$ \phi $$ | Angle of twist | $$ \text{rad} $$ |
+| $$ L $$ | Length of shaft | $$ \text{m} $$ |
+| $$ G $$ | Shear modulus | $$ \text{Pa} $$ |
+| $$ J $$ | Polar moment of inertia | $$ \text{m}^4 $$ |
 
 ### Torsional Strain Energy (Stored Cohesion)
 
@@ -89,9 +89,8 @@ $$
 k_t = \frac{G J}{L}
 $$
 
-Where \( k_t \) is the torsional stiffness. Higher \( k_t \) means greater resistance to angular displacement.
+Where $$ k_t $$ is the torsional stiffness. Higher $$ k_t $$ means greater resistance to angular displacement.
 
----
 
 ## Key Properties of Torsion
 
@@ -103,7 +102,8 @@ Where \( k_t \) is the torsional stiffness. Higher \( k_t \) means greater resis
 | **Shear-dominated** | Internal stresses are primarily shear |
 | **Radius-dependent** | Stress increases linearly with distance from axis |
 | **Length-dependent** | Longer shafts twist more for same torque |
-| **Material-dependent** | \( G \) and \( J \) determine torsional resistance |
+| **Material-dependent** | $$ G $$ and $$ J $$ determine torsional resistance |
+
 
 ### Torsional Failure Modes
 
@@ -119,7 +119,7 @@ $$
 T_{\text{period}} = 2\pi \sqrt{\frac{I}{k_t}}
 $$
 
-Where \( I \) is moment of inertia and \( k_t \) is torsional stiffness. The period depends on rotational inertia and restoring torque.
+Where $$ I $$ is moment of inertia and $$ k_t $$ is torsional stiffness. The period depends on rotational inertia and restoring torque.
 
 ### Wave Propagation (Torsional Waves)
 
@@ -131,11 +131,11 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( v_t \) | Torsional wave velocity | \( \text{m}/\text{s} \) |
-| \( G \) | Shear modulus | \( \text{Pa} \) |
-| \( \rho \) | Density | \( \text{kg}/\text{m}^3 \) |
+| $$ v_t $$ | Torsional wave velocity | $$ \text{m}/\text{s} $$ |
+| $$ G $$ | Shear modulus | $$ \text{Pa} $$ |
+| $$ \rho $$ | Density | $$ \text{kg}/\text{m}^3 $$ |
 
----
+
 
 ## Real-Life Examples
 
@@ -152,14 +152,14 @@ Where:
 | **9. Turbine shaft** | Transmits rotational power under torsional load |
 | **10. DNA supercoiling** | Biological torsion stores energy in twisted strands |
 
----
+
 
 ## Summary
 
 | Question | Answer |
 |---|---|
 | What is torsion? | Rotational deformation from twisting about a longitudinal axis |
-| What law describes it? | **Torsion Formula**: \( \tau = \frac{T r}{J} \); **Angle of Twist**: \( \phi = \frac{T L}{G J} \) |
+| What law describes it? | **Torsion Formula**: $$ \tau = \frac{T r}{J} $$; **Angle of Twist**: $$ \phi = \frac{T L}{G J} $$ |
 | What type of force? | **Macro Cohesion** (rotational, Rule 2 + 4) |
 | What drives it? | Applied torque; angular displacement about axis |
 | Real examples? | Driveshafts, torsion bars, screwdrivers, wringing towels, DNA supercoiling |

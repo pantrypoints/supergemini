@@ -12,9 +12,13 @@ icon: "Juan"
 ---
 
 
-**Elastic Force** is the rotational, restorative force that arises when a material is deformed and attempts to return to its original shape, storing and releasing energy through internal structural reorganization. It is the **Micro Cohesion force** in Superphysics' Solid Relationalities — the rotational, structure-forming action at the microscopic scale between the aetherspace and space.
+**Elastic Force** is the rotational, restorative force that arises when a material is deformed and attempts to return to its original shape, storing and releasing energy through internal structural reorganization. 
 
-Unlike normal force (linear/displacement), elastic force is **rotational and restorative** — atomic bonds stretch and rotate, curling back toward equilibrium when the deforming force is removed.
+It is the **Micro Cohesion force** in Solid Relationalities — the rotational, structure-forming action at the microscopic scale between the aetherspace and space.
+
+- Unlike normal force which is linear or from displacement, elastic force is **rotational and restorative** — atomic bonds stretch and rotate, curling back toward equilibrium when the deforming force is removed. 
+- Unlike van der Waals force which is based on space as a Spatial Relationality, the elastic force is based on the aetherspace or atomic space as a Material Relationality. 
+
 
 ## The Equation: Elasticity Fundamentals
 
@@ -31,7 +35,7 @@ Where:
 | F | Elastic restoring force | $$ \text{N} $$ |
 | k | Spring constant (stiffness) | $$ \text{N}/\text{m} $$ |
 | x | Displacement from equilibrium | $$ \text{m} $$ |
-| \( - \) | Negative sign = force opposes displacement | — |
+| - | Negative sign = force opposes displacement | — |
 
 ### Elastic Potential Energy (Stored Cohesion)
 
@@ -65,9 +69,9 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( \tau \) | Shear stress | \( \text{Pa} \) |
-| \( G \) | Shear modulus | \( \text{Pa} \) |
-| \( \gamma \) | Shear strain | dimensionless |
+| $$ \tau $$ | Shear stress | $$ \text{Pa} $$ |
+| $$ G $$ | Shear modulus | $$ \text{Pa} $$ |
+| $$ \gamma $$ | Shear strain | dimensionless |
 
 ### Bulk Modulus (Volumetric Elasticity)
 
@@ -79,9 +83,9 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( B \) | Bulk modulus | \( \text{Pa} \) |
-| \( \Delta P \) | Pressure change | \( \text{Pa} \) |
-| \( \frac{\Delta V}{V_0} \) | Volumetric strain | dimensionless |
+| B | Bulk modulus | $$ \text{Pa} $$ |
+| $$ \Delta P $$ | Pressure change | $$ \text{Pa} $$ |
+| $$ \frac{\Delta V}{V_0} $$ | Volumetric strain | dimensionless |
 
 ### Poisson's Ratio (Lateral Coupling)
 
@@ -89,9 +93,8 @@ $$
 \nu = -\frac{\varepsilon_{\text{lat}}}{\varepsilon_{\text{axial}}}
 $$
 
-Where \( \nu \) is Poisson's ratio. Elastic deformation in one direction couples to rotation in perpendicular directions.
+Where $$ \nu $$ is Poisson's ratio. Elastic deformation in one direction couples to rotation in perpendicular directions.
 
----
 
 ## Key Properties of Elastic Force
 
@@ -102,8 +105,8 @@ Where \( \nu \) is Poisson's ratio. Elastic deformation in one direction couples
 | **Reversible** | Returns to original shape when force removed |
 | **Energy-storing** | Stores potential energy in deformed bonds |
 | **Linear** | Proportional to displacement (Hookean regime) |
-| **Material-dependent** | \( E \), \( G \), \( B \) vary widely across materials |
-| **Temperature-dependent** | Higher \( T \) → lower modulus (generally) |
+| **Material-dependent** | E, G, B vary widely across materials |
+| **Temperature-dependent** | Higher T → lower modulus (generally) |
 
 ### Elastic Limit (Yield Point)
 
@@ -123,9 +126,9 @@ $$
 \sigma(t) = \int_0^t E(t - \tau) \dot{\varepsilon}(\tau) \, d\tau
 $$
 
-Where \( E(t) \) is the relaxation modulus. Materials like polymers exhibit both elastic and viscous behavior.
+Where $$ E(t) $$ is the relaxation modulus. Materials like polymers exhibit both elastic and viscous behavior.
 
----
+
 
 ## Real-Life Examples
 
@@ -142,14 +145,13 @@ Where \( E(t) \) is the relaxation modulus. Materials like polymers exhibit both
 | **9. Spider silk** | Elastic protein fibers absorb prey impact energy |
 | **10. Atomic force microscopy** | Cantilever elasticity measures nanoscale forces |
 
----
 
 ## Summary
 
 | Question | Answer |
 |---|---|
 | What is elastic force? | Rotational restorative force returning deformed material to equilibrium |
-| What law describes it? | **Hooke's Law**: \( F = -kx \); **Stress–Strain**: \( \sigma = E \varepsilon \) |
+| What law describes it? | **Hooke's Law**: $$ F = -kx $$; **Stress–Strain**: $$ \sigma = E \varepsilon $$ |
 | What type of force? | **Micro Cohesion** (rotational, Rule 2 + 4) |
 | What drives it? | Atomic bond stretching and rotation; energy minimization |
 | Real examples? | Springs, rubber bands, trampolines, bows, bouncing balls |
@@ -158,3 +160,4 @@ Where \( E(t) \) is the relaxation modulus. Materials like polymers exhibit both
 
 
 **Bottom line:** Elastic force is the **rotational, restorative recoil** of atomic bonds returning to equilibrium — the Micro Cohesion force that pairs with normal force's linear perpendicular push in Superphysics' Solid Relationalities.
+

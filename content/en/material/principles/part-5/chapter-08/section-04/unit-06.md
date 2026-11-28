@@ -12,7 +12,11 @@ icon: "Juan"
 ---
 
 
-**Torque** is the rotational force that causes an object to twist or rotate about an axis, arising from a force applied at a distance from that axis. It is the **Macro Cohesion force** in Superphysics' Solid Relationalities — the large-scale, structure-forming action at the boundary between the aetherspace and space.
+**Torque** is a rotational force that causes an object to rotate around an axis, from the linear force applied at a distance from that axis.
+
+It is the **Macro Cohesion force** in Superphysics' Solid Relationalities — the large-scale, structure-forming action at the boundary between:
+- the aetherspace (atomic space)
+- the aether (empty space)
 
 Unlike friction (linear/displacement), torque is **rotational and twist-inducing** — it curls the material around an axis, creating coherent angular displacement that binds the structure into a torsional configuration.
 
@@ -29,9 +33,9 @@ Where:
 | Symbol | Meaning | Unit |
 |---|---|---|
 | $$ \tau $$ | Torque (moment of force) | $$ \text{N} \cdot \text{m} $$ |
-| \( r \) | Distance from axis to force application | \( \text{m} \) |
-| \( F \) | Applied force | \( \text{N} \) |
-| \( \theta \) | Angle between \( r \) and \( F \) | \( \text{rad} \) or \( \degree \) |
+| r | Distance from axis to force application | m |
+| F | Applied force | N |
+| $$ \theta $$ | Angle between r and F | $$ \text{rad} $$ or $$  \degree $$  |
 
 ### Vector Form (Cross Product)
 
@@ -51,8 +55,8 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( I \) | Moment of inertia | \( \text{kg} \cdot \text{m}^2 \) |
-| \( \alpha \) | Angular acceleration | \( \text{rad}/\text{s}^2 \) |
+| I | Moment of inertia | $$ \text{kg} \cdot \text{m}^2 $$ |
+| $$ \alpha $$ | Angular acceleration | $$ \text{rad}/\text{s}^2 $$ |
 
 ### Torsional Shear Stress (Internal Distribution)
 
@@ -64,9 +68,9 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( T \) | Applied torque | \( \text{N} \cdot \text{m} \) |
-| \( r \) | Radial distance from axis | \( \text{m} \) |
-| \( J \) | Polar moment of inertia | \( \text{m}^4 \) |
+| T | Applied torque | $$ \text{N} \cdot \text{m} $$ |
+| r | Radial distance from axis | $$ \text{m} $$ |
+| J | Polar moment of inertia | $$ \text{m}^4 $$ |
 
 ### Angle of Twist (Torsional Deformation)
 
@@ -78,10 +82,11 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( \phi \) | Angle of twist | \( \text{rad} \) |
-| \( L \) | Length of shaft | \( \text{m} \) |
-| \( G \) | Shear modulus | \( \text{Pa} \) |
-| \( J \) | Polar moment of inertia | \( \text{m}^4 \) |
+| $$ \phi $$ | Angle of twist | $$ \text{rad} $$ |
+| L | Length of shaft | $$ \text{m} $$ |
+| G | Shear modulus | $$ \text{Pa} $$ |
+| J | Polar moment of inertia | $$ \text{m}^4 $$ |
+
 
 ### Torsional Strain Energy (Stored Cohesion)
 
@@ -91,7 +96,6 @@ $$
 
 This energy is stored in the twisted material and released when torque is removed.
 
----
 
 ## Key Properties of Torque
 
@@ -123,9 +127,10 @@ Where:
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| \( P \) | Power | \( \text{W} \) |
-| \( \tau \) | Torque | \( \text{N} \cdot \text{m} \) |
-| \( \omega \) | Angular velocity | \( \text{rad}/\text{s} \) |
+| P | Power | $$ \text{W} $$ |
+| $$ \tau $$ | Torque | $$ \text{N} \cdot \text{m} $$ |
+| $$ \omega $$ | Angular velocity | $$ \text{rad}/\text{s} $$ |
+
 
 ### Torsional Pendulum (Oscillatory Cohesion)
 
@@ -133,9 +138,8 @@ $$
 T = 2\pi \sqrt{\frac{I}{\kappa}}
 $$
 
-Where \( \kappa \) is the torsional spring constant. The period depends on rotational inertia and restoring torque.
+Where $$ \kappa $$ is the torsional spring constant. The period depends on rotational inertia and restoring torque.
 
----
 
 ## Real-Life Examples
 
@@ -152,7 +156,6 @@ Where \( \kappa \) is the torsional spring constant. The period depends on rotat
 | **9. Earth's rotation** | Tidal torque gradually slows Earth's spin |
 | **10. Torque wrench** | Measures precise torque for critical fasteners |
 
----
 
 ## Summary
 
@@ -165,7 +168,6 @@ Where \( \kappa \) is the torsional spring constant. The period depends on rotat
 | Real examples? | Wrenches, steering wheels, drills, bicycle pedals, wind turbines |
 | What's its displacement counterpart? | **Friction** (Macro Displacement) |
 
----
 
 **Bottom line:** Torque is the **rotational, twist-inducing moment** that curls materials around an axis — the Macro Cohesion force that pairs with friction's linear sliding resistance in Superphysics' Solid Relationalities.
 
