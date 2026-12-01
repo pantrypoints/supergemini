@@ -115,7 +115,7 @@ The difference between pain and pleasure is founded on imagination, not on perce
 
 Both of them are just perceptions arising from the body's configurations and motions.
 
-Thus, pain and pleasre are in the same category as colors, sounds, etc.
+Thus, pain and pleasure are in the same category as colors, sounds, etc.
 
 To the senses therefore, all sensory perceptions are the same in the way that they exist.
 

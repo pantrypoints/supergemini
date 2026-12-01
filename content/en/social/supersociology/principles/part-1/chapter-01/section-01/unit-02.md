@@ -1,5 +1,5 @@
 ---
-title: "Social Newtorkism"
+title: "Social Newtorkism or Socianism"
 heading: "Unit 2"
 image: "/photos/social/colony.jpg"
 date: 2021-07-01
@@ -23,13 +23,25 @@ These is similar to how a compound idea is made up of individual ideas.
 
 The unity of these ideas are facilitated by a connection called fellow-feeling or match of vibration since ideas and souls are isolated waves that retain their wave-nature. 
 
-Social Networkism is the principles and dynamics that a society organism has due to its wave-nature. 
+***Social Networkism*** is the principles and dynamics that a society organism has due to its wave-nature. 
 
 This allows societies to be scalable into a universal society even among non-physical entities in 5th density.
 
 {{< q a="Foreigner" c="Sophist, Part 9" >}}
 This is the knowledge of classes which determines where they can have communion with one another and where not.
 {{< /q >}}
+
+
+
+## Socianism
+
+We shorted Social Networkism into ***Socianism*** as an alternative to Socialism which is strangely defined nowadays as the means of production being owned or controlled collectively.
+
+Unlike that defintion which focuses on ownership and production, both of which are materialist ego-based concepts, Socianism focuses on the relationality, links, and unity of the members of society. 
+
+An extreme socianist example is the Gray aliens which have a hive mentality where there is one entity controlling everyone. 
+
+A common socianist example is the Chinese Confucian family which operates under filial piety. This puts the personal selfish-interest under the common interest of the family. 
 
 
 Lateral Type | Metaphysical Organism | Physical Example | Parts | Explanation

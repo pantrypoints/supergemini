@@ -1,5 +1,5 @@
 ---
-heading: Section 1
+heading: Unit 1
 title: "The Law of Social Cycles by Socrates"
 date: 2021-07-21
 # Socio-Political changes are caused by changing wave-cycles of society
