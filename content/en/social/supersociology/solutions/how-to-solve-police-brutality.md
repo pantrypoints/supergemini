@@ -79,8 +79,7 @@ As you can see, defunding the police, either by funding community-based law enfo
 
 The solution is like reinventing the wheel to solve the problem of a tire that goes flat regularly, when the real cause is simply the owner neglecting his duty to maintain the tire pressure at specific intervals.
 
-![Tire being checked](https://sorasystem.sirv.com/photos/tire.jpg)
-
+![Tire being checked](/photos/stuff/tire.jpg)
 
 
 ## Enter the Guardians
@@ -116,3 +115,4 @@ We can verify our solution with the suggestion by the Sassani who suggested that
 
 Instead, they will discern the situation themselves as they are taught of the metaphysics of how life and souls actually work. 
 
+{{< youtube 162p1Th8Y6o >}}

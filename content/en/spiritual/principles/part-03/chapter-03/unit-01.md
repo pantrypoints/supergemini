@@ -1,6 +1,7 @@
 ---
 heading: Unit 1
 title: Buddhism
+c: "indigo"
 description: ""
 image: "/photos/meta/buddhism.jpg"
 ---
