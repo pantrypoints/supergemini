@@ -1,36 +1,51 @@
 ---
-heading: Unit 1
-title: Boddhisatva
+heading: Unit 2
+title: Boddhisatva Mentality as a Quirk of 4th Density
 c: "indigo"
+weight: 5
 description: ""
 date: 2026-11-30
-image: "/photos/meta/buddhism.jpg"
+image: "/photos/meta/buddhist.jpg"
 ---
 
 
 
-BODDHISATVA
-One of my biggest confusions in navigating the Hinduistic and Buddhistic paths is the bodhisattva concept of Buddhism. A bodhisattva is a being that reincarnates repeatedly to serve other physical beings through compassion. In constast, Hindus aim to AVOID reincarnation by achieving moksha. So why would Buddhists aim to become boddhisattva? My old theory was that after an entity reaches moksha or 8th density, he will realize that there's nothing there i.e. it's a Void or Nirguna or quality-less. And so to avoid that boredom of Nothingness, he would want to come back to Existence into the lower densities, 3rd to 7th, with the new knowledge of the mechanics of Existence so that he becomes God on earth. But 6th density Ra explains that one of the main symptoms of 4th density is compassion and wanting to serve others. The Boddhisattva concept is therefore merely a symptom of 4th density mentality, just as greed and the love for money is a symptom of 3rd density, and self-preservation is a symptom of 2nd density. The 4th density Sassani prove this by deferring upgrading themselves imto 5th density (which is the start of non-physicality) simply because they are having fun exploring the physical universe while helping 3rd density beings such as humans. Ra realized that 4th density was a trap when they went to Earth to help the Egpytians by giving them technology, which the Egyptians later used to dominate others. The Sassani solution is to be very selective on who they help. But Ra's solution is to move up and get out of the 4th density trap.
-This also explains why 7th density gurus don't directly help physically. Rather they help by manifesting WITH the phenomena in the dimensional reality, since total multidimensional integration is a symptom of 7th density.
+In Mahayana Buddhism, the bodhisattva is a person or being that takes a vow that reverses the usual logic of spiritual escape.
+
+Rather than striving for liberation from physicality, they postpone it indefinitely, choosing to reincarnate again and again until all sentient beings are liberated first. It is a gesture of breathtaking compassion—and, from certain angles, a **strategic error**.
 
 
+### Ra on Overcompassion
 
-make a short article on boddhisatva and compassion opposing liberation by reincarnating. match it to Ra law of one who said overcompassion is a flaw of 4th density which makes beings want to reincarnate. An example is jesus who went back to 3rd density only to be crucified.
+Ra in the Law of One describes 4th-density beings as those who have opened the heart center and now choose between 2 paths:
+
+1. Service-to-others
+2. Service-to-self
+
+Those who choose service-to-others often have a specific symptom of *overcompassion*. 
+
+It happens when a being is so affected by the suffering of others that it cannot bear to graduate onward may voluntarily return to 3rd density—the density of choice and suffering—to assist.
+
+Ra frames this not as villainy but as a "flaw" or imbalance: compassion unchecked by wisdom, the heart outpacing the mind.
+
+The archetypal example is Jesus. 
+
+Ra says that he was a being in the highest 4th denstiy who chose to downgrade into 3rd density to serve the people, only to be crucified by those very people. 
+
+ <!-- Whether one reads the crucifixion as cosmic sacrifice or historical tragedy, the pattern is unmistakable: a being of high realization re-entering a hostile density out of love, only to be destroyed by the very structures it came to heal. -->
+
+Such a mission might seem noble and plant seeds. But it can also bind the helper to the wheel of rebirth and expose them to unnecessary harm.
 
 
+### The Sassani Have It Too
 
-Thanks for writing. May I know your age and country?
+The Sassani also have this 4th density quirk -- they delay upgrading to 5th density because they are having fun helping being in 3rd and 4th densities. 
 
-There are 2 general ways to awaken kundalini: esoteric and exoteric.
+<!-- The bodhisattva ideal and Ra's "wanderer" mythology thus share a tension: is it nobler to stay and suffer with others, or to complete one's own liberation and serve from a freer vantage?  -->
 
-Esoteric is finding a guru then following that guru. This is common in Indian groups like Sivananda, Swami Rama, Ananda Marga, Yoga, etc. 
+Ra's solution is to choose wisdom over compassion so that beings can evolve into the upper densities such as 5th density faster. 
 
-Exoteric is doing common rituals like in Buddhism or Hindu chanting. 
 
-We combine both. We use yoga
+<!--   does not condemn overcompassion—it is a stage, not a sin—but suggests that wisdom must temper love, lest the helper drown alongside the helped.
 
-This is common in Indian groups like Sivananda, Swami Rama, Ananda Marga, etc. 
-
-I have a deep interest in exploring the true meaning of life, and currently I'm exploring along the path of yoga and awakening Kundalini...
-
-https://www.facebook.com/groups/170489683622197/
+The bodhisattva's vow remains beautiful. But beauty, as Ra might note, is not the same as balance.  -->
