@@ -1,6 +1,6 @@
 ---
 title: "Billy Meier Contact Reports"
-image: /photos/people/meier.jpg
+image: /photos/people/semjase.jpg
 description: ""
 c: "indigo"
 ---
