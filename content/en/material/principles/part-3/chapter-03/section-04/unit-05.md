@@ -11,6 +11,34 @@ icon: "Juan"
 ---
 
 
+Magnetism happens when channels are formed in matter (3rd Element) or electrons (1st Element).
+
+All channels have an entrance and exit. 
+
+This is why all magnets have 2 poles and why there monopoles do not exist. 
+
+The channels are filled by striated particles now called virtual photons. When concentrated, these always grab space particles with them. This causes the magnetic force. 
+
+- Divergence is the displacement of the virtual photons.
+- Curl is the spin of the virtual photons.
+
+The magnetism in iron is caused by the intra-aetherspace. We call this vortexless magnetism. The main mechanism is the fluidity of the intra-aetherspace.
+
+The magnetism in electromagnets is caused by the electrons. We call this vortex magnetism. The main mechanism is the fluidity of the electrons.
+
+Electrons are freer than interaetherspace and so electromagnetism or vortex magnetism is capable of more force than vortexless magnetism.
+
+
+### Superconductors
+
+Superconductors rely on the perfect synchronization of the inter-aetherspace. This is made possible by freezing wherein heat particles are removed from the atom. This makes the inter-aetherspace spin slower allowing more chances to sync. 
+
+
+
+
+<!-- irtual photons, called striated particles, drill into chan
+
+nels
 
 There are 2 kinds of magnetism based on layer:
 
@@ -60,6 +88,7 @@ The virtual photons at the exit go back the lowest pressure at the entrance in o
 - This creates a flowing circular pattern called 'curl' that is part of a magnetic field in Physics.
 - a positive curl is a clockwise rotation in the field
 - a negative curl is an anticlockwise rotation
+ -->
 
 
 <!-- ## The Lesser Magnetic Forces
