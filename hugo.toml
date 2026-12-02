@@ -72,7 +72,7 @@ defaultContentLanguageInSubdir = false
         { key = "bio", url = "/bio" },
         { key = "spiritual", url = "/spiritual" },
         { key = "society", url = "/social/supersociology" },
-        # { key = "economics", url = "/social/economics" },
+        { key = "economics", url = "https://econ.pantrypoints.com" },
         { key = "History", url = "/social/history/" }
       ]
     [[languages.en.params.nav_groups]]
@@ -163,7 +163,7 @@ defaultContentLanguageInSubdir = false
         { key = "bio", url = "/bio" },
         { key = "spiritual", url = "/spiritual" },
         { key = "society", url = "/social/supersociology" },
-        { key = "economics", url = "/social/economics" },
+        { key = "economics", url = "https://econ.pantrypoints.com" },
         { key = "History", url = "/social/history/" }        
       ]
     [[languages.zh.params.nav_groups]]
@@ -238,7 +238,7 @@ defaultContentLanguageInSubdir = false
       { key = "bio", url = "/bio" },
       { key = "spiritual", url = "/spiritual" },
       { key = "society", url = "/social/supersociology" },
-      { key = "economics", url = "/social/economics" },
+      { key = "economics", url = "https://econ.pantrypoints.com" },
       { key = "History", url = "/social/history/" }
     ]
   [[languages.fr.params.nav_groups]]
@@ -294,7 +294,7 @@ defaultContentLanguageInSubdir = false
       { key = "bio", url = "/bio" },
       { key = "spiritual", url = "/spiritual" },
       { key = "society", url = "/social/supersociology" },
-      { key = "economics", url = "/social/economics" },
+      { key = "economics", url = "https://econ.pantrypoints.com" },
       { key = "History", url = "/social/history/" }
     ]
   [[languages.ar.params.nav_groups]]
@@ -348,7 +348,7 @@ defaultContentLanguageInSubdir = false
     { key = "superphysics", url = "/superphysics" },
     { key = "superlogic", url = "/superlogic" },
     { key = "society", url = "/social/supersociology" },
-    { key = "economics", url = "/social/economics" },
+    { key = "economics", url = "https://econ.pantrypoints.com" },
     { key = "cycles", url = "/social/cycles" },
     { key = "physics", url = "/material" },    
     { key = "supermath", url = "/supermath" },
@@ -359,7 +359,6 @@ defaultContentLanguageInSubdir = false
     { key = "faqs", url = "/faqs" },
     { key = "tags", url = "/tags" },          # <-- Add this line
   ]
-
 
 
 [outputs]

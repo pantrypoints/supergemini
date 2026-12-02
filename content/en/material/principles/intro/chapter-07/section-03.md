@@ -123,7 +123,7 @@ The spherical shape matches that of the baryonic acoustic oscilations (BAOs) whi
 
 {{< img src="/graphics/physics/bao.jpg" alt="baryonic acoustic oscilation" >}}
 
-- The ripples are spacetime while the gaps between themm are the aetherspace.
+- The ripples are spacetime while the gaps between them are the aetherspace.
 - The origin of the ripple is the main idea while the resulting galaxy clusters in the ripple are the ideas arising from it.
 
 
@@ -143,6 +143,11 @@ The edge of the universe is just the edge of our mental perception space.
 
 Going to the edge of the universe will just expand the universe anew. 
 
+{{< i s="/graphics/physics/center.jpg" a="Center of the Universe" c="Traveling across space is going in circles. Going to other universes requires going into the metaphysical center into the timeless perception space of that universe by knowing its  identity space" >}}
+
+
 <!-- {{< img src="/graphics/physics/multiverse.jpg" alt="Multiverse" cap="The proper movement to escape the confines of the current universe is to use the Positive Force to go up the multiverse ladder">}} -->
 
 This will be discussed more in the Part on Spacetime.
+
+
