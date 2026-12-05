@@ -1,7 +1,7 @@
 ---
 title: "Physics Beliefs on Action at a Distance"
 date: 2025-12-29
-image: /graphics/physics/mach.jpg
+image: /photos/super/telekinesis.jpg
 description: ""
 writer:
   name: Juan
@@ -32,6 +32,10 @@ This is why gravity is already solved in Asian Physics, which sees the cause as 
 
 - This was also used by **Edward Leedskalnin** in constructing Coral Castle.
 - Advanced aliens use the aether as Gravity A waves, as explained by Bob Lazar.
+
+{{< i s="/photos/super/telekinesis.jpg" a="Telekinesis" c="Asian Physics and Material Superphysics both allow telekinesis or action at a distance through the aether mechanism. This makes it local-but-invisible-movement" >}}
+
+
 
 Descartes discovers this chi independently as **animal spirits** which also relies on the **RELATION** of bodies mediated by the 2nd Element which Huygens called the aether. 
 
