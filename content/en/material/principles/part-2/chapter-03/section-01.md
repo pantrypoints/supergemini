@@ -95,16 +95,17 @@ Examples of shape changing of the aetherspace are:
 
 ### The Spatial Layer has Different Dynamics in Other Universes
 
-In one of the Sassani transmissions, Bashar mentions a solar system (or galaxy?) that has reverse gravity, allowing creatures to walk on the sky of their planet.
+In one of the Sassani transmissions, Bashar mentions a solar system (or galaxy?) in a different universe that has reverse gravity, allowing creatures to walk on the sky of their planet.
 
 To explain this, we say that in our galaxy, mos3 are arranged with particles facing outwards. This causes material spheres.
 
 However, in other galaxies the mosts might be facing inwards. This would create a reverse gravity wherein creatures would walk on the sky of planets.
 
 
-{{< img src="/graphics/physics/reverse.jpg" alt="Reverse Gravity" cap="Reverse gravity could be possible in other galaxies" >}}
+{{< img src="/graphics/physics/reverse.jpg" alt="Reverse Gravity" cap="Reverse gravity could be possible in other universes" >}}
 
-Material Superphysics is robust enough to account for the different Physics in other galaxies because it is based on the aether, which is totally flexible.
+
+Material Superphysics is robust enough to account for the different Physics in other universes within the multiverse because it is based on the aether, which is totally flexible and spans across universes.
 
 
 <!-- decided that most3 act like fluids by being less rigid, allowing them to convert from most3 to qosts. 
