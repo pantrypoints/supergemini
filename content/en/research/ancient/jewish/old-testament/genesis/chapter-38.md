@@ -2,7 +2,7 @@
 heading: Genesis 38
 title: "Judah and Tamar"
 description: "We replace God with Anu of the Anunnaki who created humans from Homo Erectus, so that the Bible story actually makes sense" 
-weight: 80
+weight: 78
 c: "firebrick"
 a: "Anu"
 ---
