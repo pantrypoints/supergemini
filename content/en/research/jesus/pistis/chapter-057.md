@@ -2,7 +2,7 @@
 heading: Chapters 57
 title: "13th repentance of Sophia" 
 description: ""
-weight: 14
+weight: 47
 a: "Jesus"
 c: "indigo"
 ---

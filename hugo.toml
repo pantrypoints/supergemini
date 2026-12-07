@@ -110,7 +110,7 @@ defaultContentLanguageInSubdir = false
       ]
 
     [languages.en.params.quote2]
-      content = "There are 3 principal sciences: Mechanics, Medicine, Ethics"
+      content = "There are 3 principal sciences: Mechanics [Material Superphysics], Medicine [Bio Superphysics], Ethics [Social Superphysics]"
       icon = "Rene Descartes"
       author = "Rene Descartes"
       src = "The Principles of Philosophy, Preface"

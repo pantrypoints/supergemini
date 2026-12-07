@@ -12,8 +12,9 @@ tags: ['']
 
 June 10, 1983
 
-
-103.2 Questioner: What is the situation with respect— and condition with respect— to the physical problems with the digestive portions of the body that Carla had previously?
+{{< r a="Don Elkins" >}}
+What is the situation with respect— and condition with respect— to the physical problems with the digestive portions of the body that Carla had previously?
+{{< /r >}}
 
 
 {{< l a="Ra" >}}The yellow-ray— We must correct ourselves. I am Ra. Please expel breath across Carla’s chest area.

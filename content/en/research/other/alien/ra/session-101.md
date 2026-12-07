@@ -16,9 +16,14 @@ December 21, 1982
 
 ## Session 101
 
-101.2 Questioner: What has caused the swelling in Jim’s body, and what can be done to heal it?
+{{< r a="Don Elkins" >}}
+What has caused the swelling in Jim’s body, and what can be done to heal it?
+{{< /r >}}
 
-{{< l a="Ra" >}}For the answer to this query we must begin with the consideration of the serpent, signifying wisdom. This symbol has the value of the ease of viewing the two faces of the one who is wise. Positive wisdom adorns the brow indicating indigo-ray work. Negative wisdom, by which we intend to signify expressions which effectually separate the self from the other-self, may be symbolized by the poison of the fangs. To use that which a mind/body/spirit complex has gained of wisdom for the uses of separation is to invite the fatal bite of that wisdom’s darker side.
+{{< l a="Ra" >}}
+Consider the serpent, signifying wisdom. This symbol has the value of the ease of viewing the two faces of the one who is wise.
+
+Positive wisdom adorns the brow indicating indigo-ray work. Negative wisdom, by which we intend to signify expressions which effectually separate the self from the other-self, may be symbolized by the poison of the fangs. To use that which a mind/body/spirit complex has gained of wisdom for the uses of separation is to invite the fatal bite of that wisdom’s darker side.
 
 The entity has a mental/emotional tendency, which has been lessening in distortion for some of your space/time, towards negative wisdom. The entity being already aware of this causes us not to dwell upon this point but merely to specifically draw the boundaries of the metaphysical background for the energizing of a series of bites from one of your 2nd density species. In this case the bite was no more than that of one of the arachnids, sometimes called the wood spider. However, it is possible that were enough work done to test the origin of the pathology of the entity, it is within possibility/probability limits that the testing would show the bite of the cottonmouth rather than the bite of the common wood spider.
 
@@ -65,4 +70,3 @@ This is not a suggestion to reinstate judgment but merely a suggestion for all t
 {{< r a="Don Elkins" >}}Is there anything we can do to make Carla more comfortable or improve the contact?{{< /r >}}
 
 {{< l a="Ra" >}}We find that Carla has used all the transferred energy and has been speaking using its vital energy reserve. We do suggest using the transferred sexual energy to the total exclusion of vital reserves if possible.{{< /l >}}
-

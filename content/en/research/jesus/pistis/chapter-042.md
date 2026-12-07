@@ -28,17 +28,30 @@ Jesus explaineth that the appointed scribes are Philip and Thomas and Matthew.
 
 
 
-### CHAPTER 43
+### CHAPTER 43: Mary interpreted the words of Jesus concerning the three witnesses.
 
-Mary interpreteth the words of Jesus concerning the three witnesses.
+Mary moved forward again and placed herself by Philip and said to Jesus: 
 
-Mary started forward again, stepped into the midst, placed herself by Philip and said unto Jesus: "My Lord, my in-dweller of light hath ears, and I am ready to hear with my power, and I have understood the word which thou hast spoken. Now, therefore, my Lord, hearken that I may discourse in openness, thou who hast said unto us: 'Who hath ears to hear, let him hear.'
 
-"Concerning the word which thou hast spoken unto Philip: 'It is thou and Thomas and Matthew on whom it hath been enjoined--to you three by the First Mystery, to write all the discourses of the kingdom of the Light and thereto to bear witness '; hearken, therefore, that I may proclaim the solution of this word. This is what thy light-power prophesied aforetime through Moses: 'By two or three witnesses shall every matter be established.' The three witnesses are Philip and Thomas and Matthew."
+"My Lord, my in-dweller of light has ears and have understood what you mean. You said: 'Who hath ears to hear, let him hear.'
 
-Philip is now given permission to speak.It came to pass then, when Jesus had heard this word, that he said: "Well said, Mary, this is the solution of the word. Now, therefore, do thou, Philip, come forward and proclaim the solution of the fifth repentance of Pistis Sophia, and thereafter take thy seat and write all the discourses which I shall speak, until the number of thy portion which thou hast to write of the words of the kingdom of the Light is completed. Then shalt thou come forward and speak what thy spirit shall understand. But do thou |72. then now proclaim the solution of the fifth repentance of Pistis Sophia."
+"Concerning the word which thou hast spoken unto Philip: 'It is thou and Thomas and Matthew on whom it hath been enjoined--to you three by the First Mystery, to write all the discourses of the kingdom of the Light and thereto to bear witness '; hearken, therefore, that I may proclaim the solution of this word. 
 
-And Philip answered and said unto Jesus: "My Lord, hearken that I may speak the solution of her repentance. For thy power hath prophesied aforetime concerning it through David in the eighty-seventh Psalm, saying:
+This is what thy light-power prophesied aforetime through Moses: 'By 2 or 3 witnesses shall every matter be established.' 
+
+The 3 witnesses are: Philip, Thomas, and Matthew."
+
+
+Philip is now given permission to speak.
+
+It came to pass then, when Jesus had heard this word, that he said: 
+
+"Well said, Mary. This is the solution of the word. Now, therefore, do thou, Philip, come forward and proclaim the solution of the fifth repentance of Pistis Sophia, and thereafter take thy seat and write all the discourses which I shall speak, until the number of thy portion which thou hast to write of the words of the kingdom of the Light is completed. Then shalt thou come forward and speak what thy spirit shall understand. But do thou |72. then now proclaim the solution of the fifth repentance of Pistis Sophia."
+
+
+{{< r a="Philip" >}}
+Listen to my solution to her repentance. For thy power hath prophesied aforetime concerning it through David in the eighty-seventh Psalm, saying:
+{{< /r >}}
 
 Philip interpreteth the fifth repentance from Psalm lxxxvii."'1. Lord, God of my salvation, by day and by night have I cried unto thee.
 

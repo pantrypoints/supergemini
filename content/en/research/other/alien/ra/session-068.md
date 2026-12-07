@@ -27,19 +27,46 @@ August 18, 1981
 {{< r a="Don Elkins" >}}The primary reason that we considered it important to have this session today is that I might not be around for a while and I had a pressing question about what happened Sunday night when, apparently, Carla was slipping into a trance state during one of the normal meetings, and I would like to question you on this. Can you give me information about what happened?{{< /r >}}
 {{< l a="Ra" >}}We can.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Would you tell me what happened in that case?{{< /r >}}
-{{< l a="Ra" >}}We have instructed Carla to refrain from calling us unless it is within this set of circumscribed circumstances. In the event of which you speak Carla was asked a question which pertained to what you have been calling The Ra Material. Carla was providing the voice for our brothers and sisters of the wisdom density known to you as Latwii. Carla thought to itself, “I do not know this answer. I wish I were channeling Ra.” The ones of Latwii found themselves in the position of being approached by the Orion entity which seeks to be of service in its own way. Carla began to prepare for Ra contact. Latwii knew that if this was completed the Orion entity would have an opportunity which Latwii wished to avoid. It is fortunate for Carla, firstly, that Latwii is of fifth density and able to deal with that particular vibratory complex which the Orion entity was manifesting and, secondly, that there were those in the support group at that time which sent great amounts of support to Carla in this crux. Thus what occurred was the ones of Latwii never let go of Carla although this came perilously close to breaking the Way of Confusion. It continued to hold its connection with the mind/body/spirit complex of Carla and to generate information through it even as Carla began to slip out of its physical vehicle. The act of continued communication caused the entity to be unable to grasp Carla’s mind/body/spirit complex and after but a small measure of your space/time Latwii recovered the now completely amalgamated instrument and gave it continued communication to steady it during the transition back into integration.{{< /l >}}
+{{< r a="Don Elkins" >}}
+Would you tell me what happened in that case?
+{{< /r >}}
 
-{{< r a="Don Elkins" >}}Could you tell me what the plan of the fifth-density negatively oriented entity was and how it would have accomplished it and what the results would have been if it had worked?{{< /r >}}
-{{< l a="Ra" >}}The plan, which is ongoing, was to take the mind/body/spirit complex while it was separated from its yellow body physical complex shell, to then place this mind/body/spirit complex within the negative portions of your time/space. The shell would then become that of the unknowing, unconscious entity and could be, shall we say, worked upon to cause malfunction which would end in coma and then in what you call the death of the body. At this point the higher self of Carla would have the choice of leaving the mind/body/spirit complex in negative sp— we correct— time/space or of allowing incarnation in space/time of equivalent vibration and polarity distortions. Thus this entity would become a negatively polarized entity without the advantage of native negative polarization. It would find a long path to the Creator under these circumstances although the path would inevitably end well.{{< /l >}}
+{{< l a="Ra" >}}
+We have instructed Carla to refrain from calling us unless it is within this set of circumscribed circumstances. In the event of which you speak Carla was asked a question which pertained to what you have been calling The Ra Material.
+
+Carla was providing the voice for our brothers and sisters of the wisdom density known to you as Latwii. Carla thought to itself, "I do not know this answer. I wish I were channeling Ra."
+
+The ones of Latwii found themselves in the position of being approached by the Orion entity which seeks to be of service in its own way. Carla began to prepare for Ra contact. Latwii knew that if this was completed the Orion entity would have an opportunity which Latwii wished to avoid.
+
+It is fortunate for Carla, firstly, that Latwii is of fifth density and able to deal with that particular vibratory complex which the Orion entity was manifesting and, secondly, that there were those in the support group at that time which sent great amounts of support to Carla in this crux.
+
+Thus what occurred was the ones of Latwii never let go of Carla although this came perilously close to breaking the Way of Confusion. It continued to hold its connection with the mind/body/spirit complex of Carla and to generate information through it even as Carla began to slip out of its physical vehicle.
+
+The act of continued communication caused the entity to be unable to grasp Carla's mind/body/spirit complex and after but a small measure of your space/time Latwii recovered the now completely amalgamated instrument and gave it continued communication to steady it during the transition back into integration.
+{{< /l >}}
+
+{{< r a="Don Elkins" >}}
+Could you tell me what the plan of the fifth-density negatively oriented entity was and how it would have accomplished it and what the results would have been if it had worked?{{< /r >}}
+
+{{< l a="Ra" >}}
+The plan, which is ongoing, was to take the mind/body/spirit complex while it was separated from its yellow body physical complex shell, to then place this mind/body/spirit complex within the negative portions of your time/space. 
+
+The shell would then become that of the unknowing, unconscious entity and could be, shall we say, worked upon to cause malfunction which would end in coma and then in what you call the death of the body. At this point the higher self of Carla would have the choice of leaving the mind/body/spirit complex in negative sp— we correct— time/space or of allowing incarnation in space/time of equivalent vibration and polarity distortions. Thus this entity would become a negatively polarized entity without the advantage of native negative polarization. It would find a long path to the Creator under these circumstances although the path would inevitably end well.
+{{< /l >}}
 
 {{< r a="Don Elkins" >}}Then you are saying that if this fifth-density negative entity is successful in its attempts to transfer the mind/body/spirit complex when that complex is in what we call the trance state to negatively polarized time/space, then the higher self has no choice but to allow incarnation in negatively polarized space/time? Is that correct?{{< /r >}}
-{{< l a="Ra" >}}This is incorrect. The Higher Self could allow the mind/body/spirit complex to remain in time/space. However, it is unlikely that the Higher Self would do so indefinitely due to its distortion towards the belief that the function of the mind/body/spirit complex is to experience and learn from other-selves thus experiencing the Creator. A highly polarized positive mind/body/spirit complex surrounded by negative portions of space/time will experience only darkness, for like the magnet, there is no, shall we say, likeness. Thus a barrier is automatically formed.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Let me be sure that I understand you. Is that darkness experienced in negative space/time or in negative time/space?{{< /r >}}
+{{< l a="Ra" >}}
+No. The Higher Self could allow the mind/body/spirit complex to remain in time/space. However, it is unlikely that the Higher Self would do so indefinitely due to its distortion towards the belief that the function of the mind/body/spirit complex is to experience and learn from other-selves thus experiencing the Creator. A highly polarized positive mind/body/spirit complex surrounded by negative portions of space/time will experience only darkness, for like the magnet, there is no, shall we say, likeness. Thus a barrier is automatically formed.{{< /l >}}
+
+{{< r a="Don Elkins" >}}
+Is that darkness experienced in negative space/time or in negative time/space?{{< /r >}}
+
 {{< l a="Ra" >}}Negative time/space.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Incarnation in negative space/time then in a condition like that would result in incarnation into which density level for, let us take as an example, Carla?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Incarnation in negative space/time then in a condition like that would result in incarnation into which density level for, let us take as an example, Carla?{{< /r >}}
+
 {{< l a="Ra" >}}The answer to this query violates the first distortion.{{< /l >}}
 
 {{< r a="Don Elkins" >}}OK, let’s not take Carla then as an example. Let’s say that this was done to a Wanderer of sixth density. If this answer violates the first distortion, don’t answer. But let’s say a sixth-density Wanderer had this happen, and went into negative time/space. Would that be a sixth-density negative time/space, and would he incarnate into sixth-density negative space/time?{{< /r >}}
@@ -61,7 +88,19 @@ August 18, 1981
 {{< l a="Ra" >}}You are.{{< /l >}}
 
 {{< r a="Don Elkins" >}}Well how does the fifth-density entity go about this working from the very start of his being alerted to the fact that we exist. How does that occur? Can you please trace the steps that he involves himself in? Please.{{< /r >}}
-{{< l a="Ra" >}}The entity becomes aware of power. This power has the capacity of energizing those which may be available for harvest. This entity is desirous of disabling this power source. It sends its legions. Temptations are offered. They are ignored or rejected. The power source persists and indeed improves its inner connections of harmony and love of service. The entity determines that it must needs attempt the disabling itself. By means of projection it enters the vicinity of this power source. It assesses the situation. It is bound by the first distortion but may take advantage of any free will distortion. The free will, pre-incarnative distortions of Carla with regards to the physical vehicle seem the most promising target. Any distortion away from service to others is also appropriate. When Carla leaves its physical vehicle it does so freely. Thus the misplacement of the mind/body/spirit complex of Carla would not be a violation of its free will if it followed the entity freely. This is the process. We are aware of your pressing desire to know how to become impervious as a group to any influences such as this. The processes which you seek are a matter of your free choice. You are aware of the principles of magical work. We cannot speak to advise but can only suggest, as we have before, that it would be appropriate for this group to embark upon such a path as a group, but not individually, for obvious reasons.{{< /l >}}
+
+{{< l a="Ra" >}}
+The entity becomes aware of power. This power has the capacity of energizing those which may be available for harvest. This entity is desirous of disabling this power source. It sends its legions. Temptations are offered. They are ignored or rejected.
+
+The power source persists and indeed improves its inner connections of harmony and love of service. The entity determines that it must needs attempt the disabling itself. By means of projection it enters the vicinity of this power source. It assesses the situation.
+
+It is bound by the first distortion but may take advantage of any free will distortion. The free will, pre-incarnative distortions of Carla with regards to the physical vehicle seem the most promising target. Any distortion away from service to others is also appropriate.
+
+When Carla leaves its physical vehicle it does so freely. Thus the misplacement of the mind/body/spirit complex of Carla would not be a violation of its free will if it followed the entity freely. This is the process.
+
+We are aware of your pressing desire to know how to become impervious as a group to any influences such as this. The processes which you seek are a matter of your free choice. You are aware of the principles of magical work.
+
+We cannot speak to advise but can only suggest, as we have before, that it would be appropriate for this group to embark upon such a path as a group, but not individually, for obvious reasons.{{< /l >}}
 
 {{< r a="Don Elkins" >}}I am interested in how the first distortion applies to the negatively polarized entity misplacing the mind/body/spirit complex. Why is the negatively polarized entity followed to the place of negative time/space? Why would one of us freely follow the entity?{{< /r >}}
 {{< l a="Ra" >}}The positive polarity sees love in all things. The negative polarity is clever.{{< /l >}}

@@ -62,6 +62,10 @@ Beliefs ==> Perception ==> Interpretation ==> Emotional reaction ==> Thoughts ==
 5. Then, based on your emotions and thoughts, you take action.
 
 
+
+![](/graphics/super/personality.jpg)
+
+
 When you are watching television and the current program displeases you, you do not try to change or transform that program. Instead, you simply choose another program that you do prefer.
 
 Likewise, if the reality you are experiencing displeases you, you do not need to "change" or "transform" that reality. 

@@ -2,7 +2,7 @@
 heading: Chapters 66
 title: "The emanations of Sell-willed cry aloud to him for help" 
 description: ""
-weight: 53
+weight: 63
 a: "Jesus"
 c: "indigo"
 ---

@@ -5,6 +5,7 @@ description: ""
 c: "indigo"
 image: /covers/ra.jpg
 weight: 283
+youtube: gCU40myod7Q
 date: 1982-08-26
 ---
 
@@ -18,7 +19,8 @@ November 18, 1982
 
 {{< r a="Don Elkins" >}}What are the foodstuffs that are creating the allergic reaction?{{< /r >}}
 
-{{< l a="Ra" >}}That which you call the buttermilk, though appropriately used in the healing work undertaken for the throat and chest areas, is the substance to which the entity has allergy.{{< /l >}}
+{{< l a="Ra" >}}
+That which you call the buttermilk, though appropriately used in the healing work undertaken for the throat and chest areas, is the substance to which the entity has allergy.{{< /l >}}
 
 {{< r a="Don Elkins" >}}Carla asks if it will be all right to keep the small gold cross on while she is in one of these sessions. Or will it cause some distortion that is not advisable?{{< /r >}}
 

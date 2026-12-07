@@ -2,7 +2,7 @@
 heading: Chapters 53
 title: "Mary Magdalene" 
 description: ""
-weight: 14
+weight: 43
 a: "Jesus"
 c: "indigo"
 ---

@@ -5,6 +5,7 @@ description: ""
 c: "indigo"
 image: /covers/ra.jpg
 weight: 300
+youtube: 5Yli2L-lYPs
 date: 1981-01-24
 tags: ['eyesight']
 ---
@@ -16,7 +17,9 @@ July 27, 1983
 
 ## Session 104
 
-104.2 Questioner: Carla would like to know what’s the optimum amount of aerobics, walking, and whirlpool exercises for the best condition at this time?
+{{< r a="Don Elkins" >}}
+Carla would like to know what’s the optimum amount of aerobics, walking, and whirlpool exercises for the best condition at this time?
+{{< /r >}}
 
 
 {{< l a="Ra" >}}1. Generally, each form of exercise is well accomplished approximately 3-4 times per your week.

@@ -2,7 +2,7 @@
 heading: Chapters 55
 title: "12th repentance of Sophia" 
 description: ""
-weight: 14
+weight: 45
 a: "Jesus"
 c: "indigo"
 ---

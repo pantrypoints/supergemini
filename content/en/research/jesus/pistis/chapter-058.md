@@ -2,7 +2,7 @@
 heading: Chapters 59
 title: "The commandment of the First Mystery" 
 description: ""
-weight: 41
+weight: 51
 a: "Jesus"
 c: "indigo"
 ---

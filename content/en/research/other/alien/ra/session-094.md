@@ -14,9 +14,11 @@ date: 1982-08-26
 August 26, 1982
 
 
-{{< r a="Don Elkins" >}}Carla asks “Is our 5th-density friend responsible for Carla's pain during and just after sessions?”{{< /r >}}
+{{< r a="Don Elkins" >}}
+Carla asks “Is our 5th-density friend responsible for Carla's pain during and just after sessions?”{{< /r >}}
 
-{{< l a="Ra" >}}Yes. There is little that can be done due to a complex of pre-existing distortions. The distortions are triple in the source.
+{{< l a="Ra" >}}
+Yes. There is little that can be done due to a complex of pre-existing distortions. The distortions are triple in the source.
 
 There is the, shall we say, less than adequate work of your chirurgeons which allows for various distortions in the left wrist area.
 
@@ -52,7 +54,8 @@ Therefore, each of the support group also experiences a weariness of the spirit 
 
 {{< r a="Don Elkins" >}}Carla asks: “While vacationing I uncovered a lot about myself not consciously known before. It seems to me that I coast on the spiritual gifts given at birth and never have spent any time getting to know my human self which seems to be a child, immature and irrational.”{{< /r >}}
 
-{{< l a="Ra" >}}This is partially correct.{{< /l >}}
+{{< l a="Ra" >}}
+This is partially correct.{{< /l >}}
 
 {{< r a="Don Elkins" >}}“If this is so, this seems to be part of the riddle about the manner of beingness that Ra spoke of. I fear if I do not work successfully on my human distortions I shall be responsible for losing the contact. Yet also Ra suggests the over-dedication to any outcome is unwise. Could Ra comment on these thoughts?”{{< /r >}}
 
@@ -74,9 +77,11 @@ This particular instrument was not trained, nor did it study, nor worked it at a
 
 We are humble messengers. How can any thought be taken by an instrument as to the will of the Creator? We thank this group that we may speak through it, but the future is mazed. We cannot know whether our geste may, after one final working, be complete. Can Carla, then, think for a moment that it shall cease in the service of the One Infinite Creator? We ask Carla to ponder these queries and observations.{{< /l >}}
 
-{{< r a="Don Elkins" >}}From the previous session the statement was made that much is veiled to the most apparently clear observation. Would Ra expand on what was meant by that statement? I assume that this means the veiling of all of that that is outside the limits of what we call our physical perception having to do with the spectrum of light, etc., but I also intuit there is more than that veiled. Would Ra expand on that concept?{{< /r >}}
+{{< r a="Don Elkins" >}}
+From the previous session the statement was made that much is veiled to the most apparently clear observation. Would Ra expand on what was meant by that statement? I assume that this means the veiling of all of that that is outside the limits of what we call our physical perception having to do with the spectrum of light, etc., but I also intuit there is more than that veiled. Would Ra expand on that concept?{{< /r >}}
 
-{{< l a="Ra" >}}You are perceptive in your supposition. Indeed, we meant not any suggestions that the physical apparatus of your current illusion were limited as part of the veiling process. Your physical limits are as they are.
+{{< l a="Ra" >}}
+You are perceptive in your supposition. Indeed, we meant not any suggestions that the physical apparatus of your current illusion were limited as part of the veiling process. Your physical limits are as they are.
 
 However, because of the unique biases of each mind/body/spirit complex there are sometimes quite simple instances of distortion when there is no apparent cause for such distortion. Let us use the example of the virile and immature male who meets and speaks clearly with a young female whose physical form has the appropriate configuration to cause, for this male entity, the activation of the red-ray sexual arousal.
 
@@ -84,13 +89,21 @@ The words spoken may be upon a simple subject such as naming, information as to 
 
 Thusly an entire exchange of information may be meaningless because the actual catalyst is of the body. This is unconsciously controlled and is not a conscious decision. This example is simplistic.{{< /l >}}
 
-{{< r a="Don Elkins" >}}I have drawn a small diagram in which I simply show an arrow which represents catalyst penetrating a line at right angles to the arrow, which is the veil, and then depositing in one of two repositories, one which I would call on the right-hand path, one on the left-hand path; and I have labeled these two repositories for the catalytic action as it’s filtered through the veil “the Experience.” Would this be a very rough analogy of the way the catalyst is filtered through the veil to become experience?{{< /r >}}
+{{< r a="Don Elkins" >}}
+I have drawn a small diagram of an arrow which represents catalyst penetrating a line at right angles to the arrow, which is the veil, and then depositing in one of two repositories, one which I would call on the right-hand path, one on the left-hand path; and I have labeled these two repositories for the catalytic action as it’s filtered through the veil “the Experience.” 
 
-{{< l a="Ra" >}}Again, you are partially correct. The deeper biases of a mind/body/spirit complex pilot the catalyst around the many isles of positivity and negativity as expressed in the archipelago of the deeper mind. However, the analogy is incorrect in that it does not take into account the further polarization which most certainly is available to the conscious mind after it has perceived the partially polarized catalyst from the deeper mind.{{< /l >}}
+Would this be a very rough analogy of the way the catalyst is filtered through the veil to become experience?{{< /r >}}
+
+
+{{< l a="Ra" >}}
+You are partially correct. The deeper biases of a mind/body/spirit complex pilot the catalyst around the many isles of positivity and negativity as expressed in the archipelago of the deeper mind. 
+
+However, the analogy is incorrect in that it does not take into account the further polarization which most certainly is available to the conscious mind after it has perceived the partially polarized catalyst from the deeper mind.{{< /l >}}
 
 {{< r a="Don Elkins" >}}It seems to me that the Experience of the Mind would act in such a way as to change the nature of the veil so that catalyst would be filtered so as to be more acceptable in the bias that is increasingly chosen by the entity. For instance, if the entity had chosen the right-hand path the Experience of the Mind would change the permeability of the veil to accept more and more positive catalyst, and also the other would be true for accepting more negative if the left-hand path were the one that was repeatedly chosen. Is this correct?{{< /r >}}
 
 {{< l a="Ra" >}}This is not only correct but there is a further ramification. As the entity increases in experience it shall, more and more, choose positive interpretations of catalyst if it is upon the service-to-others path and negative interpretations of catalyst if its experience has been along the service-to-self path.{{< /l >}}
+
 
 {{< r a="Don Elkins" >}}Then the mechanism designed by the Logos of the action of catalyst resulting in experience was planned to be self-accelerating in that it would create this process of, shall I say, variable permeability, that was of the function of the chosen path. Is this an adequate statement?{{< /r >}}
 
@@ -126,21 +139,25 @@ Thusly an entire exchange of information may be meaningless because the actual c
 
 The nature of experience is such that the attention shall be constantly given varieties of experience. Those that are presumed to be negative, or interpreted as negative, may seem in abundance. It is a great challenge to take catalyst and devise the magical, positive experience. That which is magical in the negative experience is much longer coming, shall we say, in the third density.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Now, both the third and fourth archetypes, as I see it, work together for the sole purpose of creating the polarity in the most efficient manner possible. Is this correct?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Both the 3rd and 4th archetypes work together for the sole purpose of creating the polarity in the most efficient manner possibl?
+{{< /r >}}
 
-{{< l a="Ra" >}}This cannot be said to be incorrect. We suggest contemplation of this thought complex.{{< /l >}}
+{{< l a="Ra" >}}
+This cannot be said to be incorrect. We suggest contemplation of this thought complex.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Then prior to the veiling process that which we call catalyst after the veiling was not catalyst simply because it was not efficiently creating polarity, because this loading process, you might say, that I have diagrammed, of catalyst passing through the veil and becoming polarized experience, was not in effect because the viewing of what we call catalyst by the entity was seen much more clearly as simply an experience of the One Creator and not something that was a function of other mind/body/spirit complexes. Would Ra comment on that statement?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Then prior to the veiling process that which we call catalyst after the veiling was not catalyst simply because it was not efficiently creating polarity, because this loading process, you might say, that I have diagrammed, of catalyst passing through the veil and becoming polarized experience, was not in effect because the viewing of what we call catalyst by the entity was seen much more clearly as simply an experience of the One Creator and not something that was a function of other mind/body/spirit complexes.
 
-{{< l a="Ra" >}}The concepts discussed seem without significant distortion.{{< /l >}}
+<!-- {{< l a="Ra" >}}The concepts discussed seem without significant distortion.{{< /l >}} -->
 
-{{< r a="Don Elkins" >}}Thank you. Then we’re expecting, in Card Number Four, to see the result of catalytic action and, therefore, a greater definition between the dark and the light areas. In this card we notice that it is more definitely darkly colored in some areas and more white in others in a general sense than Card Number Three, indicating to me that the separation along the two biases has occurred, and should occur, to follow the blueprint for experience. Could Ra comment on that?{{< /r >}}
+So we’re expecting, in Card Number Four, to see the result of catalytic action and, therefore, a greater definition between the dark and the light areas. In this card we notice that it is more definitely darkly colored in some areas and more white in others in a general sense than Card Number Three, indicating to me that the separation along the two biases has occurred, and should occur, to follow the blueprint for experience.
 
-{{< l a="Ra" >}}You are perceptive, O student.{{< /l >}}
+The bird in Card Three seems to be now internalized in the center of the entity in Card Four in that it has changed from the… The flight then has achieved its objective and become a part of, a central part of, the experience. Could Ra comment on that?{{< /r >}}
 
-{{< r a="Don Elkins" >}}The bird in Card Three seems to be now internalized in the center of the entity in Card Four in that it has changed from the… The flight then has achieved its objective and become a part of, a central part of, the experience. Could Ra comment on that?{{< /r >}}
-
-{{< l a="Ra" >}}This perception is correct, O student, but what shall the student find the bird to signify?{{< /l >}}
+{{< l a="Ra" >}}
+This perception is correct. But what do you find the bird to signify?
+{{< /l >}}
 
 {{< r a="Don Elkins" >}}I would guess that the bird signifies that a communication that comes as catalyst signified in Card Three is accepted by the female and used becomes a portion of the experience. I’m not sure of that at all. Am I in any way correct?{{< /r >}}
 
@@ -148,9 +165,7 @@ The nature of experience is such that the attention shall be constantly given va
 
 {{< r a="Don Elkins" >}}I am guessing that the crossed legs of the entity in Card Four have a meaning similar to the cross of the crux ansata. Is this correct?{{< /r >}}
 
-{{< l a="Ra" >}}This is correct.
-
-The cross formed by the living limbs of the image signifies that which is the nature of mind/body/spirit complexes in manifestation within your illusion. There is no experience which is not purchased by effort of some kind, no act of service to self or others which does not bear a price, to the entity manifesting, commensurate with its purity. All things in manifestation may be seen in one way or another to be offering themselves in order that transformations may take place upon the level appropriate to the action.{{< /l >}}
+{{< l a="Ra" >}}Yes the cross formed by the living limbs of the image signifies that which is the nature of mind/body/spirit complexes in manifestation within your illusion. There is no experience which is not purchased by effort of some kind, no act of service to self or others which does not bear a price, to the entity manifesting, commensurate with its purity. All things in manifestation may be seen in one way or another to be offering themselves in order that transformations may take place upon the level appropriate to the action.{{< /l >}}
 
 {{< r a="Don Elkins" >}}The bird is within a circle on the front of the entity in Card Four. Would that have the same significance as the circular part of the crux ansata?{{< /r >}}
 

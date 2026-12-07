@@ -1,8 +1,9 @@
 ---
 heading: Session 106
-title: "Ra"
+title: "Carla's Health"
 description: ""
 c: "indigo"
+youtube: B0SAG09ZqFc
 image: /covers/ra.jpg
 weight: 330
 date: 1981-01-15
@@ -13,7 +14,8 @@ date: 1981-01-15
 March 15, 1984
 
 
-{{< l a="Ra" >}}Carla's parameters are marginal, both physically and mental/emotionally. The vital energy of this entity is biased towards strength/weakness.{{< /l >}}
+{{< l a="Ra" >}}
+Carla's parameters are marginal, both physically and mental/emotionally. The vital energy of this entity is biased towards strength/weakness.{{< /l >}}
 
 {{< r a="Don Elkins" >}}By “marginal,” do you mean that… Well, let me put it this way. What would Carla do to make the marginal condition much better?{{< /r >}}
 
@@ -21,11 +23,15 @@ March 15, 1984
 
 {{< r a="Don Elkins" >}}Would Ra please recommend the steps we should take to alleviate or reverse the conditions of which you just spoke?{{< /r >}}
 
-{{< l a="Ra" >}}We can do this. The renal distortions are subject to affirmations. The entity, at present, beginning what may be called initiation, is releasing toxins and, therefore, larger amounts of liquid to aid in the dilution of these toxins is helpful. The allergies are already being largely controlled by affirmation and the near-constant aid of the healer known as Bob. Further aid may be achieved by the relocation of dwelling and future vigilance against humidity exceeding the healthful amount in the atmosphere breathed.
+{{< l a="Ra" >}}
+The renal distortions are subject to affirmations. 
+
+The entity, at present, beginning what may be called initiation, is releasing toxins and, therefore, larger amounts of liquid to aid in the dilution of these toxins is helpful. The allergies are already being largely controlled by affirmation and the near-constant aid of the healer known as Bob. Further aid may be achieved by the relocation of dwelling and future vigilance against humidity exceeding the healthful amount in the atmosphere breathed.
 
 The mental/emotional distortions are somewhat less easily lessened. However, the questioner and instrument together shall find it possible to do such a working.{{< /l >}}
 
-{{< r a="Don Elkins" >}}How serious and critical is this renal problem? Is drinking liquids (I assume water is the best) the only thing we can do for that, or is there something else?{{< /r >}}
+{{< r a="Don Elkins" >}}
+How serious and critical is this renal problem? Is drinking liquids (I assume water is the best) the only thing we can do for that, or is there something else?{{< /r >}}
 
 {{< l a="Ra" >}}Note the interrelationship of mind and body complexes.
 
@@ -43,7 +49,8 @@ Carla is in a state of relative hunger for those spiritual homes which it gave u
 
 {{< r a="Don Elkins" >}}The best thing for us to do is advise Carla to drink much more liquid. I would imagine the spring water would be best.
 
-We will, of course, move. We could move her out of here immediately, tomorrow, say, if necessary. Would this be considerably better than waiting two to three weeks for the allergies and everything else?{{< /r >}}
+We will, of course, move. We could move her out of here immediately, tomorrow, say, if necessary. Would this be considerably better than waiting two to three weeks for the allergies and everything else?
+{{< /r >}}
 
 {{< l a="Ra" >}}Such decisions are a matter for free-will choice. Be aware of the strength of the group harmony.{{< /l >}}
 
@@ -117,17 +124,23 @@ Is there anything further that need be done to complete the healing of Jim’s k
 
 We may note that, for the purposes you intend, the location, [address redacted], whether humid or arid, is uncharacteristically well-suited. The aggravated present distortions of Carla having abated due to lack of acute catalyst, the condition of the location about which the assumption was made is extremely beneficial.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Then the effect of the— you were saying the effect of the humidity— we will try to get it as low as possible, but you are saying the effect of the humidity is a relatively minor consideration when all the other beneficial factors are taken in with respect to the [address redacted] address? Is this correct?{{< /r >}}
+{{< r a="Don Elkins" >}}Then the effect of the— you were saying the effect of the humidity— we will try to get it as low as possible, but you are saying the effect of the humidity is a relatively minor consideration when all the other beneficial factors are taken in with respect to the [address redacted] address?
+{{< /r >}}
 
 {{< l a="Ra" >}}Yes.{{< /l >}}
 
-{{< r a="Don Elkins" >}}I am quite concerned about Carla’s health at this point and must ask if there is anything I failed to consider with respect to the health of Carla? Anything at all that we could do for her to improve her condition other than that which has already been recommended?{{< /r >}}
+{{< r a="Don Elkins" >}}
+I am quite concerned about Carla’s health. Is there anything I failed to consider with respect to her health?
+{{< /r >}}
 
-{{< l a="Ra" >}}All is most whole-heartedly oriented for support here. Perceive the group as here, a location in time/space. Within this true home, keep the light touch. Laugh together, and find joy in and with each other. All else is most fully accomplished or planned for accomplishment.{{< /l >}}
+{{< l a="Ra" >}}
+All is most whole-heartedly oriented for support here. Perceive the group as here, a location in time/space. Within this true home, keep the light touch. Laugh together, and find joy in and with each other. All else is most fully accomplished or planned for accomplishment.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Is it as efficacious to cleanse the house with salt and water after we move in as it is to do it prior to… we move in?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Is it as efficacious to cleanse the house with salt and water after we move in as it is to do it prior to… we move in?{{< /r >}}
 
-{{< l a="Ra" >}}In this case it is not an urgent metaphysical concern as timing would be in a less benign and happy atmosphere. One notes the relative simplicity of accomplishing such prior to occupancy. This is unimportant except as regards the catalyst with which you wish to deal.{{< /l >}}
+{{< l a="Ra" >}}
+In this case it is not an urgent metaphysical concern as timing would be in a less benign and happy atmosphere. One notes the relative simplicity of accomplishing such prior to occupancy. This is unimportant except as regards the catalyst with which you wish to deal.{{< /l >}}
 
 {{< r a="Don Elkins" >}}Can you tell me what Carla’s difficulty was with her last whirlpool?{{< /r >}}
 
@@ -142,4 +155,3 @@ May we ask for one more full query at this working and remind Carla that it is a
 {{< l a="Ra" >}}You have complete freedom to schedule workings.
 
 We suggest the nature of all manifestation to be illusory and functional only insofar as the entity turns from shape and shadow to the One.{{< /l >}}
-

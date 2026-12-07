@@ -5,6 +5,7 @@ description: ""
 c: "indigo"
 image: /covers/ra.jpg
 weight: 295
+youtube: J0jkJtbKOyk
 date: 1981-01-15
 tags: ['diet']
 ---
@@ -14,11 +15,9 @@ tags: ['diet']
 March 22, 1983
  
 
-
-102.2 Questioner: Will Ra please tell us what caused the pain and cramping in Carla’s stomach, and what could be done to heal it?
-
-
-## Session 102
+{{< r a="Don Elkins" >}}
+Will Ra please tell us what caused the pain and cramping in Carla’s stomach, and what could be done to heal it?
+{{< /r >}}
 
 {{< l a="Ra" >}}In order to observe the cause of physical distortions toward illness one must look to the energy center which is blocked.
 

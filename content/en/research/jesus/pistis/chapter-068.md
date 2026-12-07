@@ -2,7 +2,7 @@
 heading: Chapters 68
 title: "Thomas" 
 description: ""
-weight: 58
+weight: 68
 a: "Jesus"
 c: "indigo"
 ---
