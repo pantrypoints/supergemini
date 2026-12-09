@@ -48,6 +48,10 @@ This applies the 4 rules of motion into liquid collisions. This will be importan
 ![Fusion](/photos/physics/fusion.jpg)
 
 
+In this way, there is no need to fear flusing **everything** that Einstein made down the toilet, whether Brownian motion, Photoelectric Effect, or Relativity since Descartes' Physics has all of these accounted for, without the limiting scam from the quantum-packets or metric tensors. 
+
+This will bring Physics out of the dark ages that Einstein put it in.
+
 
 <!-- People unjustly give praise to Einstein for Relativity and the Photoelectric Effect. But none of them are keen enought to realize that these are sophistries that make Electromagnetism the superior principle instead of the aether.
 

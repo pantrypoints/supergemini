@@ -69,7 +69,7 @@ Physical waves have 5 properties because of the limitation of the physical domai
 
 Metaphysical waves on the other hand are not objective. This means they are not objectively measureable. Instead, they are subjectively measured through the waves of the observer.
 
-A very common example of metaphysical waves are our feelings. A feeling can emerge then disappear instantly and might be only be perceivable by you.
+A very common example of metaphysical waves are our ***feelings***. A feeling can emerge then disappear instantly and might be only be perceivable by you.
 
 This leads to 4 properties that are always have some relation to the observer:
 
