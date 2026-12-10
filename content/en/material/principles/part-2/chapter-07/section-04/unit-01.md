@@ -47,6 +47,11 @@ It acts outwards and repels.
 
 
 
+## No Pressure
+
+Laminar Flow 
+
+
 <!-- Vortex | Positive | Negative
 --- | --- | ---
 Vortex | Anticlockwise Rotation | Clockwise Rotation
