@@ -43,7 +43,8 @@ $$
 \boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}
 $$
 
-Where \( \mathbf{r} \) is the position vector and \( \mathbf{F} \) is the force vector. Torque is perpendicular to both.
+Where $$\( \mathbf{r} \)$$ is the position vector and $$\( \mathbf{F} \)$$ is the force vector. Torque is perpendicular to both.
+
 
 ### Rotational Analog of Newton's Second Law
 
@@ -162,7 +163,7 @@ Where $$ \kappa $$ is the torsional spring constant. The period depends on rotat
 | Question | Answer |
 |---|---|
 | What is torque? | Rotational force causing twist about an axis |
-| What law describes it? | **Torque**: \( \tau = r F \sin\theta \); **Torsion**: \( \phi = \frac{T L}{G J} \) |
+| What law describes it? | **Torque**: $$\( \tau = r F \sin\theta \)$$; **Torsion**: $$\( \phi = \frac{T L}{G J} \)$$ |
 | What type of force? | **Macro Cohesion** (rotational, Rule 2 + 4) |
 | What drives it? | Force applied at distance from axis; angular displacement |
 | Real examples? | Wrenches, steering wheels, drills, bicycle pedals, wind turbines |
