@@ -54,6 +54,15 @@ The juice is propelled by energy (now called electromagnetic fields) and can be 
 
 Cutting 2 slits into the vat will make the juices flow out as waves in straight lines, but not the grapes. 
 
+So technically, there is no wave-particle duality in Descartes Physics. 
+
+The confusion happens in Physics because it doesn't separate the nature of force-media and discrete-particles.
+
+This is similar to how shallow people confuse the feeling of love with the idea of love. 
+
+
+### Wave Mechanics
+
 When the juice hits something, its trajectory will be deflected or bent.
 
 The 2 slits are the eyes that are hit by the light, causing the light to refract and hit the retina to become data, as impressions on the "animal spirit" particles that are inside the nerves.  
