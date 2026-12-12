@@ -3,7 +3,7 @@ heading: "Section 2"
 title: "Active and Passive Detection"
 date: 2025-01-31  
 image: "/photos/objects/apples2.jpg"
-description: "The 5 layers "
+description: "We introduce the concept of Active Detection as a Socratic Dialectical process"
 writer:
   name: Juan
   url: https://www.linkedin.com/in/jundalisay/
@@ -17,9 +17,19 @@ icon: "Superphysics"
 
 The differences between the 5 layers represent the gradual journey or gradient of cognition from subtle and dynamic to crude and static.
 
-Consciousness the other half of Existence that lets Existence actually exist. Existence requires consciousness or awareness to perceive it. Perceiving Existence means there was a consciousness to detect it. 
+We call:
+- the subtle as metapyhsical
+- the crude as physical
 
-- Cognition is the step or subprocess between potential and actual existence. 
+Both are part of Existence. 
+
+Consciousness is the other half of Existence that lets Existence actually exist i.e. Existence requires Consciousness or Awareness to perceive it.
+- We write Existence with capital 'E' like Consciousness or Awareness if we mean the totality of existence, consciousness, or awareness (cause based).
+- We write existence with small 'e' to denote ordinary existence (effect based).
+
+Existence exists because there was a Consciousness to detect it. So from the viewpoint of deployed Existence, Consciousness is prior or superior. But from the viewpoint of Pre-Existence (Undeployed Existence or The One in Parmenides), both Existence and Consciousness are on the same level. 
+
+<!-- - Cognition is the step or subprocess between potential and actual existence. 
 - Physical crudity is the effect of metaphysical subtleness.
 
 The difference between subtle and crude are from the fight between the Positive (Shiva or Yang) and Negative Forces (Shakti or Yin). 
@@ -31,10 +41,12 @@ A key differentiator of metaphysical and physical is direct physical force.
 
 Light exerts a tiny force, but magnetism exerts a lot of force. We say that:
 - light is more metaphysical
-- magnetism is more physical
+- magnetism is more physical -->
 
 
 ## Physical Points Versus Metaphysical Shapes
+
+The superiority of consciousness over existence carries over to the superiority of the metaphysical over the physical. 
 
 This difference between the metaphysical and physical leads to differences in conceptualization.
 
@@ -58,7 +70,7 @@ So the shapes and vortices that we describe for particles are for human undstand
 
 ## The Mathematical System Versus the Qualimath System
 
-The realization of the 2 Forces leads to the opening up of the metaphysical domain as a way to explain the effects in physical reality. 
+<!-- The realization of the 2 Forces leads to the opening up of the metaphysical domain as a way to explain the effects in physical reality.  -->
 
 The metaphysical domain has its own set of rules that are similar but different from the physical. 
 
@@ -68,7 +80,7 @@ An example of logic is:
 - "If this then that." 
 - 'That' must happen after 'this'. 
 
-But there is a higher layer called the aether that is above the spatial and so is not confined by a rigid sequence or linearity. 
+But there is a higher layer called the pure aether that is above the spatial and so is not confined by a rigid sequence or linearity. 
 
 A thing that is not bound by sequence is called **arbitrary**. 
 
@@ -76,7 +88,9 @@ Connections that are made arbitrarily are called **intuition**.
 
 An example of intuition is when you ask "what is the capital of the Federated States of Micronesia?" Suddenly you get the answer in your mind: "Palikir" without googling or looking at a map. 
 
-Here, the aethereal mind instantly connects "capital of the Federated States of Micronesia" with "Palikir" without going through the sequence demanded by logic. 
+Here, the aethereal mind instantly connects "capital of the Federated States of Micronesia" with "Palikir" without going through the sequence demanded by logic. i.e. it jumps from Question --> Palikir
+
+Here, you mind just grabs the answer or teleports to the answer as non-local motion of the mind. This is opposed to logic where your mind has to sequentially go from Question --> Micronesia --> Capital --> Palikir. We can call this a local motion of the mind.
 
 In the Physical domain, the logic of physical perceptions is processed according to the system of mathematics. 
 - This matches classical or sequentual computing. 
@@ -124,9 +138,9 @@ We can say that **active detection** is the probing of the particle or phenomena
 
 This was used by Socrates as a questioning method to reveal the mental pattern of the person he was talking to. 
 
-So we can say that active detection on particles is particle dialetics. 
+So we can say that active detection on particles is **particle dialectics**. 
 
-This is done by imposing the aether, since it is the superior layer.
+This is done by imposing the pure aether, since it is the superior layer.
 
 
 ## Modern Physics Lacks Active Detection of the Aether (and even the passive detection from Spacetime*)
@@ -140,7 +154,8 @@ For example, MicroBooNE and AMANDA passively detect the oncoming neutrinos that 
 
 Neutrino detectors can be made into active detectors by imposing the aether onto the scintillators or ice. 
 
-In fact, all of the advanced technologies of UFOs, teleportation, etc all require active detection that uses the pure aether. 
+In fact, all of the advanced technologies of UFOs, teleportation, etc all require active detection that uses the pure aether. This creates an imposition that makes particles jump and perform non-local motion. 
+
 
 
 <!-- PASSIVELY detecting neutrinos instead of ACTIVELY detecting them.  -->
