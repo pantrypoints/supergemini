@@ -14,7 +14,8 @@ writer:
 
 
 Timespace Relationalities manifest as:
-- Time Dilation
-- Time Travel
+
+- Displacement: Time Dilation
+- Cohesion: Time Travel and Timelessness
 
 

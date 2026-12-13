@@ -5,7 +5,7 @@ title: "The Speed of Light: Light-Aether"
 weight: 12
 image: /photos/physics/atlas.jpg
 # was 1b
-description: "The Media of the Spatial Layer creates the common forces of gravity and magnetism"
+description: "The speed of light is a relation between light and the aether or space particles confined by dark energy or macro-aetherspace"
 writer:
   name: Juan
   url: https://www.linkedin.com/in/jundalisay/

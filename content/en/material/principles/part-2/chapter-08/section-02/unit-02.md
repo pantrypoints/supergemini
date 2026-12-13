@@ -1,5 +1,5 @@
 ---
-heading: "Unit 2"
+heading: "Unit 2 Displacement and Cohesion"
 title: "Time Dilation (Elongation)"
 date: 2024-12-19
 weight: 7
