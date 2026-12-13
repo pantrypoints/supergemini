@@ -3,7 +3,7 @@ heading: Chapter 21
 title: "Aspects Of Multidimensional Personality Through My Own Experience"
 description: ""
 c: "purple"
-weight: 3
+weight: 131
 a: "Seth"
 ---
 

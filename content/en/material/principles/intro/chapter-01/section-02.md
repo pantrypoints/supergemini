@@ -119,16 +119,16 @@ The crudity of the physical domain means that its effects are easily observable.
 
 We can use math to know the total number of apples to be eaten if we add or subtract them.  
 
-But why not replace the applies with oranges which have more nutrition?
+But why not focus on the actual nutrition of applies instead of their mere number? 7 nutritious apples would surely be more important than 7 bland expired shriveled apples. 
 
-To do this, we have to test the nutritional content of apples versus oranges. 
+To do this, we have to test the nutritional content of the apples. 
 
 We do this by:
 - **actively** opening them up
 - getting their contents
 - running those contents through infrared spectroscopy or chemicals such as iodine
 
-In other words, we impose the radiant layer or conversion layer onto the material layer to see how it reacts (expose the potential relational action of the apple or orange material).
+In other words, we impose the radiant layer or conversion layer onto the material layer to see how it reacts (expose the potential relational action of the apples).
 
 This is in contrast to **passive** detection where we simplistically count the numnber of apples based on the reflection of radiant light. 
 - If there were no light, we would not be able to count the apples and there would be no physical math
@@ -141,6 +141,8 @@ This was used by Socrates as a questioning method to reveal the mental pattern o
 So we can say that active detection on particles is **particle dialectics**. 
 
 This is done by imposing the pure aether, since it is the superior layer.
+
+This is done by Qualimath which extracts more information than math because Qualimath focuses on the wave nature or essence of the objects in question and not their apparent discrete objectification.
 
 
 ## Modern Physics Lacks Active Detection of the Aether (and even the passive detection from Spacetime*)
