@@ -3,7 +3,8 @@ heading: The Einstein Scam Part 2
 title: "The Fallacy of the Constant Speed of Light"
 # date: 2024-12-06
 image: /photos/physics/messier87.jpg
-description: "Science is pure objectiveness. The problem is that the universe is subjective and its core is actually paradoxical"
+description: ""
+# Science is pure objectiveness. The problem is that the universe is subjective and its core is actually paradoxical
 weight: 3
 writer:
   name: Juan
@@ -151,3 +152,19 @@ In a nutshell:
 - time is mental but can be measured either mentally or physically
   - for example, close your eyes for a few seconds then open them then guess how many seconds elapsed then compare that with an actual stopwatch. This creates 2 times: a mental guess time and a physical stopwatch time
   - the mental time is superior
+
+
+
+### The Sassani Proof
+
+The Sassani assert that the current positions of the stars are not their actual positions due to the bending caused by space. 
+
+{{< q a="Bashar" c="Stretching Your Limits, Jan 7, 1995" >}}
+**The positions of galaxies and stars are not where they are at all.** 
+- Many of the stars you think are so far away are actually closer.
+- Some that are appearing to be closer are much farther away.
+
+**There is much gravitational bending that distorts the way you see the pattern of the heavens.**
+
+When you actually finally get out there among the stars, it's going to take a very different shape when you actually find out that the light from all these stars has been distorted and crisscrossed in many different directions. The constellational patterns don't actually look the way you think they do at all.
+{{< /q >}}
