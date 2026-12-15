@@ -144,6 +144,9 @@ This is done by imposing the pure aether, since it is the superior layer.
 
 This is done by Qualimath which extracts more information than math because Qualimath focuses on the wave nature or essence of the objects in question and not their apparent discrete objectification.
 
+{{< n n="We also have an economic version as economic dialectics wherein our moneyless system gets the *economic vibration* of each buyer and seller in real time through haggling and bargaining" >}}
+
+
 
 ## Modern Physics Lacks Active Detection of the Aether (and even the passive detection from Spacetime*)
 
