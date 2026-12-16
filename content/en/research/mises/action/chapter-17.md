@@ -16,8 +16,6 @@ Interpersonal exchange is called indirect exchange if, between the commodities a
 
 A medium of exchange which is commonly used as such is called money. The notion of money is vague, as its definition refers to the vague term “commonly used.” There are borderline cases in which it cannot be decided whether a medium of exchange is or is not “commonly” used and should be called money. But this vagueness in the denotation of money in no way affects the exactitude and precision required by praxeological theory. For all that is to be predicated of money is valid for every medium of exchange. It is therefore immaterial whether one preserves the traditional term theory of money or substitutes for it another term. The theory of money was and is always the theory of indirect exchange and of the media of exchange.
 
-1
-
 
 ## 2: Observations on Some Widespread Errors
 
@@ -670,4 +668,3 @@ The constellation of the world’s political and economic affairs enabled the Am
 The characteristic feature of the public discussion of the problems involved is that it carefully avoids mentioning the facts that are causing the extension of the demand for gold. No reference is made to the policies of deficit spending and credit expansion. Instead, complaints are raised about something called “insufficient liquidity” and a shortage of “reserves.” The remedy suggested is more liquidity, to be achieved by “creating” new additional “reserves.” This means it is proposed to cure the effects of inflation by more inflation.
 
 There is need to remember that the policies of the American government and the Bank of England of maintaining on the London gold market a price of 35 dollars for an ounce of gold is the only measure that today prevents the Western nations from embarking upon boundless inflation. These policies are not immediately affected by the size of the various nations’ “reserves.” The plans for new “reserves” seem therefore not to concern directly the problem of the relation of gold to the dollar. They concern it indirectly as they try to divert the public’s attention from the real problem, inflation. For the rest, the official doctrine relies upon the long since discredited balance-of-payments interpretation of monetary troubles.
-

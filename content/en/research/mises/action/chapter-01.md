@@ -15,15 +15,35 @@ CHAPTER 1:  -->
 
 ## 1: Purposeful Action and Animal Reaction
 
-Human action is purposeful behavior. Or we may say: Action is will put into operation and transformed into an agency, is aiming at ends and goals, is the ego’s meaningful response to stimuli and to the conditions of its environment, is a person’s conscious adjustment to the state of the universe that determines his life. Such paraphrases may clarify the definition given and prevent possible misinterpretations. But the definition itself is adequate and does not need complement or commentary.
+Human action is:
+- purposeful behavior
+- will put into operation and transformed into an agency
+- aiming at ends and goals
+- the ego’s meaningful response to stimuli and to the conditions of its environment
+- a person’s conscious adjustment to the state of the universe that determines his life
 
-Conscious or purposeful behavior is in sharp contrast to unconscious behavior, i.e., the reflexes and the involuntary responses of the body’s cells and nerves to stimuli. People are sometimes prepared to believe that the boundaries between conscious behavior and the involuntary reaction of the forces operating within man’s body are more or less indefinite. This is correct only as far as it is sometimes not easy to establish whether concrete behavior is to be considered voluntary or involuntary. But the distinction between consciousness and unconsciousness is nonetheless sharp and can be clearly determined.
+Conscious or purposeful behavior is in sharp contrast to unconscious behavior, i.e., the reflexes and the involuntary responses of the body’s cells and nerves to stimuli. 
 
-The unconscious behavior of the bodily organs and cells is for the acting ego no less a datum than any other fact of the external world. Acting man must take into account all that goes on within his own body as well as other data, e.g., the weather or the attitudes of his neighbors. There is, of course, a margin within which purposeful behavior has the power to neutralize the working of bodily factors. It is feasible within certain limits to get the body under control. Man can sometimes succeed through the power of his will in overcoming sickness, in compensating for the innate or acquired insufficiency of his physical constitution, or in suppressing reflexes. As far as this is possible, the field of purposeful action is extended. If a man abstains from controlling the involuntary reaction of cells and nerve centers, although he would be in a position to do so, his behavior is from our point of view purposeful.
+People believe that the boundaries between conscious behavior and the involuntary reaction of the forces operating within man’s body are indefinite. 
+- This is correct only as far as it is sometimes not easy to establish whether concrete behavior is to be considered voluntary or involuntary.
 
-The field of our science is human action, not the psychological events which result in an action. It is precisely this which distinguishes the general theory of human action, praxeology, from psychology. The theme of psychology is the internal events that result or can result in a definite action. The theme of praxeology is action as such. This also settles the relation of praxeology to the psychoanalytical concept of the subconscious. Psychoanalysis too is psychology and does not investigate action but the forces and factors that impel a man toward a definite action. The psychoanalytical subconscious is a psychological and not a praxeological category. Whether an action stems from clear deliberation, or from forgotten memories and suppressed desires which from submerged regions, as it were, direct the will, does not influence the nature of the action. The murderer whom a subconscious urge (the Id) drives toward his crime and the neurotic whose aberrant behavior seems to be simply meaningless to an untrained observer both act; they like anybody else are aiming at certain ends. It is the merit of psychoanalysis that it has demonstrated that even the behavior of neurotics and psychopaths is meaningful, that they too act and aim at ends, although we who consider ourselves normal and sane call the reasoning determining their choice of ends nonsensical and the means they choose for the attainment of these ends contrary to purpose.
+But the distinction between consciousness and unconsciousness is sharp and can be clearly determined.
 
-The term unconscious, as used by praxeology, and the terms subconscious and unconscious, as applied by psychoanalysis, belong to two different systems of thought and research. Praxeology no less than other branches of knowledge owes much to psychoanalysis. The more necessary is it then to become aware of the line which separates praxeology from psychoanalysis.
+The unconscious behavior of the bodily organs and cells is for the acting ego no less a datum than any other fact of the external world.
+
+Acting man must take into account all that goes on within his own body as well as other data, e.g., the weather or the attitudes of his neighbors. 
+
+There is, of course, a margin within which purposeful behavior has the power to neutralize the working of bodily factors. It is feasible within certain limits to get the body under control. Man can sometimes succeed through the power of his will in overcoming sickness, in compensating for the innate or acquired insufficiency of his physical constitution, or in suppressing reflexes. As far as this is possible, the field of purposeful action is extended. If a man abstains from controlling the involuntary reaction of cells and nerve centers, although he would be in a position to do so, his behavior is from our point of view purposeful.
+
+The field of our science is human action, not the psychological events which result in an action. It is precisely this which distinguishes the general theory of human action, praxeology, from psychology. The theme of psychology is the internal events that result or can result in a definite action. The theme of praxeology is action as such.
+
+This also settles the relation of praxeology to the psychoanalytical concept of the subconscious. Psychoanalysis too is psychology and does not investigate action but the forces and factors that impel a man toward a definite action. The psychoanalytical subconscious is a psychological and not a praxeological category. Whether an action stems from clear deliberation, or from forgotten memories and suppressed desires which from submerged regions, as it were, direct the will, does not influence the nature of the action.
+
+The murderer whom a subconscious urge (the Id) drives toward his crime and the neurotic whose aberrant behavior seems to be simply meaningless to an untrained observer both act; they like anybody else are aiming at certain ends. It is the merit of psychoanalysis that it has demonstrated that even the behavior of neurotics and psychopaths is meaningful, that they too act and aim at ends, although we who consider ourselves normal and sane call the reasoning determining their choice of ends nonsensical and the means they choose for the attainment of these ends contrary to purpose.
+
+The term unconscious, as used by praxeology, and the terms subconscious and unconscious, as applied by psychoanalysis, belong to two different systems of thought and research.
+
+Praxeology no less than other branches of knowledge owes much to psychoanalysis. The more necessary is it then to become aware of the line which separates praxeology from psychoanalysis.
 
 Action is not simply giving preference. Man also shows preference in situations in which things and events are unavoidable or are believed to be so. Thus a man may prefer sunshine to rain and may wish that the sun would dispel the clouds. He who only wishes and hopes does not interfere actively with the course of events and with the shaping of his own destiny. But acting man chooses, determines, and tries to reach an end. Of two things both of which he cannot have together he selects one and gives up the other. Action therefore always involves both taking and renunciation.
 
@@ -36,21 +56,40 @@ We may say that action is the manifestation of a man’s will. But this would no
 
 ## 2: The Prerequisites of Human Action
 
-We call contentment or satisfaction that state of a human being which does not and cannot result in any action. Acting man is eager to substitute a more satisfactory state of affairs for a less satisfactory. His mind imagines conditions which suit him better, and his action aims at bringing about this desired state. The incentive that impels a man to act is always some uneasiness.
+Contentment or satisfaction is that state of a human which does not and cannot result in any action.
+
+Acting man is eager to substitute a more satisfactory state of affairs for a less satisfactory. 
+
+His mind imagines conditions which suit him better, and his action aims at bringing about this desired state. The incentive that impels a man to act is always some uneasiness.
 
 A man perfectly content with the state of his affairs would have no incentive to change things. He would have neither wishes nor desires; he would be perfectly happy. He would not act; he would simply live free from care.
 
 But to make a man act, uneasiness and the image of a more satisfactory state alone are not sufficient. A third condition is required: the expectation that purposeful behavior has the power to remove or at least to alleviate the felt uneasiness. In the absence of this condition no action is feasible. Man must yield to the inevitable. He must submit to destiny.
 
-These are the general conditions of human action. Man is the being that lives under these conditions. He is not only Homo sapiens, but no less Homo agens. Beings of human descent who either from birth or from acquired defects are unchangeably unfit for any action (in the strict sense of the term and not merely in the legal sense) are practically not human. Although the statutes and biology consider them to be men, they lack the essential feature of humanity. The newborn child too is not an acting being. It has not yet gone the whole way from conception to the full development of its human qualities. But at the end of this evolution it becomes an acting being.
+These are the general conditions of human action. Man is the being that lives under these conditions. He is not only Homo sapiens, but no less Homo agens. Beings of human descent who either from birth or from acquired defects are unchangeably unfit for any action (in the strict sense of the term and not merely in the legal sense) are practically not human.
+
+Although the statutes and biology consider them to be men, they lack the essential feature of humanity. The newborn child too is not an acting being. It has not yet gone the whole way from conception to the full development of its human qualities. But at the end of this evolution it becomes an acting being.
+
 
 ### Happiness
 
-In colloquial speech we call a man “happy” who has succeeded in attaining his ends. A more adequate description of his state would be that he is happier than he was before. There is however no valid objection to a usage that defines human action as the striving for happiness.
+A man is “happy” if he has succeeded in attaining his ends.
 
-But we must avoid current misunderstandings. The ultimate goal of human action is always the satisfaction of the acting man’s desire. There is no standard of greater or lesser satisfaction other than individual judgments of value, different for various people and for the same people at various times. What makes a man feel uneasy and less uneasy is established by him from the standard of his own will and judgment, from his personal and subjective valuation. Nobody is in a position to decree what should make a fellow man happier.
+Human action is the striving for happiness.
 
-To establish this fact does not refer in any way to the antitheses of egoism and altruism, of materialism and idealism, of individualism and collectivism, of atheism and religion. There are people whose only aim is to improve the condition of their own ego. There are other people with whom awareness of the troubles of their fellow men causes as much uneasiness as or even more uneasiness than their own wants. There are people who desire nothing else than the satisfaction of their appetites for sexual intercourse, food, drinks, fine homes, and other material things. But other men care more for the satisfactions commonly called “higher” and “ideal.” There are individuals eager to adjust their actions to the requirements of social cooperation; there are, on the other hand, refractory people who defy the rules of social life. There are people for whom the ultimate goal of the earthly pilgrimage is the preparation for a life of bliss. There are other people who do not believe in the teachings of any religion and do not allow their actions to be influenced by them.
+The ultimate goal of human action is always the satisfaction of the acting man’s desire.
+
+This standard of satisfaction is the individual judgments of value, which is different for various people and for the same people at various times.
+
+What makes a man feel uneasy and less uneasy is established by him from the standard of his own will and judgment, from his personal and subjective valuation. Nobody is in a position to decree what should make a fellow man happier.
+
+To establish this fact does not refer in any way to the antitheses of egoism and altruism, of materialism and idealism, of individualism and collectivism, of atheism and religion.
+
+There are people whose only aim is to improve the condition of their own ego. There are other people with whom awareness of the troubles of their fellow men causes as much uneasiness as or even more uneasiness than their own wants. There are people who desire nothing else than the satisfaction of their appetites for sexual intercourse, food, drinks, fine homes, and other material things. But other men care more for the satisfactions commonly called “higher” and “ideal.” 
+
+There are individuals eager to adjust their actions to the requirements of social cooperation; there are, on the other hand, refractory people who defy the rules of social life. 
+
+There are people for whom the ultimate goal of the earthly pilgrimage is the preparation for a life of bliss. There are other people who do not believe in the teachings of any religion and do not allow their actions to be influenced by them.
 
 Praxeology (study of purposeful action) is indifferent to the ultimate goals of action. Its findings are valid for all kinds of action irrespective of the ends aimed at. It is a science of means, not of ends. It applies the term happiness in a purely formal sense.
 
@@ -201,4 +240,3 @@ Some philosophies advise men to seek as the ultimate end of conduct the complete
 Such is the essence of the teachings of various Indian philosophies, especially of Buddhism, and of Schopenhauer. Praxeology does not comment upon them. It is neutral with regard to all judgments of value and the choice of ultimate ends. Its task is not to approve or to disapprove, but to describe what is.
 
 The subject matter of praxeology is human action. It deals with acting man, not with man transformed into a plant and reduced to a merely vegetative existence.
-

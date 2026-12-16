@@ -32,7 +32,15 @@ Our civilization is inseparably linked with our methods of economic calculation.
 
 ## 2: Economic Calculation and the Science of Human Action
 
-The evolution of capitalist economic calculation was the necessary condition for the establishment of a systematic and logically coherent science of human action. Praxeology and economics have a definite place in the evolution of human history and in the process of scientific research. They could only emerge when acting man had succeeded in creating methods of thinking that made it possible to calculate his actions. The science of human action was at the beginning merely a discipline dealing with those actions which can be tested by monetary calculation. It dealt exclusively with what we may call the orbit of economics in the narrower sense, that is, with those actions which within a market society are transacted by the intermediary of money. The first steps on the way to its elaboration were odd investigations concerning currency, moneylending, and the prices of various goods. The knowledge conveyed by Gresham’s Law, the first crude formulations of the quantity theory of money—such as those of Bodin and Davanzati—and the Law of Gregory King mark the first dawn of the cognition that regularity of phenomena and inevitable necessity prevail in the field of action. The first comprehensive system of economic theory, that brilliant achievement of the classical economists, was essentially a theory of calculated action. It drew implicitly the borderline between what is to be considered economic and what extra-economic along the line which separates action calculated in monetary terms from other action. Starting from this basis, the economists were bound to widen step by step the field of their studies until they finally developed a system dealing with all human choices, a general theory of action.
+The evolution of capitalist economic calculation was the necessary condition for the establishment of a systematic and logically coherent science of human action. 
+
+Praxeology and economics have a definite place in the evolution of human history and in the process of scientific research. They could only emerge when acting man had succeeded in creating methods of thinking that made it possible to calculate his actions. The science of human action was at the beginning merely a discipline dealing with those actions which can be tested by monetary calculation. 
+
+It dealt exclusively with what we may call the orbit of economics in the narrower sense, that is, with those actions which within a market society are transacted by the intermediary of money.
+
+The first steps on the way to its elaboration were odd investigations concerning currency, moneylending, and the prices of various goods. The knowledge conveyed by Gresham’s Law, the first crude formulations of the quantity theory of money—such as those of Bodin and Davanzati—and the Law of Gregory King mark the first dawn of the cognition that regularity of phenomena and inevitable necessity prevail in the field of action. 
+
+The first comprehensive system of economic theory, that brilliant achievement of the classical economists, was essentially a theory of calculated action. It drew implicitly the borderline between what is to be considered economic and what extra-economic along the line which separates action calculated in monetary terms from other action. Starting from this basis, the economists were bound to widen step by step the field of their studies until they finally developed a system dealing with all human choices, a general theory of action.
 
 
 <!-- 1.
@@ -396,9 +404,4 @@ No practical calculation can ever be precise. The formula underlying the process
 Loans, in this context, mean funds borrowed from those who have money available for lending. We do not refer here to credit expansion of which the main vehicle in present-day America is borrowing from the commercial banks.
 
 8.
-The most popular of these doctrines is crystallized in the phrase: A public debt is no burden because we owe it to ourselves. If this were true, then the wholesale obliteration of the public debt would be an innocuous operation, a mere act of bookkeeping and accountancy. The fact is that the public debt embodies claims of people who have in the past entrusted funds to the government against all those who are daily producing new wealth. It burdens the producing strata for the benefit of another part of the people. It is possible to free the producers of new wealth from this burden by collecting the taxes required for the payments exclusively from the bondholders. But this means undisguised repudiation.
-
-
- -->
-
-
+The most popular of these doctrines is crystallized in the phrase: A public debt is no burden because we owe it to ourselves. If this were true, then the wholesale obliteration of the public debt would be an innocuous operation, a mere act of bookkeeping and accountancy. The fact is that the public debt embodies claims of people who have in the past entrusted funds to the government against all those who are daily producing new wealth. It burdens the producing strata for the benefit of another part of the people. It is possible to free the producers of new wealth from this burden by collecting the taxes required for the payments exclusively from the bondholders. But this means undisguised repudiation -->

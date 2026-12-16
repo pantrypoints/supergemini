@@ -12,11 +12,21 @@ c: "firebrick"
 
 ## 1: Science and Life
 
-It is customary to find fault with modern science because it is wertfrei, it abstains from expressing judgments of value. Living and acting man, we are told, has no use for Wertfreiheit; he needs to know what he should aim at. If science does not answer this question, it is sterile. However, the objection is unfounded. Science does not value, but it provides acting man with all the information he may need with regard to his valuations. It keeps silence only when the question is raised whether life itself is worth living.
+It is customary to find fault with modern science because it is wertfrei, it abstains from expressing judgments of value. 
 
-This question, of course, has been raised too and will always be raised. What is the meaning of all these human endeavors and activities if in the end nobody can escape death and decomposition? Man lives in the shadow of death. Whatever he may have achieved in the course of his pilgrimage, he must one day pass away and abandon all that he has built. Each instant can become his last. There is only one thing that is certain about the individual’s future—death. Seen from the point of view of this ultimate and inescapable outcome, all human striving appears vain and futile.
+Living and acting man has no use for Wertfreiheit.
 
-Moreover, human action must be called inane even when judged merely with regard to its immediate goals. It can never bring full satisfaction; it merely gives for an evanescent instant a partial removal of uneasiness. As soon as one want is satisfied, new wants spring up and ask for satisfaction. Civilization, it is said, makes people poorer, because it multiplies their wishes and does not soothe, but kindles, desires. All the busy doings and dealings of hard-working men, their hurrying, pushing, and bustling are nonsensical, for they provide neither happiness nor quiet. Peace of mind and serenity cannot be won by action and secular ambition, but only by renunciation and resignation. The only kind of conduct proper to the sage is escape into the inactivity of a purely contemplative existence.
+He needs to know what he should aim at.
+
+If science does not answer this question, it is sterile. However, the objection is unfounded. Science does not value, but it provides acting man with all the information he may need with regard to his valuations. It keeps silence only when the question is raised whether life itself is worth living.
+
+This question has been raised too and will always be raised. What is the meaning of all these human endeavors and activities if in the end nobody can escape death and decomposition?
+
+Man lives in the shadow of death. Whatever he may have achieved in the course of his pilgrimage, he must one day pass away and abandon all that he has built. Each instant can become his last. There is only one thing that is certain about the individual’s future—death. Seen from the point of view of this ultimate and inescapable outcome, all human striving appears vain and futile.
+
+Human action must be called inane even when judged merely with regard to its immediate goals. It can never bring full satisfaction; it merely gives for an evanescent instant a partial removal of uneasiness. 
+
+As soon as one want is satisfied, new wants spring up and ask for satisfaction. Civilization, it is said, makes people poorer, because it multiplies their wishes and does not soothe, but kindles, desires. All the busy doings and dealings of hard-working men, their hurrying, pushing, and bustling are nonsensical, for they provide neither happiness nor quiet. Peace of mind and serenity cannot be won by action and secular ambition, but only by renunciation and resignation. The only kind of conduct proper to the sage is escape into the inactivity of a purely contemplative existence.
 
 Yet all such qualms, doubts, and scruples are subdued by the irresistible force of man’s vital energy. True, man cannot escape death. But for the present he is alive; and life, not death, takes hold of him. Whatever the future may have in store for him, he cannot withdraw from the necessities of the actual hour. As long as a man lives, he cannot help obeying the cardinal impulse, the élan vital. It is man’s innate nature that he seeks to preserve and to strengthen his life, that he is discontented and aims at removing uneasiness, that he is in search of what may be called happiness. In every living being there works an inexplicable and nonanalyzable Id. This Id is the impulsion of all impulses, the force that drives man into life and action, the original and ineradicable craving for a fuller and happier existence. It works as long as man lives and stops only with the extinction of life.
 
@@ -24,7 +34,9 @@ Human reason serves this vital impulse. Reason’s biological function is to pre
 
 Hence all talk about the primacy of irrational elements is vain. Within the universe the existence of which our reason cannot explain, analyze, or conceive, there is a narrow field left within which man is capable of removing uneasiness to some extent. This is the realm of reason and rationality, of science and purposive action. Neither its narrowness nor the scantiness of the results man can obtain within it suggest the idea of radical resignation and lethargy. No philosophical subtleties can ever restrain a healthy individual from resorting to actions which—as he thinks—can satisfy his needs. It may be true that in the deepest recesses of man’s soul there is a longing for the undisturbed peace and inactivity of a merely vegetative existence. But in living man these desires, whatever they may be, are outweighed by the urge to act and to improve his own condition. Once the forces of resignation get the upper hand, man dies; he does not turn into a plant.
 
-It is true, praxeology and economics do not tell a man whether he should preserve or abandon life. Life itself and all the unknown forces that originate it and keep it burning are an ultimate given, and as such beyond the pale of human science. The subject matter of praxeology is merely the essential manifestation of human life, viz., action.
+Praxeology and economics do not tell a man whether he should preserve or abandon life.
+
+Life itself and all the unknown forces that originate it and keep it burning are an ultimate given, and as such beyond the pale of human science. The subject matter of praxeology is merely the essential manifestation of human life, viz., action.
 
 
 ## 2: Economics and Judgments of Value
@@ -50,9 +62,13 @@ In this sense we may say that economics is apolitical or nonpolitical, although 
 
 ## 3: Economic Cognition and Human Action
 
-Man’s freedom to choose and to act is restricted in a threefold way. There are first the physical laws to whose unfeeling absoluteness man must adjust his conduct if he wants to live. There are second the individual’s innate constitutional characteristics and dispositions and the operation of environmental factors; we know that they influence both the choice of the ends and that of the means, although our cognizance of the mode of their operation is rather vague. There is finally the regularity of phenomena with regard to the interconnectedness of means and ends, viz., the praxeological law as distinct from the physical and from the physiological law.
+Man’s freedom to choose and to act is restricted in a threefold way. There are first the physical laws to whose unfeeling absoluteness man must adjust his conduct if he wants to live. 
 
-The elucidation and the categorial and formal examination of this third class of the laws of the universe is the subject matter of praxeology and its hitherto best-developed branch, economics. The body of economic knowledge is an essential element in the structure of human civilization; it is the foundation upon which modern industrialism and all the moral, intellectual, technological, and therapeutical achievements of the last centuries have been built. It rests with men whether they will make the proper use of the rich treasure with which this knowledge provides them or whether they will leave it unused. But if they fail to take the best advantage of it and disregard its teachings and warnings, they will not annul economics; they will stamp out society and the human race.
+There are second the individual’s innate constitutional characteristics and dispositions and the operation of environmental factors; we know that they influence both the choice of the ends and that of the means, although our cognizance of the mode of their operation is rather vague. There is finally the regularity of phenomena with regard to the interconnectedness of means and ends, viz., the praxeological law as distinct from the physical and from the physiological law.
+
+The elucidation and the categorial and formal examination of this third class of the laws of the universe is the subject matter of praxeology and its hitherto best-developed branch, economics. 
+
+The body of economic knowledge is an essential element in the structure of human civilization; it is the foundation upon which modern industrialism and all the moral, intellectual, technological, and therapeutical achievements of the last centuries have been built. It rests with men whether they will make the proper use of the rich treasure with which this knowledge provides them or whether they will leave it unused. But if they fail to take the best advantage of it and disregard its teachings and warnings, they will not annul economics; they will stamp out society and the human race.
 
 
 
