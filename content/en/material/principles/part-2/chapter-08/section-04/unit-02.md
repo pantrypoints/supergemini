@@ -9,8 +9,6 @@ icon: "Juan"
 ---
 
 
-
-
 [Comets](https://en.wikipedia.org/wiki/Comet) are small objects that traverse a stellar system with or without an orbit, producing a 'tail' from 'outgassing'. 
 
 These are opposed to:
@@ -28,7 +26,7 @@ Both Cartesian and Newtonian Physics base the eccentricity of a comet's orbit on
 
 
 
-Somehow, Newton attacks the Cartesian system by imagining that a Spacetime Vortex (represented by our solar system) will force a comet into a circular orbit instead of an elliptical one.
+Somehow, Newton attacks the Cartesian system by imagining that a spacetime or aethereal vortex (represented by our solar system) will force a comet into a circular orbit instead of an elliptical one.
 
 {{< q a="Newton" c="Principia Mathematica, General Scholium" >}}
 The motions of the comets are exceedingly regular, are governed by the same laws with the motions of the planets, and can by **no means** be accounted for by the hypothesis of vortices.
@@ -37,36 +35,69 @@ Comets are carried with **very eccentric** motions through all parts of the heav
 {{< /q >}}
 
 
-But that will be the logic of someone who does not know that **the comet's entry momentum into Solar System 1 is dictated by the Solar System 2 where it exited**. 
+But that will be the logic of someone who does not know that there are 2 kinds of comets:
+
+1. Intrastellar -- these stay within a solar system by going around its star
+2. Interstellar -- these come from outside and pass through 
+
+Newton's 'matter-based-gravity' applies best to intrastellar like Halley's comet
+
+Descartes' 'vortex-based-gravity' applies best to interstelllar like 3I/ATLAS
+
+The 18th century had data on both interstellar and intrastellar comets. 
+- The Interstellar ones were the Great Comet of 1577 and that of 1618
+- The Intrastellar ones were Halley's and Encke's Comet
+
+But because the Europeans in the 18th century became materialistic and selfish, Newton's system won and only interstellar ones were regarded. This blocks out the rest of the universe, consistent with a self-centered mentality. This is consistent with science which replaced natural philosophy, being matter-based and ignoring spirit. 
 
 
-## How a Comet Traverses Solar Systems
+<!-- **the comet's entry momentum into Solar System 1 is dictated by the Solar System 2 where it exited**.  -->
 
-When comet `2` (along orange line below) enters `Stellar System F`, its momentum comes from the qosts that push it from `Solar System S` that it just exited. 
 
-{{< img src="/graphics/physics/vortices.jpg" alt="Comets in Solar Systems" cap="The a single set of coherent principles" >}}
+## How an Interstellar Comet Traverses Solar Systems
 
-This literally adds matter, as mass, to `Stellar System F` and reduces them in `Solar System S`. This creates gravitational changes in both systems because there is no void either. 
+Comet `N`  starts as stellar system `S`. It enters stellar system `F` (along orange line below) at `2`. Its momentum comes from the space particles or aether that push it from `Solar System S` that it just exited. 
 
-- The comet will either pass through `Solar System 1` if the momentum from its speed is strong enough to resist the speed of the qosts from `Stellar System F`.
-- The comet will fall into an eccentric orbit if its speed is not faster than those of `Stellar System F`. This is similar to failing the escape velocity in a planet. 
+{{< img src="/graphics/physics/vortices.jpg" alt="Comets in Solar Systems" cap="" >}}
+
+This literally adds matter, as mass, to stellar system `F` and reduces them in solar system `S` according to Decartes' conservation laws. Unlike Physics which has no reason for conservation laws, Decartes cites the cause as the Universe being a single entity called God where a change in one part creates a change in another part, with the parts generated from Itself.
+
+This creates aethereal changes in both systems which manifests as gravitational changes.
+
+<!-- because there is no void either.  -->
+
+- The comet will either pass through stellar system `F` if its speed is fast enough to resist the speed of the aether or space particles rotating around stellar system `F`.
+- The comet will fall into an eccentric orbit if its speed is less than those of stellar system `F`. This is similar to failing the escape velocity in a planet. 
 
 
 ## Climate Change
 
 The entry of a comet increases:
-- the mass within a solar system in proportion to the comet's size
-- the gravitational displacement, from the displaced qost, in proportion to the comet's speed.
+- the mass within a solar system in proportion to the comet's size and material density (volume of 3rd Element or atoms versus 2nd Element or space particles)
+- the aethereal displacement, from the displaced space particles or aether, in proportion to the comet's speed.
+  - This displacement manifests as increased gravity
   - A fast bowling ball can topple more pins than a very slow one 
 
 Atmospheric events are primarily affected by gravitational effects of the spatial layer and only secondarily affected by the heat and magnetism of the radiant layer.  
 
-In fact, it is gravity from mosts that keeps our atmosphere where it is. 
+In fact, it is gravity from the aether that goes around the Earth keeps our atmosphere where it is. 
 - The atmosphere of Mars was taken away by planetary bodies, such as large asteroids or planetoids, that passed near it.  
 
+This is why a large, fast comet coming near a planet will alter its atmospheric conditions. This is proven by:
+- The Great Famine of 1315–1317 being caused by the Comet of 1315
+- The Great Comet of 1680 causing harsh winters
 
-A comet coming near a planet will alter its atmospheric conditions. 
 
+We hypothesize that the 4-year extreme drought from 1471 to 1474 in Europe was caused by the [Great Comet of 1472](https://en.wikipedia.org/wiki/Great_Comet_of_1472) which was visible from Dec 25, 1471 to March 1, 1472.
+- This is because it took roughly 4 years for it to cross our immediate solar system (within Pluto or Neptune), assuming it was traveling at 60km/s
+<!-- - This is why the peak of the drought happened in summer 1473 -->
+
+
+Newton and Einstein did not know the mechanics of space particles and so could not connect comets to climate change.
+
+
+
+ <!-- lasted about four years (from ), peaking with a continuous 14-month dry spell from 1473 into early 1474. -->
 
 <!-- This is a problem because all spacetime in that solar system **has to rearrange to accomodate the increase**. 
 
@@ -74,9 +105,9 @@ This means that planets get an extremely tiny added push since gravity is a push
 
 This added push might be enough to affect a planet's atmosphere which is the first planetary region affected by the push.  -->
 
-This then might lead to changes in weather or climate while that comet is within the solar system. This is why comets are associated with climate change more than asteroids or meteorites since the latter are not "foreigners" to the solar system.
+<!-- This then might lead to changes in weather or climate while that comet is within the solar system. This is why comets are associated with climate change more than asteroids or meteorites since the latter are not "foreigners" to the solar system.
 
-This is possibly how the [Great Comet of 1472](https://en.wikipedia.org/wiki/Great_Comet_of_1472) could have contributed to the cold spell from 1430s and how those of 1556 and 1577 caused that of the 1560s. 
+This is possibly how  could have contributed to the cold spell from 1430s and how those of 1556 and 1577 caused that of the 1560s.  -->
 
-Newton and Einstein did not know the mechanics of space particles and so could not connect comets to climate change.
+
 

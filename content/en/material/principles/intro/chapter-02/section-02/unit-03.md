@@ -27,7 +27,7 @@ The gravitational signature within the identity space has differences from other
 Domain | Density | Name | Examples
 --- | --- | --- | ---
 Physical | 1 | Identity | quarks, photons, point-particles, non minerals
-Physical | 2 | Self | minerals, plants, animals
+Physical | 2 | Self | minerals*, plants, animals
 Physical | 3 | Collective | humans, rational aliens
 Quasi-Physical | 4 | Lower Mind | advanced humans and aliens (have beyond-physical powers)
 Metaphysical | 5 | Higher Mind | non physical beings
@@ -36,7 +36,8 @@ Metaphysical |  7 | Brahma or Oversoul | Everything, The Supreme
 Void |  8 | Pre-Existential | The One, The Absolute
 
 
-{{< i a="Densities" s="/graphics/material/multiwaves.jpg" c="Densities are waves within waves just like how the lower Layers are within the upper Layers" >}}
+
+{{< i a="Densities" s="/graphics/physics/multiwaves.jpg" c="Densities are waves within waves just like how the lower Layers are within the upper Layers" >}}
 
 
 These densities are perception waves within bigger perception waves, as the range that the Supreme can assume. 
@@ -83,4 +84,4 @@ Humans are 4th density and so can experience 5th dimension as alternate realitie
 
 Advanced beings, such as the Sassani, are 5th density and so can experience different universes including non physical ones. 
 
-
+* In some cases, we classify minerals as 1st density and in other cases in 2nd density. This is merely whether the mineral is tapped for percetible energies or not. For example, the natural quartz crystal in a mountain is 1st density. But the same quartz crystal fashioned into a crystal ball for remote viewing is 2nd density because the perception ability of the crystal is tapped. In contrast, a concrete block cannot be used for remove viewing and so it stays in 1st density. Likewise a dead body is 1st density but a living human is 3rd density.
