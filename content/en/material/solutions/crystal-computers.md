@@ -20,11 +20,9 @@ Microchips get faster by squeezing the amount of transistors per area.
 
 A Pentium 4 has 42 million transistors in an area of 217 mm<sup>2</sup>. IBM’s most advanced 2-nanometer (nm) chip can put 333 million transistors per mm<sup>2</sup>.
 
-
 The problem is that there is a physical limit on how small things can get and how much heat materials can take.
 
-{{< img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moore%27s_Law_Transistor_Count_1970-2020.png/1024px-Moore%27s_Law_Transistor_Count_1970-2020.png" >}}
-
+<!-- {{< img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moore%27s_Law_Transistor_Count_1970-2020.png/1024px-Moore%27s_Law_Transistor_Count_1970-2020.png" >}} -->
 
 
 Electrons travel slowly and so a larger CPU will also make it slower. This is why the increase in speed is [estimated to end by 2036](https://analyticsindiamag.com/does-moores-law-still-hold-water/).
@@ -160,6 +158,8 @@ All these features imply that there must be at least 3 Solar Eyes orbiting the E
 
 The Sassani already use this system which they call Epsilon, Epiphany, and Eclipse.
 
+{{< youtube iXiLf_klCWo >}}
+
 
 ## The Stellar Eye
 
@@ -195,3 +195,4 @@ This solution uses 2 Cartesian principles:
 The process will produce less heat and can be increased in size since light travels much faster than electrons. 
 
 We envision a crystal server "Solar Eye" floating in orbit, as orbital computing as opposed to cloud computing, to harness the sun for both power and data-material. A transmitter on Earth will teleport the packets to the server which will then be processed and saved in glass to be teleported back down to Earth. In this way, most computing can be done in orbit, reducing the need for power-hungry electronic computers on Earth. Rather, most computers will just be a mobile client that connects to orbital computing. This will reduce global warming significantly, in conjunction with nuclear fusion which will also be unlocked by Cartesian Physics.  -->
+
