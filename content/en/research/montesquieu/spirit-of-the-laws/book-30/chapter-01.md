@@ -2,11 +2,13 @@
 heading: "Chapters 1-2"
 title: "The Source of feudal Laws"
 weight: 4
-description: "Commerce was transferred to Jews who were covered with infamy."
+description: "The feudal laws form a very beautiful prospect."
 c: "seagreen"
+tags: ['feudal laws']
 contributors: ['Montesquieu']
 icon: "Montesquieu"
 ---
+
 
 
 The feudal laws form a very beautiful prospect.
@@ -25,7 +27,7 @@ These two authors agree so perfectly with the codes still extant of the laws of 
 
 
 
-### Chapter 3: The Origin of Vassalage
+## Chapter 3: The Origin of Vassalage
 
 Caesar said that:
 - **the Germans neglected agriculture. Most of them lived on milk, cheese, and flesh.**
@@ -33,7 +35,7 @@ Caesar said that:
 - the princes and magistrates of each nation allotted what portion of land they pleased, to individuals, and obliged them the year following to remove to some other part.
 
 
-#### The Nomadic Vassals
+### The Nomadic Vassals
 
 Tacitus says that each prince had men attached to his service, and followed him wherever he went.
 
@@ -53,7 +55,7 @@ Their name becomes famous at home, and among neighbouring nations, when they exc
 
  If a city be at peace, the princes go to those who are at w= ar; and it is thus they retain a great number of friends. 
 
- To these they giv= e the war-horse and the terrible javelin. Their pay consists in coarse but = plentiful repasts. The prince supports his liberality merely by war and plu= nder. 
+ To these they give the war-horse and the terrible javelin. Their pay consists in coarse but = plentiful repasts. The prince supports his liberality merely by war and plu= nder. 
 
  You might easier persuade them to attack an enemy, and to expose them= selves to the dangers of war, than to cultivate the land, or to attend to the cares of husbandry; they refuse to acquire by sweat what they can purcha= se with blood.
 
@@ -62,7 +64,7 @@ Thus, the Germans had vassals, but no fiefs. They had no fiefs, because the prin
 There were vassals, because there were trusty men who being bound by their word engaged to follow the prince to the field, and did very near the same service as was afterwards performed for the fiefs.
 
 
-### CHAP. 4: The First Race
+## Chapter 4: The First Race
 
 Caesar says, that when any of the princes declared to the assembly that he intended expedition, he asked them to follow him.
 
@@ -85,7 +87,7 @@ But these lands and spoils were incessantly given away, causing their lands to i
 The monarchy moved by springs, which they were continually obliged to wind up.
 
 
-### CHAP. V: The Conquests of the Franks.
+## Chapter 5: The Conquests of the Franks
 
 When the Franks took possession of Gaul, they did not turn it into fiefs as previously thought. 
 
@@ -96,4 +98,3 @@ It is false that the Barbarians made a general regulation establishing in all pa
 <!-- , is as false as the principl= e from which it is derived.  -->
 
 If at a time when the fiefs were precarious, al= l the lands of the kingdom had been fiefs or dependencies of fiefs, and all= the men in the kingdom vassals or bondmen, subordinate to vassals; as the = person that has property is every possessed of power, the king who continually disposed of the fiefs, that is, of the only property then existing, wou= ld have been as arbitrary a monarch as the Grand Seignior; which is absolut= ely contradictory to all history.
-

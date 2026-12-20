@@ -18,7 +18,7 @@ Last December 27, I came up with a draft theory of gravitational relativity* der
 {{< n n="Update August 2024: This eventually became the Elastic Theory of Gravity" >}}
 
 
-{{< i s="/covers/kepler.jpg" a="Kepler" >}}
+{{< i s="/photos/physics/kepler.jpg" a="Kepler" >}}
 
 
 His three laws of planetary motion were based on his Mysterium Cosmographicum which used "celestial harmonies". 
@@ -26,7 +26,6 @@ His three laws of planetary motion were based on his Mysterium Cosmographicum wh
 He called gravity as "kinships" and gravitational systems (solar system, galaxies, clusters) as "marriages" of "spheres" which have similarities to Schwarzchild radii.
 
 
-{{< box >}}
 ### Kepler's Laws
 
 1. **Elliptical orbits** 
@@ -41,11 +40,13 @@ He called gravity as "kinships" and gravitational systems (solar system, galaxie
 
 > The square of a sidereal period of a planet is directly proportional to the cube of the semi-major axis of the orbit.
 
-{{< /box >}}
+
+
+### Celestial Harmonies
 
 Nobody could understand his celestial harmonies and so no one realized that they actually had the principles of both special and general relativity.
 
-He explained that there were four kinds of gravity-kinships. Newton discovered one, Einstein discovered two as special and general relativity, and "dark matter" is the fourth. 
+He explained that there were 4 kinds of gravity-kinships. Newton discovered one, Einstein discovered two as special and general relativity, and "dark matter" is the fourth. 
 
 I realized that to understand Kepler, you first have to understand Pythagoras' musical theory which is its base.
 
@@ -62,6 +63,19 @@ From Brahe's accurate observations he derived the three laws of planetary motion
 
 Little did I know that Kepler was born on December 27, 1571. Can his 450th birthday also lead to a rebirth of his ideas? 
 https://www.dw.com/en/astronomical-anniversary-johannes-keplers-legacy/a-60228130
+
+
+
+## Update Dec 2026
+
+We have moved on from Kepler to Descartes since Descartes has more coherent and universal rules of motion.
+
+Kepler Law | Descartes Rules of Motion
+--- | ---
+1 Orbits | 2 Straight or Circle
+2 Area of Orbit | 1 No Void
+3 Ratio of Speed | 1 + 2
+
 
 
 <!-- He called gravity as "kinships" and gravitational systems (solar system, galaxies, clusters) as "marriages" of "spheres" which have similarities to Schwarzchild radii. 

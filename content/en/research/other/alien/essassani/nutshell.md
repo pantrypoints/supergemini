@@ -155,14 +155,16 @@ The most commmon effect is for people to liberate themselves, which they do by q
 {{< /b >}}
 
 
-There are some low vibration high ego people who get attracted by the liberation idea and so they follow Sassani teachings only to get themselves into trouble and even ask about suicide. 
+There are some low vibration high ego people who get attracted by the liberation idea and so they follow Sassani teachings only to get themselves into trouble and even ask about suicide. The Sassani go against suicide by saying "you're already dead" and so just slug it out against your own negative beliefs (i.e. burn your negative beliefs or samskara by will instead of by chance). 
 
 We only recommend Sassani Teachings to high vibration people who:
 - already **have inherent psychic ability or occult powers**
 - are practicing **Buddhists, Hindus, Taoists** as a way to step up faster while being grounded on tried-and-tested systems
-- have made a **clear decision** to upgrade to 4th density and abandon the material safety of 3rd density
+- have made a **clear decision** to upgrade to 4th density and abandon the material safety of 3rd density (i.e. there is more safety in the flow of God or All-There-Is than the safety of static matter which is still God but unflowing)
 
 This is because we classify the synchronicity that comes from following the formula as an **occult power** that separates 4th density beings from 3rd density i.e. 3rd density only has **reason**, but 4th density has **subtler reason** that leads to power and therefore liberation. 
+
+Occult power is deeper or more hidden (Occult means hidden) than psychic power or ability which is more common. For example, "telempathy" is a common psychic ability seen in couples who are very in love. But they are unable to levitate or walk on water like Jesus or be breatharians. 
 
 4th density people are **rare** and so another common effect is isolation, loneliness, and being seen as crazy (which the Sassani regard as a good thing as crazy-good). 
 
