@@ -6,7 +6,7 @@ c: "indigo"
 image: /covers/ra.jpg
 weight: 34
 date: 1981-01-29
-tags: ['densities', 'Orion Group']
+tags: ['densities', 'Orion Group', 'Pyramid, Balancing ', 'George Van Tassel', 'Urantia Book', 'Edgar Cayce']
 ---
 
 
@@ -14,78 +14,87 @@ tags: ['densities', 'Orion Group']
 January 29, 1981
 
 
+## The Effect of Mars Incarnations on Earth
 
 {{< r a="Don Elkins" >}}
-You said the 2nd density strives towards the 3rd density which is the density of self-consciousness or self-awareness. 
-
-The striving takes place through higher 2nd density forms invested by third density beings. Could you explain what you mean by this?{{< /r >}}
+You said the 2nd density strives towards the 3rd density which is the density of self-consciousness or self-awareness. The striving takes place through higher 2nd density forms invested by third density beings. Could you explain what you mean by this?{{< /r >}}
 
 
 {{< l a="Ra" >}}
-3rd density beings clothe some 2nd density beings with self-awareness just like you put on clothes. 
+3rd density beings clothe some 2nd density beings with self-awareness just like you put on clothes. This is often done through **pets**. 
 
-This is often done through pets. 
-
-It has also been done by various other means of investiture. These include many religious practice complexes which personify and send love to various natural 2nd density beings in their group form.{{< /l >}}
-
-
-{{< r a="Don Elkins" >}}When this Earth was 2nd density, how did the 2nd density beings on this Earth become so invested?{{< /r >}}
-
-
-{{< l a="Ra" >}}There was not this type of investment as spoken but the simple 3rd density investment which is the line of spiraling light calling distortion upward from density to density. The process takes longer when there is no investment made by incarnate third density beings.
+It has also been done by various other means of investiture. These include many religious practice complexes which personify and send love to various natural 2nd density beings in their group form.
 {{< /l >}}
 
 
 {{< r a="Don Elkins" >}}
-Then what was the 2nd density form that became Earth-man in the third density? What did he look like in the 2nd density?{{< /r >}}
+When this Earth was 2nd density, how did the 2nd density beings on this Earth become so invested?{{< /r >}}
 
 
 {{< l a="Ra" >}}
-The difference between 2nd- and 3rd density bodily forms would in many cases have been more like one to the other. In the case of Earth the process was interrupted by those who incarnated here from Mars. 
+There was not this type of investment as spoken but the simple 3rd density investment which is the line of spiraling light calling distortion upward from density to density. The process takes longer when there is no investment made by incarnate 3rd density beings.
+{{< /l >}}
 
-They were adjusted by genetic changing and, therefore, there was some difference which was of a very noticeable variety rather than the gradual raising of the bipedal forms upon your 2nd density level to third density level. 
+
+{{< r a="Don Elkins" >}}
+Then what was the 2nd density form that became Earth-man in the 3rd density? What did he look like in the 2nd density?
+{{< /r >}}
+
+
+{{< l a="Ra" >}}
+The difference between 2nd- and 3rd density bodily forms often have been more like one to the other. In the case of the Earth, the process was interrupted by those who incarnated here from Mars. 
+
+They were adjusted by genetic changing. Therefore, there was some noticeable difference rather than the gradual raising of the bipedal forms from 2nd density to 3rd density. 
 
 This has nothing to do with the so-called placement of the soul. This has only to do with the circumstances of the influx of those from that culture.{{< /l >}}
 
 {{< r a="Don Elkins" >}}
-I understand that this occurred 75,000 years ago. 
-
-Then it was our third density process of evolution began. 
-
-Can you tell me the historical development that occurred within this 75,000 years, any particular times or points where the attempts were made to increase the development of this third density?{{< /r >}}
+I understand that this occurred 75,000 years ago. Then it was our 3rd density process of evolution began. Can you tell me the historical development that occurred within this 75,000 years, any particular times or points where the attempts were made to increase the development of this 3rd density?
+{{< /r >}}
 
 
 {{< l a="Ra" >}}
-The first attempt to aid your peoples was 75,000 years ago. 
+1. The first attempt to aid your peoples was 75,000 years ago. 
+2. The next attempt was approximately 58,000 years ago, continuing for a long period with those of Mu. 
+3. The next attempt was approximately 13,000 years ago when some intelligent information was offered to those of Atlantis. This was of the same type of healing and crystal working of which we have spoken previously. 
+4. The next attempt was 11,000 years ago in Egypt. 
 
-The next attempt was approximately 58,000 years ago, continuing for a long period with those of Mu. 
+The same beings which came with us returned approximately 3,500 years later to aid the South American mind/body/spirit social complex once again. However, the pyramids of those cities were not to be used in the appropriate fashion. So this was not pursued further. 
 
-The next attempt was approximately 13,000 years ago when some intelligent information was offered to those of Atlantis.
+There was a landing approximately 3,000 years ago also in South America.
 
-This was of the same type of healing and crystal working of which we have spoken previously. 
-
-The next attempt was 11,000 years ago in Egypt. 
-
-The same beings which came with us returned approximately 3,500 years later in order to attempt to aid the South American mind/body/spirit social complex once again. However, the pyramids of those cities were not to be used in the appropriate fashion. 
-
-Therefore, this was not pursued further. 
-
-There was a landing approximately 3,000 years ago also in your South America.
-
-There were a few attempts to aid your peoples approximately 2,300 years ago in Egypt. The remaining part of the cycle, we have never been gone from your fifth dimension and have been working in this last minor cycle to prepare for harvest.{{< /l >}}
+There were a few attempts to aid your peoples approximately 2,300 years ago in Egypt. The remaining part of the cycle, we have never been gone from your 5th dimension and have been working in this last minor cycle to prepare for harvest.
+{{< /l >}}
 
 
-{{< r a="Don Elkins" >}}Was the Egyptian visit of 11,000 years ago the only one where you actually walked the Earth?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Was the Egyptian visit of 11,000 years ago the only one where you actually walked the Earth?
+{{< /r >}}
 
-{{< l a="Ra" >}}I understand your question distorted in the direction of selves rather than other-selves. We of the vibratory sound complex, Ra, have walked among you only at that time.{{< /l >}}
+{{< l a="Ra" >}}
+Your question is distorted towards selves rather than other-selves. We, Ra, have walked among you only at that time.
+{{< /l >}}
 
 {{< r a="Don Elkins" >}}How many pyramids were built?{{< /r >}}
 
-{{< l a="Ra" >}}There are 6 balancing pyramids and 52 others built for additional healing and initiatory work among your mind/body/spirit social complexes.{{< /l >}}
+{{< l a="Ra" >}}
+There are 6 balancing pyramids and 52 others built for additional healing and initiatory work among your mind/body/spirit social complexes.
+{{< /l >}}
+
+
+### Balancing Pyramid
 
 {{< r a="Don Elkins" >}}What is a balancing pyramid?{{< /r >}}
 
-{{< l a="Ra" >}}Imagine the many force fields of the Earth in their geometrically precise web. Energies stream into the Earth planes from magnetically determined points. Due to growing thought-form distortions in understanding of the Law of One, the planet itself was imbalanced. The balancing pyramidal structures were charged with crystals which drew the appropriate balance from the energy forces streaming into the various geometrical centers of electromagnetic energy which surround and shape the planetary sphere.{{< /l >}}
+{{< l a="Ra" >}}
+Imagine the many force fields of the Earth in their geometrically precise web. 
+
+Energies stream into the Earth planes from magnetically determined points. 
+
+Due to growing thought-form distortions in understanding of the Law of One, the planet itself was imbalanced.
+
+The balancing pyramidal structures were charged with crystals which drew the appropriate balance from the energy forces streaming into the various geometrical centers of electromagnetic energy which surround and shape the planetary sphere.
+{{< /l >}}
 
 {{< r a="Don Elkins" >}}
 Does the balancing refer to balancing of the individual who is initiated in the pyramid or does it refer to the physical balancing of the Earth on its axis in space?{{< /r >}}
@@ -108,14 +117,13 @@ The balancing pyramids were to do what we call increase the life span of entitie
 
 
 {{< l a="Ra" >}}
-Yes. 
-
-However, the pyramids not called by us by the vibrational sound complex, balancing pyramids, were more numerous and were used exclusively for the above purpose and the teach/learning of healers to charge and enable these processes.{{< /l >}}
+Yes.  However, the pyramids not called by us by the vibrational sound complex, balancing pyramids, were more numerous and were used exclusively for the above purpose and the teach/learning of healers to charge and enable these processes.{{< /l >}}
 
 
-{{< r a="Don Elkins" >}}George Van Tassel built a machine in our western desert called an “Integratron.”
+### George Van Tassel
 
-Will this machine work for increasing the life span?{{< /r >}}
+{{< r a="Don Elkins" >}}
+George Van Tassel built a machine in our western desert called an “Integratron.” Will this machine work for increasing the life span?{{< /r >}}
 
 
 {{< l a="Ra" >}}
@@ -130,14 +138,24 @@ No. The machine is incomplete.{{< /l >}}
 
 The Confederation was caused to find the distortion towards non-contact due to the alteration of the vibrational mind complex patterns of the one called George. Thus, the Orion group used Carla. 
 
-However, Carla, though confused, was a mind/body/spirit complex devoted at the heart to service to others, so the, shall we say, worst that could be done was to discredit this source.{{< /l >}}
+However, Carla, though confused, was devoted at the heart to service to others. So the worst that could be done was to discredit this source.
+{{< /l >}}
 
 
-{{< r a="Don Elkins" >}}Would there be any value to the people of this planet now, at this time, to complete this machine?{{< /r >}}
+{{< r a="Don Elkins" >}}
+Would there be any value to people now to complete this machine?
+{{< /r >}}
 
-{{< l a="Ra" >}}The harvest is now. There is not at this time any reason to include efforts along these distortions towards longevity, but rather to encourage distortions toward seeking the heart of self, for this which resides clearly in the violet-ray energy field will determine the harvesting of each mind/body/spirit complex.{{< /l >}}
+{{< l a="Ra" >}}
+The harvest is now. There is not at this time any reason to include efforts along these distortions towards longevity, but rather to encourage distortions toward seeking the heart of self, for this which resides clearly in the violet-ray energy field will determine the harvesting of each mind/body/spirit complex.
+{{< /l >}}
 
-{{< r a="Don Elkins" >}}Going back to the start of this 75,000-year period, there was the harvesting 25,000 years after the start, which would make it 50,000 years ago, I would assume. How many were harvested from our planet at that time?{{< /r >}}
+
+### Harvest Results
+
+{{< r a="Don Elkins" >}}
+Going back to the start of this 75,000-year period, there was the harvesting 25,000 years after the start, which would make it 50,000 years ago. How many were harvested from our planet at that time?
+{{< /r >}}
 
 {{< l a="Ra" >}}None.{{< /l >}}
 
@@ -234,9 +252,16 @@ Yes. We offer the Law of One, the solving of paradoxes, the balancing of love/li
 
 {{< l a="Ra" >}}We cannot share this information, for it would distort your discernment patterns in your future. You may ask about a particular volume.{{< /l >}}
 
-{{< r a="Don Elkins" >}}Who gave the *Urantia Book*?{{< /r >}}
 
-{{< l a="Ra" >}}It came from a series of discarnate entities of your own Earth planes, the so-called inner planes. This material is not passed by the Council.{{< /l >}}
+### Urantia Book and Edgar Cayce
+
+{{< r a="Don Elkins" >}}
+Who gave the *Urantia Book*?
+{{< /r >}}
+
+{{< l a="Ra" >}}
+It came from a series of discarnate entities of your own Earth planes, the so-called inner planes. This material is not passed by the Council.
+{{< /l >}}
 
 {{< r a="Don Elkins" >}}The Edgar Cayce material. Who spoke through Edgar Cayce?{{< /r >}}
 
@@ -244,7 +269,9 @@ Yes. We offer the Law of One, the solving of paradoxes, the balancing of love/li
 
 {{< r a="Don Elkins" >}}Where did the information come from that Edgar Cayce channeled?{{< /r >}}
 
-{{< l a="Ra" >}}The intelligent infinity is brought into intelligent energy from eighth density or the octave. Edgar used this gateway to view the present, which is not the continuum you experience but the potential social memory complex of Earth called the “Akashic Record”.{{< /l >}}
+{{< l a="Ra" >}}
+The intelligent infinity is brought into intelligent energy from 8th density or the octave. Edgar used this gateway to view the present, which is not the continuum you experience but the potential social memory complex of Earth called the “Akashic Record”.
+{{< /l >}}
 
 
 <!-- 14.33 Questioner: Is there anything that we can do to make Carla more comfortable or help during the transmission?

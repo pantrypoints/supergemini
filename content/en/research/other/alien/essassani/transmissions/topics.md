@@ -261,142 +261,142 @@ weight: 1
 | 12/01/1990 | [Blueprint for Change (Message From Our Future)](/research/other/alien/essassani/transmissions/1990/1990-12-01/) |  |
 | 12/16/1990 | [Transformers](/research/other/alien/essassani/transmissions/1990/1990-12-16/) |  |
 | 01/01/1991 | [Lyssa Royal Dialogs with Bashar](/research/other/alien/essassani/transmissions/1991/1991-01-01/) | — |
-| 01/13/1991 | [The Nature of Nature](/research/other/alien/essassani/transmissions/1991/1991-01-13/) | 429/430 |
-| 02/03/1991 | [Eternally Yours](/research/other/alien/essassani/transmissions/1991/1991-02-03/) | 431/432 |
-| 03/10/1991 | [Picking Up The Pieces](/research/other/alien/essassani/transmissions/1991/1991-03-10/) | 433/434 |
+| 01/13/1991 | [The Nature of Nature](/research/other/alien/essassani/transmissions/1991/1991-01-13/) |  |
+| 02/03/1991 | [Eternally Yours](/research/other/alien/essassani/transmissions/1991/1991-02-03/) |  |
+| 03/10/1991 | [Picking Up The Pieces](/research/other/alien/essassani/transmissions/1991/1991-03-10/) |  |
 | 03/23/1991 | [Osaka Japan (Q&A)](/research/other/alien/essassani/transmissions/1991/1991-03-23/) | — |
 | 03/24/1991 | [Invisible and Visible Things](/research/other/alien/essassani/transmissions/1991/1991-03-24/) | — |
 | 04/04/1991 | [Point of Power - Persona Reconstruction](/research/other/alien/essassani/transmissions/1991/1991-04-04/) | — |
 | 04/06/1991 | [Healing the World](/research/other/alien/essassani/transmissions/1991/1991-04-06/) | — |
-| 04/21/1991 | [The Eternal Now](/research/other/alien/essassani/transmissions/1991/1991-04-21/) | 435/436 |
-| 05/12/1991 | [The Three Absolutes¶](/research/other/alien/essassani/transmissions/1991/1991-05-12/) | 437/438 |
+| 04/21/1991 | [The Eternal Now](/research/other/alien/essassani/transmissions/1991/1991-04-21/) | |
+| 05/12/1991 | [The Three Absolutes¶](/research/other/alien/essassani/transmissions/1991/1991-05-12/) |  |
 | 05/23/1991 | [The Three Absolutes II](/research/other/alien/essassani/transmissions/1991/1991-05-23/) | — |
 | 06/14/1991 | [Space Time Travel](/research/other/alien/essassani/transmissions/1991/1991-06-14/) | — |
-| 06/16/1991 | [The Stream](/research/other/alien/essassani/transmissions/1991/1991-06-16/) | 439/440 |
+| 06/16/1991 | [The Stream](/research/other/alien/essassani/transmissions/1991/1991-06-16/) |  |
 | 06/20/1991 | [The Razor's Edge¶](/research/other/alien/essassani/transmissions/1991/1991-06-20/) | The Association: Mind Matter Mirror |
 | 06/22/1991 | [Earth Changes (Private Session with Kent Babcock)](/research/other/alien/essassani/transmissions/1991/1991-06-22/) | — |
 | 06/29/1991 | [Razor's Edge](/research/other/alien/essassani/transmissions/1991/1991-06-29/) | — |
-| 06/30/1991 | [The Razor's Edge](/research/other/alien/essassani/transmissions/1991/1991-06-30/) | 441/442 |
-| 07/14/1991 | [Space Time / Travel](/research/other/alien/essassani/transmissions/1991/1991-07-14/) | 443/444 |
-| 07/28/1991 | [Be Ecstatic](/research/other/alien/essassani/transmissions/1991/1991-07-28/) | 445/446 |
+| 06/30/1991 | [The Razor's Edge](/research/other/alien/essassani/transmissions/1991/1991-06-30/) |  |
+| 07/14/1991 | [Space Time / Travel](/research/other/alien/essassani/transmissions/1991/1991-07-14/) |  |
+| 07/28/1991 | [Be Ecstatic](/research/other/alien/essassani/transmissions/1991/1991-07-28/) |  |
 | 08/11/1991 | [Shattering Old Patterns Wksp](/research/other/alien/essassani/transmissions/1991/1991-08-11/) | 5 Techniques, 40 Year Cycles |
-| 09/01/1991 | [Tipping the Scales](/research/other/alien/essassani/transmissions/1991/1991-09-01/) | 449/450 |
-| 09/15/1991 | [Take Action](/research/other/alien/essassani/transmissions/1991/1991-09-15/) | 451/452 |
+| 09/01/1991 | [Tipping the Scales](/research/other/alien/essassani/transmissions/1991/1991-09-01/) |  |
+| 09/15/1991 | [Take Action](/research/other/alien/essassani/transmissions/1991/1991-09-15/) |  |
 | 09/28/1991 | [Abundance Evolving Times](/research/other/alien/essassani/transmissions/1991/1991-09-28/) | — |
-| 10/06/1991 | [Choices & Opportunities](/research/other/alien/essassani/transmissions/1991/1991-10-06/) | 453/454 |
-| 10/23/1991 | [Darryl/Lyssa Panel Crete/Japanese Gp](/research/other/alien/essassani/transmissions/1991/1991-10-23/) | 455/456 |
-| 10/24/1991 | [Darryl/Lyssa Channel on Mt. Ida Jap/Gp](/research/other/alien/essassani/transmissions/1991/1991-10-24/) | 457 |
-| 01/10/1992 | [The Three Absolutes II](/research/other/alien/essassani/transmissions/1992/1992-01-10/) | 458/459 |
-| 03/13/1992 | [Letting Go & Abundance](/research/other/alien/essassani/transmissions/1992/1992-03-13/) | 460/461 |
-| 04/25/1992 | [Higher Self¶](/research/other/alien/essassani/transmissions/1992/1992-04-25/) | 462/463 |
-| 05/09/1992 | [History 101 (WL Expo)](/research/other/alien/essassani/transmissions/1992/1992-05-09/) | 464 |
-| 05/30/1992 | [Keys of Ascension Wksp (S.F.)](/research/other/alien/essassani/transmissions/1992/1992-05-30/) | 467 |
-| 05/31/1992 | [Electromagnotheric Geography](/research/other/alien/essassani/transmissions/1992/1992-05-31/) | 468/469 |
-| 06/07/1992 | [Keys of Ascension Wksp (Santa Fe)](/research/other/alien/essassani/transmissions/1992/1992-06-07/) | 470/471 |
+| 10/06/1991 | [Choices & Opportunities](/research/other/alien/essassani/transmissions/1991/1991-10-06/) |  |
+| 10/23/1991 | [Darryl/Lyssa Panel Crete/Japanese Gp](/research/other/alien/essassani/transmissions/1991/1991-10-23/) | |
+| 10/24/1991 | [Darryl/Lyssa Channel on Mt. Ida Jap/Gp](/research/other/alien/essassani/transmissions/1991/1991-10-24/) | |
+| 01/10/1992 | [The Three Absolutes II](/research/other/alien/essassani/transmissions/1992/1992-01-10/) |  |
+| 03/13/1992 | [Letting Go & Abundance](/research/other/alien/essassani/transmissions/1992/1992-03-13/) |  |
+| 04/25/1992 | [Higher Self¶](/research/other/alien/essassani/transmissions/1992/1992-04-25/) |  |
+| 05/09/1992 | [History 101 (WL Expo)](/research/other/alien/essassani/transmissions/1992/1992-05-09/) |  |
+| 05/30/1992 | [Keys of Ascension Wksp (S.F.)](/research/other/alien/essassani/transmissions/1992/1992-05-30/) |  |
+| 05/31/1992 | [Electromagnotheric Geography](/research/other/alien/essassani/transmissions/1992/1992-05-31/) |  |
+| 06/07/1992 | [Keys of Ascension Wksp (Santa Fe)](/research/other/alien/essassani/transmissions/1992/1992-06-07/) | |
 | 07/07/1992 | [Electro-Magnetheric Geography](/research/other/alien/essassani/transmissions/1992/1992-07-07/) | — |
-| 08/22/1992 | [Shock Wave¶](/research/other/alien/essassani/transmissions/1992/1992-08-22/) | 472/473 |
-| 09/01/1992 | [Crop Circles (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-01/) | 474/475 |
-| 09/01/1992 | [Seven Stages of Life Wksp (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-01-2/) | 476/477 |
-| 09/18/1992 | [Picking Up The Pieces (Sydney Aust.)](/research/other/alien/essassani/transmissions/1992/1992-09-18/) | 478/479 |
+| 08/22/1992 | [Shock Wave¶](/research/other/alien/essassani/transmissions/1992/1992-08-22/) |  |
+| 09/01/1992 | [Crop Circles (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-01/) |  |
+| 09/01/1992 | [Seven Stages of Life Wksp (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-01-2/) |  |
+| 09/18/1992 | [Picking Up The Pieces (Sydney Aust.)](/research/other/alien/essassani/transmissions/1992/1992-09-18/) |  |
 | 09/22/1992 | [Application](/research/other/alien/essassani/transmissions/1992/1992-09-22/) | — |
 | 09/22/1992 | [Mechanism of Creation](/research/other/alien/essassani/transmissions/1992/1992-09-22-2/) | — |
-| 09/23/1992 | [Alelaide Session (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-23/) | 480/481 |
-| 09/25/1992 | [Perth Explanade (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-25/) | 482/483 |
-| 09/26/1992 | [King's Ambassador (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-26/) | 484/485 |
-| 09/27/1992 | [Perth Workshop (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-27/) | 486/487 |
-| 10/02/1992 | [Terra Cognita (Australia)](/research/other/alien/essassani/transmissions/1992/1992-10-02/) | 488/489 |
-| 10/05/1992 | [Private Group (Australia)](/research/other/alien/essassani/transmissions/1992/1992-10-05/) | 490 |
+| 09/23/1992 | [Alelaide Session (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-23/) |  |
+| 09/25/1992 | [Perth Explanade (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-25/) |  |
+| 09/26/1992 | [King's Ambassador (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-26/) |  |
+| 09/27/1992 | [Perth Workshop (Australia)](/research/other/alien/essassani/transmissions/1992/1992-09-27/) |  |
+| 10/02/1992 | [Terra Cognita (Australia)](/research/other/alien/essassani/transmissions/1992/1992-10-02/) |  |
+| 10/05/1992 | [Private Group (Australia)](/research/other/alien/essassani/transmissions/1992/1992-10-05/) |  |
 | 11/30/1992 | [Opening of the Lost Chamber - Channeling Conference (Japan) [Part 1]](/research/other/alien/essassani/transmissions/1992/1992-11-30/) | — |
 | 12/01/1992 | [Opening of the Lost Chamber - Channeling Conference Q&A (Japan) [Part 2]](/research/other/alien/essassani/transmissions/1992/1992-12-01/) | — |
-| 12/03/1992 | [Andrew's Private II (Egypt)](/research/other/alien/essassani/transmissions/1992/1992-12-03/) | 491 |
-| 12/04/1992 | [Mena House in Cairo, Egypt](/research/other/alien/essassani/transmissions/1992/1992-12-04/) | 492 |
-| 12/27/1992 | [Private Group Sante Fe](/research/other/alien/essassani/transmissions/1992/1992-12-27/) | 493 |
-| 01/22/1993 | [Private Group No. Hollywood](/research/other/alien/essassani/transmissions/1993/1993-01-22/) | 494 |
-| 05/28/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-05-28/) | 495/496 |
-| 06/11/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-06-11/) | 497/498 |
-| 07/10/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-07-10/) | 499 |
-| 07/21/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-07-21/) | 500 |
-| 08/04/1993 | [Private Group (Jill's)](/research/other/alien/essassani/transmissions/1993/1993-08-04/) | 501/502 |
-| 09/04/1993 | [Private (Nora, Ken, Steve, Marj, ect.)](/research/other/alien/essassani/transmissions/1993/1993-09-04/) | 503 |
-| 09/30/1993 | [Private Group (Talk of Bandelier)](/research/other/alien/essassani/transmissions/1993/1993-09-30/) | 504/505 |
-| 10/19/1993 | [Bandelier, NM](/research/other/alien/essassani/transmissions/1993/1993-10-19/) | 506/507 |
+| 12/03/1992 | [Andrew's Private II (Egypt)](/research/other/alien/essassani/transmissions/1992/1992-12-03/) |  |
+| 12/04/1992 | [Mena House in Cairo, Egypt](/research/other/alien/essassani/transmissions/1992/1992-12-04/) |  |
+| 12/27/1992 | [Private Group Sante Fe](/research/other/alien/essassani/transmissions/1992/1992-12-27/) |  |
+| 01/22/1993 | [Private Group No. Hollywood](/research/other/alien/essassani/transmissions/1993/1993-01-22/) |  |
+| 05/28/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-05-28/) |  |
+| 06/11/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-06-11/) |  |
+| 07/10/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-07-10/) |  |
+| 07/21/1993 | [Private Group](/research/other/alien/essassani/transmissions/1993/1993-07-21/) |  |
+| 08/04/1993 | [Private Group (Jill's)](/research/other/alien/essassani/transmissions/1993/1993-08-04/) | |
+| 09/04/1993 | [Private (Nora, Ken, Steve, Marj, ect.)](/research/other/alien/essassani/transmissions/1993/1993-09-04/) |  |
+| 09/30/1993 | [Private Group (Talk of Bandelier)](/research/other/alien/essassani/transmissions/1993/1993-09-30/) |  |
+| 10/19/1993 | [Bandelier, NM](/research/other/alien/essassani/transmissions/1993/1993-10-19/) |  |
 | 11/03/1993 | [For Children Only](/research/other/alien/essassani/transmissions/1993/1993-11-03/) | — |
 | 12/12/1993 | [Year of Motion](/research/other/alien/essassani/transmissions/1993/1993-12-12/) | 508/509 |
 | 01/03/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-01-03/) | 510/511 |
-| 01/21/1994 | [After Earthquake](/research/other/alien/essassani/transmissions/1994/1994-01-21/) | 512/513 |
-| 02/07/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-02-07/) | 514/515 |
-| 02/18/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-02-18/) | 516/517 |
-| 02/23/1994 | [Private Group (Raven) Q&A](/research/other/alien/essassani/transmissions/1994/1994-02-23/) | 518 |
-| 02/26/1994 | [Belief / Action (Las Vegas)¶](/research/other/alien/essassani/transmissions/1994/1994-02-26/) | 519/520 |
-| 03/20/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-03-20/) | 523/524 |
-| 04/02/1994 | [Solidity & Change (Las Vegas)](/research/other/alien/essassani/transmissions/1994/1994-04-02/) | 525/526 |
+| 01/21/1994 | [After Earthquake](/research/other/alien/essassani/transmissions/1994/1994-01-21/) |  |
+| 02/07/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-02-07/) |  |
+| 02/18/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-02-18/) |  |
+| 02/23/1994 | [Private Group (Raven) Q&A](/research/other/alien/essassani/transmissions/1994/1994-02-23/) | |
+| 02/26/1994 | [Belief / Action (Las Vegas)¶](/research/other/alien/essassani/transmissions/1994/1994-02-26/) | |
+| 03/20/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-03-20/) |  |
+| 04/02/1994 | [Solidity & Change (Las Vegas)](/research/other/alien/essassani/transmissions/1994/1994-04-02/) |  |
 | 04/06/1994 | [Paradigm Shift Survival¶](/research/other/alien/essassani/transmissions/1994/1994-04-06/) | — |
-| 04/08/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-04-08/) | 527/528 |
-| 04/22/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-04-22/) | 529/530 |
-| 04/27/1994 | [Private Group (Raven) Q&A](/research/other/alien/essassani/transmissions/1994/1994-04-27/) | 531/532 |
-| 05/13/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-05-13/) | 533/534 |
-| 05/26/1994 | [Ancestial History](/research/other/alien/essassani/transmissions/1994/1994-05-26/) | 535/536 |
-| 05/27/1994 | [VQ - Polarity; The Four Absolutes](/research/other/alien/essassani/transmissions/1994/1994-05-27/) | 537/538 |
+| 04/08/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-04-08/) | |
+| 04/22/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-04-22/) |  |
+| 04/27/1994 | [Private Group (Raven) Q&A](/research/other/alien/essassani/transmissions/1994/1994-04-27/) |  |
+| 05/13/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-05-13/) |  |
+| 05/26/1994 | [Ancestial History](/research/other/alien/essassani/transmissions/1994/1994-05-26/) |  |
+| 05/27/1994 | [VQ - Polarity; The Four Absolutes](/research/other/alien/essassani/transmissions/1994/1994-05-27/) | |
 | 06/04/1994 | [Eagle Rock](/research/other/alien/essassani/transmissions/1994/1994-06-04/) | — |
-| 06/10/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-06-10/) | 541/542 |
-| 06/20/1994 | [W / Torah (Crop Circles)](/research/other/alien/essassani/transmissions/1994/1994-06-20/) | 545/546 |
-| 06/22/1994 | [Gold](/research/other/alien/essassani/transmissions/1994/1994-06-22/) | 547/548 |
-| 06/24/1994 | [Hova](/research/other/alien/essassani/transmissions/1994/1994-06-24/) | 549/550 |
-| 07/02/1994 | [Wholistic Point of View](/research/other/alien/essassani/transmissions/1994/1994-07-02/) | 551/552 |
-| 07/08/1994 | [Discernment](/research/other/alien/essassani/transmissions/1994/1994-07-08/) | 553/554 |
-| 07/27/1994 | [Teeth](/research/other/alien/essassani/transmissions/1994/1994-07-27/) | 555/556 |
-| 07/29/1994 | [Jovial Wisdom](/research/other/alien/essassani/transmissions/1994/1994-07-29/) | 557/558 |
-| 08/12/1994 | [Reabsorbing Fragments](/research/other/alien/essassani/transmissions/1994/1994-08-12/) | 559/560 |
-| 08/26/1994 | [Centering The Quake](/research/other/alien/essassani/transmissions/1994/1994-08-26/) | 561/562 |
+| 06/10/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-06-10/) |  |
+| 06/20/1994 | [W / Torah (Crop Circles)](/research/other/alien/essassani/transmissions/1994/1994-06-20/) |  |
+| 06/22/1994 | [Gold](/research/other/alien/essassani/transmissions/1994/1994-06-22/) |  |
+| 06/24/1994 | [Hova](/research/other/alien/essassani/transmissions/1994/1994-06-24/) |  |
+| 07/02/1994 | [Wholistic Point of View](/research/other/alien/essassani/transmissions/1994/1994-07-02/) |  |
+| 07/08/1994 | [Discernment](/research/other/alien/essassani/transmissions/1994/1994-07-08/) |  |
+| 07/27/1994 | [Teeth](/research/other/alien/essassani/transmissions/1994/1994-07-27/) |  |
+| 07/29/1994 | [Jovial Wisdom](/research/other/alien/essassani/transmissions/1994/1994-07-29/) |  |
+| 08/12/1994 | [Reabsorbing Fragments](/research/other/alien/essassani/transmissions/1994/1994-08-12/) |  |
+| 08/26/1994 | [Centering The Quake](/research/other/alien/essassani/transmissions/1994/1994-08-26/) |  |
 | 08/27/1994 | [Las Vegas](/research/other/alien/essassani/transmissions/1994/1994-08-27/) | — |
-| 09/02/1994 | [Zero Point Energy Niwot, Colo](/research/other/alien/essassani/transmissions/1994/1994-09-02/) | 565/566 |
-| 09/04/1994 | [Las Vegas WLExpo](/research/other/alien/essassani/transmissions/1994/1994-09-04/) | 567/568 |
-| 09/09/1994 | [Loving To Play](/research/other/alien/essassani/transmissions/1994/1994-09-09/) | 569/570 |
-| 09/30/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-09-30/) | 571/572 |
-| 10/01/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-10-01/) | 573/574 |
-| 10/11/1994 | [Private Dr. John](/research/other/alien/essassani/transmissions/1994/1994-10-11/) | 575 |
-| 10/21/1994 | [Temple of the Mind](/research/other/alien/essassani/transmissions/1994/1994-10-21/) | 576/577 |
-| 10/26/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-10-26/) | 578/579 |
-| 11/04/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-11-04/) | 580/581 |
-| 12/10/1994 | [Christ Consciousness](/research/other/alien/essassani/transmissions/1994/1994-12-10/) | 582/583 |
-| 12/19/1994 | [Bashar & Torah](/research/other/alien/essassani/transmissions/1994/1994-12-19/) | 584/585 |
-| 01/07/1995 | [Streatching Your Limitations](/research/other/alien/essassani/transmissions/1995/1995-01-07/) | 583/584 |
-| 01/27/1995 | [VQ - Frequencies of Heaven & Hell](/research/other/alien/essassani/transmissions/1995/1995-01-27/) | 585/586 |
-| 02/01/1995 | [Workshop](/research/other/alien/essassani/transmissions/1995/1995-02-01/) | 591/592 |
-| 02/03/1995 | [Attracting Your Reality](/research/other/alien/essassani/transmissions/1995/1995-02-03/) | 587/588 |
-| 02/10/1995 | [ET Contact & Communication](/research/other/alien/essassani/transmissions/1995/1995-02-10/) | 589/590 |
+| 09/02/1994 | [Zero Point Energy Niwot, Colo](/research/other/alien/essassani/transmissions/1994/1994-09-02/) |  |
+| 09/04/1994 | [Las Vegas WLExpo](/research/other/alien/essassani/transmissions/1994/1994-09-04/) |  |
+| 09/09/1994 | [Loving To Play](/research/other/alien/essassani/transmissions/1994/1994-09-09/) |  |
+| 09/30/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-09-30/) |  |
+| 10/01/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-10-01/) |  |
+| 10/11/1994 | [Private Dr. John](/research/other/alien/essassani/transmissions/1994/1994-10-11/) | |
+| 10/21/1994 | [Temple of the Mind](/research/other/alien/essassani/transmissions/1994/1994-10-21/) |  |
+| 10/26/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-10-26/) |  |
+| 11/04/1994 | [VQ](/research/other/alien/essassani/transmissions/1994/1994-11-04/) |  |
+| 12/10/1994 | [Christ Consciousness](/research/other/alien/essassani/transmissions/1994/1994-12-10/) |  |
+| 12/19/1994 | [Bashar & Torah](/research/other/alien/essassani/transmissions/1994/1994-12-19/) |  |
+| 01/07/1995 | [Streatching Your Limitations](/research/other/alien/essassani/transmissions/1995/1995-01-07/) | |
+| 01/27/1995 | [VQ - Frequencies of Heaven & Hell](/research/other/alien/essassani/transmissions/1995/1995-01-27/) | |
+| 02/01/1995 | [Workshop](/research/other/alien/essassani/transmissions/1995/1995-02-01/) |  |
+| 02/03/1995 | [Attracting Your Reality](/research/other/alien/essassani/transmissions/1995/1995-02-03/) |  |
+| 02/10/1995 | [ET Contact & Communication](/research/other/alien/essassani/transmissions/1995/1995-02-10/) |  |
 | 02/11/1995 | [The Prime Radiant (God Particle)](/research/other/alien/essassani/transmissions/1995/1995-02-11/) | — |
 | 02/12/1995 | [Manifestation¶](/research/other/alien/essassani/transmissions/1995/1995-02-12/) | — |
-| 02/25/1995 | [Emerald Tablets](/research/other/alien/essassani/transmissions/1995/1995-02-25/) | 594 |
-| 03/10/1995 | [PostPonement](/research/other/alien/essassani/transmissions/1995/1995-03-10/) | 595/596 |
+| 02/25/1995 | [Emerald Tablets](/research/other/alien/essassani/transmissions/1995/1995-02-25/) | |
+| 03/10/1995 | [PostPonement](/research/other/alien/essassani/transmissions/1995/1995-03-10/) |  |
 | 03/11/1995 | [Your Origin¶](/research/other/alien/essassani/transmissions/1995/1995-03-11/) | — |
-| 03/15/1995 | [Merkaba](/research/other/alien/essassani/transmissions/1995/1995-03-15/) | 597/598 |
-| 05/01/1995 | [Current Excerpts](/research/other/alien/essassani/transmissions/1995/1995-05-01/) | 599 |
-| 05/05/1995 | [MV](/research/other/alien/essassani/transmissions/1995/1995-05-05/) | 600/601 |
-| 05/12/1995 | [VQ](/research/other/alien/essassani/transmissions/1995/1995-05-12/) | 602/603 |
+| 03/15/1995 | [Merkaba](/research/other/alien/essassani/transmissions/1995/1995-03-15/) |  |
+| 05/01/1995 | [Current Excerpts](/research/other/alien/essassani/transmissions/1995/1995-05-01/) |  |
+| 05/05/1995 | [MV](/research/other/alien/essassani/transmissions/1995/1995-05-05/) |  |
+| 05/12/1995 | [VQ](/research/other/alien/essassani/transmissions/1995/1995-05-12/) |  |
 | 05/13/1995 | [Believing Is Seeing](/research/other/alien/essassani/transmissions/1995/1995-05-13/) | — |
-| 05/19/1995 | [Private](/research/other/alien/essassani/transmissions/1995/1995-05-19/) | 606/607 |
-| 06/07/1995 | [Overunity](/research/other/alien/essassani/transmissions/1995/1995-06-07/) | 610/611 |
-| 06/09/1995 | [A Moment of Pause](/research/other/alien/essassani/transmissions/1995/1995-06-09/) | 612/613 |
-| 06/17/1995 | [Application of Energies Las Vegas](/research/other/alien/essassani/transmissions/1995/1995-06-17/) | 616/617 |
-| 06/18/1995 | [Day of the Father](/research/other/alien/essassani/transmissions/1995/1995-06-18/) | 618/619 |
-| 06/21/1995 | [Summer Solstice¶](/research/other/alien/essassani/transmissions/1995/1995-06-21/) | 620/621 |
-| 06/23/1995 | [Divisions of Consciousness](/research/other/alien/essassani/transmissions/1995/1995-06-23/) | 622/623 |
-| 06/30/1995 | [Halfway Point](/research/other/alien/essassani/transmissions/1995/1995-06-30/) | 624/625 |
-| 07/07/1995 | [Mystic Vision IV](/research/other/alien/essassani/transmissions/1995/1995-07-07/) | 625/627 |
-| 07/14/1995 | [Impact](/research/other/alien/essassani/transmissions/1995/1995-07-14/) | 628/629 |
+| 05/19/1995 | [Private](/research/other/alien/essassani/transmissions/1995/1995-05-19/) |  |
+| 06/07/1995 | [Overunity](/research/other/alien/essassani/transmissions/1995/1995-06-07/) |  |
+| 06/09/1995 | [A Moment of Pause](/research/other/alien/essassani/transmissions/1995/1995-06-09/) |  |
+| 06/17/1995 | [Application of Energies Las Vegas](/research/other/alien/essassani/transmissions/1995/1995-06-17/) |  |
+| 06/18/1995 | [Day of the Father](/research/other/alien/essassani/transmissions/1995/1995-06-18/) |  |
+| 06/21/1995 | [Summer Solstice¶](/research/other/alien/essassani/transmissions/1995/1995-06-21/) |  |
+| 06/23/1995 | [Divisions of Consciousness](/research/other/alien/essassani/transmissions/1995/1995-06-23/) | |
+| 06/30/1995 | [Halfway Point](/research/other/alien/essassani/transmissions/1995/1995-06-30/) |  |
+| 07/07/1995 | [Mystic Vision IV](/research/other/alien/essassani/transmissions/1995/1995-07-07/) |  |
+| 07/14/1995 | [Impact](/research/other/alien/essassani/transmissions/1995/1995-07-14/) |  |
 | 07/15/1995 | [Everyday Miracles](/research/other/alien/essassani/transmissions/1995/1995-07-15/) | — |
-| 07/28/1995 | [Dropping Expectation](/research/other/alien/essassani/transmissions/1995/1995-07-28/) | 634/635 |
-| 08/04/1995 | [Thousand Oaks IV](/research/other/alien/essassani/transmissions/1995/1995-08-04/) | 636/637 |
-| 08/09/1995 | [Mystic Vision V](/research/other/alien/essassani/transmissions/1995/1995-08-09/) | 638/639 |
-| 08/11/1995 | [Focusing; the Focus](/research/other/alien/essassani/transmissions/1995/1995-08-11/) | 640/641 |
+| 07/28/1995 | [Dropping Expectation](/research/other/alien/essassani/transmissions/1995/1995-07-28/) |  |
+| 08/04/1995 | [Thousand Oaks IV](/research/other/alien/essassani/transmissions/1995/1995-08-04/) |  |
+| 08/09/1995 | [Mystic Vision V](/research/other/alien/essassani/transmissions/1995/1995-08-09/) |  |
+| 08/11/1995 | [Focusing; the Focus](/research/other/alien/essassani/transmissions/1995/1995-08-11/) |  |
 | 08/12/1995 | [Monatomics and White Powder Gold](/research/other/alien/essassani/transmissions/1995/1995-08-12/) | — |
 | 08/13/1995 | [Transformation & Change](/research/other/alien/essassani/transmissions/1995/1995-08-13/) | — |
-| 08/18/1995 | [Return of Quetzalcoatl](/research/other/alien/essassani/transmissions/1995/1995-08-18/) | 642/643 |
-| 08/19/1995 | [7 Sequential Steps to Manifesting](/research/other/alien/essassani/transmissions/1995/1995-08-19/) | 644/645 |
-| 08/25/1995 | [Earth Story](/research/other/alien/essassani/transmissions/1995/1995-08-25/) | 646/647 |
-| 09/01/1995 | [A Change: A Collegiate Course](/research/other/alien/essassani/transmissions/1995/1995-09-01/) | 648/649 |
-| 09/08/1995 | [Second Assignment](/research/other/alien/essassani/transmissions/1995/1995-09-08/) | 650/651 |
+| 08/18/1995 | [Return of Quetzalcoatl](/research/other/alien/essassani/transmissions/1995/1995-08-18/) |  |
+| 08/19/1995 | [7 Sequential Steps to Manifesting](/research/other/alien/essassani/transmissions/1995/1995-08-19/) |  |
+| 08/25/1995 | [Earth Story](/research/other/alien/essassani/transmissions/1995/1995-08-25/) |  |
+| 09/01/1995 | [A Change: A Collegiate Course](/research/other/alien/essassani/transmissions/1995/1995-09-01/) |  |
+| 09/08/1995 | [Second Assignment](/research/other/alien/essassani/transmissions/1995/1995-09-08/) |  |
 | 09/12/1995 | [Without Expectations¶](/research/other/alien/essassani/transmissions/1995/1995-09-12/) | — |
 | 09/15/1995 | [Third Assignement & The Missing Mustache](/research/other/alien/essassani/transmissions/1995/1995-09-15/) |  |
 | 09/20/1995 | [Assignment IV - N. Hollywood Private](/research/other/alien/essassani/transmissions/1995/1995-09-20/) | |
@@ -410,32 +410,32 @@ weight: 1
 | 10/21/1995 | [Telepathy](/research/other/alien/essassani/transmissions/1995/1995-10-21/) | — |
 | 10/25/1995 | [Tau Ceti Woodland Hills, Calif¶](/research/other/alien/essassani/transmissions/1995/1995-10-25/) |  |
 | 10/27/1995 | [The Unknown As A Friend](/research/other/alien/essassani/transmissions/1995/1995-10-27/) | The Unknown |
-| 10/28/1995 | [Nora's Private](/research/other/alien/essassani/transmissions/1995/1995-10-28/) | 676/677 |
-| 11/03/1995 | [VQ](/research/other/alien/essassani/transmissions/1995/1995-11-03/) | 678/679 |
-| 11/08/1995 | [Dusting Off Your Mirror](/research/other/alien/essassani/transmissions/1995/1995-11-08/) | 680/681 |
-| 11/10/1995 | [Demystification](/research/other/alien/essassani/transmissions/1995/1995-11-10/) | 682/683 |
+| 10/28/1995 | [Nora's Private](/research/other/alien/essassani/transmissions/1995/1995-10-28/) |  |
+| 11/03/1995 | [VQ](/research/other/alien/essassani/transmissions/1995/1995-11-03/) |  |
+| 11/08/1995 | [Dusting Off Your Mirror](/research/other/alien/essassani/transmissions/1995/1995-11-08/) |  |
+| 11/10/1995 | [Demystification](/research/other/alien/essassani/transmissions/1995/1995-11-10/) |  |
 | 11/14/1995 | [Missile of Anger](/research/other/alien/essassani/transmissions/1995/1995-11-14/) | — |
-| 11/17/1995 | [The Beginning & The Ending](/research/other/alien/essassani/transmissions/1995/1995-11-17/) | 684/685 |
-| 11/24/1995 | [Missle of Anger](/research/other/alien/essassani/transmissions/1995/1995-11-24/) | 686/687 |
-| 11/29/1995 | [Pinetrees](/research/other/alien/essassani/transmissions/1995/1995-11-29/) | 688/689 |
-| 12/01/1995 | [Intention, Action, Lack of Expectation](/research/other/alien/essassani/transmissions/1995/1995-12-01/) | 690/691 |
-| 12/02/1995 | [Sedona, Ariz](/research/other/alien/essassani/transmissions/1995/1995-12-02/) | 692/693 |
-| 12/03/1995 | [Private - Michael / Annie (Sedona)](/research/other/alien/essassani/transmissions/1995/1995-12-03/) | 694 |
+| 11/17/1995 | [The Beginning & The Ending](/research/other/alien/essassani/transmissions/1995/1995-11-17/) |  |
+| 11/24/1995 | [Missle of Anger](/research/other/alien/essassani/transmissions/1995/1995-11-24/) |  |
+| 11/29/1995 | [Pinetrees](/research/other/alien/essassani/transmissions/1995/1995-11-29/) |  |
+| 12/01/1995 | [Intention, Action, Lack of Expectation](/research/other/alien/essassani/transmissions/1995/1995-12-01/) |  |
+| 12/02/1995 | [Sedona, Ariz](/research/other/alien/essassani/transmissions/1995/1995-12-02/) |  |
+| 12/03/1995 | [Private - Michael / Annie (Sedona)](/research/other/alien/essassani/transmissions/1995/1995-12-03/) | |
 | 12/05/1995 | [Shifting Your Reality¶](/research/other/alien/essassani/transmissions/1995/1995-12-05/) | — |
-| 12/08/1995 | [Mystic Vision (Finale)](/research/other/alien/essassani/transmissions/1995/1995-12-08/) | 695/696 |
+| 12/08/1995 | [Mystic Vision (Finale)](/research/other/alien/essassani/transmissions/1995/1995-12-08/) | |
 | 12/09/1995 | [Las Vegas](/research/other/alien/essassani/transmissions/1995/1995-12-09/) | — |
 | 12/09/1995 | [Three Steps of Manifestation](/research/other/alien/essassani/transmissions/1995/1995-12-09-2/) | — |
-| 12/15/1995 | [Chawahana](/research/other/alien/essassani/transmissions/1995/1995-12-15/) | 699/700 |
-| 12/20/1995 | [Seasons Greatings](/research/other/alien/essassani/transmissions/1995/1995-12-20/) | 701/702 |
-| 12/29/1995 | [VQ - Finale 95](/research/other/alien/essassani/transmissions/1995/1995-12-29/) | 703/704 |
-| 01/05/1996 | [VQ](/research/other/alien/essassani/transmissions/1996/1996-01-05/) | 705/706 |
-| 01/12/1996 | [Martians](/research/other/alien/essassani/transmissions/1996/1996-01-12/) | 707/708 |
-| 01/13/1996 | [Cosmic Voyage](/research/other/alien/essassani/transmissions/1996/1996-01-13/) | 709/710 |
-| 01/19/1996 | [Entrainment](/research/other/alien/essassani/transmissions/1996/1996-01-19/) | 713/714 |
-| 01/26/1996 | [3 Layered Consciousness](/research/other/alien/essassani/transmissions/1996/1996-01-26/) | 715/716 |
-| 01/27/1996 | [Oceanside, Calif](/research/other/alien/essassani/transmissions/1996/1996-01-27/) | 717 |
-| 02/02/1996 | [Being The Experience](/research/other/alien/essassani/transmissions/1996/1996-02-02/) | 718/719 |
-| 02/09/1996 | [Organizing Perspectives](/research/other/alien/essassani/transmissions/1996/1996-02-09/) | 720/721 |
+| 12/15/1995 | [Chawahana](/research/other/alien/essassani/transmissions/1995/1995-12-15/) |  |
+| 12/20/1995 | [Seasons Greatings](/research/other/alien/essassani/transmissions/1995/1995-12-20/) |  |
+| 12/29/1995 | [VQ - Finale 95](/research/other/alien/essassani/transmissions/1995/1995-12-29/) |  |
+| 01/05/1996 | [VQ](/research/other/alien/essassani/transmissions/1996/1996-01-05/) |  |
+| 01/12/1996 | [Martians](/research/other/alien/essassani/transmissions/1996/1996-01-12/) | |
+| 01/13/1996 | [Cosmic Voyage](/research/other/alien/essassani/transmissions/1996/1996-01-13/) | |
+| 01/19/1996 | [Entrainment](/research/other/alien/essassani/transmissions/1996/1996-01-19/) |  |
+| 01/26/1996 | [3 Layered Consciousness](/research/other/alien/essassani/transmissions/1996/1996-01-26/) |  |
+| 01/27/1996 | [Oceanside, Calif](/research/other/alien/essassani/transmissions/1996/1996-01-27/) |  |
+| 02/02/1996 | [Being The Experience](/research/other/alien/essassani/transmissions/1996/1996-02-02/) |  |
+| 02/09/1996 | [Organizing Perspectives](/research/other/alien/essassani/transmissions/1996/1996-02-09/) |  |
 | 02/17/1996 | [Changing Your Life](/research/other/alien/essassani/transmissions/1996/1996-02-17/) | — |
 | 02/23/1996 | [Isolation Bubble](/research/other/alien/essassani/transmissions/1996/1996-02-23/) |  |
 | 03/01/1996 | [Time Reversed Phenomenon](/research/other/alien/essassani/transmissions/1996/1996-03-01/) |  |
@@ -456,7 +456,7 @@ weight: 1
 | 08/30/1996 | [Hammer of Fear (Monologue)](/research/other/alien/essassani/transmissions/1996/1996-08-30/) | — |
 | 09/13/1996 | [Friday the 13th (Monologue)](/research/other/alien/essassani/transmissions/1996/1996-09-13/) | — |
 | 09/21/1996 | [Achieving Perfect Health](/research/other/alien/essassani/transmissions/1996/1996-09-21/) | — |
-| 09/26/1996 | [Alpha Deyo¶](/research/other/alien/essassani/transmissions/1996/1996-09-26/) | Malibu, CA |
+| 09/26/1996 | [Alpha Deyo¶](/research/other/alien/essassani/transmissions/1996/1996-09-26/) |  |
 | 10/26/1996 | [That's the Spirit](/research/other/alien/essassani/transmissions/1996/1996-10-26/) | — |
 | 11/08/1996 | [Clinton Re-Election](/research/other/alien/essassani/transmissions/1996/1996-11-08/) | — |
 | 11/09/1996 | [Fundamentals](/research/other/alien/essassani/transmissions/1996/1996-11-09/) | — |
@@ -467,9 +467,9 @@ weight: 1
 | 11/29/1996 | [Timing & Accessibility of Information](/research/other/alien/essassani/transmissions/1996/1996-11-29/) | — |
 | 12/06/1996 | [Making Choices](/research/other/alien/essassani/transmissions/1996/1996-12-06/) | — |
 | 12/12/1996 | [Chakras & Cycles of Growth](/research/other/alien/essassani/transmissions/1996/1996-12-12/) | — |
-| 12/13/1996 | [The Observer¶](/research/other/alien/essassani/transmissions/1996/1996-12-13/) | Thousand Oaks, CA |
-| 12/14/1996 | [THE PHOTON BELT¶](/research/other/alien/essassani/transmissions/1996/1996-12-14/) | Las Vegas, NV |
-| 12/20/1996 | [Is There a Santa Claus?¶](/research/other/alien/essassani/transmissions/1996/1996-12-20/) | Canoga Park, CA |
+| 12/13/1996 | [The Observer¶](/research/other/alien/essassani/transmissions/1996/1996-12-13/) |  |
+| 12/14/1996 | [THE PHOTON BELT¶](/research/other/alien/essassani/transmissions/1996/1996-12-14/) |  |
+| 12/20/1996 | [Is There a Santa Claus?¶](/research/other/alien/essassani/transmissions/1996/1996-12-20/) |  |
 | 01/03/1997 | [Secrets (Part 2 Only)](/research/other/alien/essassani/transmissions/1997/1997-01-03/) | — |
 | 01/10/1997 | [Animals & Extinction](/research/other/alien/essassani/transmissions/1997/1997-01-10/) | — |
 | 01/11/1997 | [Top Secret](/research/other/alien/essassani/transmissions/1997/1997-01-11/) | — |
@@ -502,7 +502,7 @@ weight: 1
 | 05/02/1997 | [Easing the Pain of Death & Loss](/research/other/alien/essassani/transmissions/1997/1997-05-02/) | — |
 | 05/09/1997 | [The Tapestry of Life](/research/other/alien/essassani/transmissions/1997/1997-05-09/) | — |
 | 05/16/1997 | [A Change of Pace](/research/other/alien/essassani/transmissions/1997/1997-05-16/) | — |
-| 05/17/1997 | [THE ENGINE OF ASCENSION¶](/research/other/alien/essassani/transmissions/1997/1997-05-17/) | Las Vegas, NV |
+| 05/17/1997 | [THE ENGINE OF ASCENSION¶](/research/other/alien/essassani/transmissions/1997/1997-05-17/) |  |
 | 05/23/1997 | [Metaphysical Misconceptions](/research/other/alien/essassani/transmissions/1997/1997-05-23/) | — |
 | 06/06/1997 | [Etheric Fauna & the Dragon¶](/research/other/alien/essassani/transmissions/1997/1997-06-06/) | — |
 | 06/06/1997 | [DISCLOSURES¶](/research/other/alien/essassani/transmissions/1997/1997-06-06-2/) | Canoga Park, CA |
@@ -569,9 +569,9 @@ weight: 1
 | 07/10/1998 | [MAKING CONTACT¶](/research/other/alien/essassani/transmissions/1998/1998-07-10/) | — |
 | 07/10/1998 | [BECOMING THE ALCHEMIST¶](/research/other/alien/essassani/transmissions/1998/1998-07-10-2/) | — |
 | 07/19/1998 | [Denial, Separation and Projection¶](/research/other/alien/essassani/transmissions/1998/1998-07-19/) | Suffield, CT |
-| 08/01/1998 | [Monologue¶](/research/other/alien/essassani/transmissions/1998/1998-08-01/) | Las Vegas, NV |
-| 08/01/1998 | [Earthquakes & The Future Self¶](/research/other/alien/essassani/transmissions/1998/1998-08-01-2/) | Las Vegas, NV |
-| 08/01/1998 | [Closing Comments¶](/research/other/alien/essassani/transmissions/1998/1998-08-01-3/) | Las Vegas, NV |
+| 08/01/1998 | [Monologue¶](/research/other/alien/essassani/transmissions/1998/1998-08-01/) |  |
+| 08/01/1998 | [Earthquakes & The Future Self¶](/research/other/alien/essassani/transmissions/1998/1998-08-01-2/) |  |
+| 08/01/1998 | [Closing Comments¶](/research/other/alien/essassani/transmissions/1998/1998-08-01-3/) |  |
 | 08/07/1998 | [Diving Into The Unknown](/research/other/alien/essassani/transmissions/1998/1998-08-07/) | — |
 | 09/12/1998 | [Private¶](/research/other/alien/essassani/transmissions/1998/1998-09-12/) | — |
 | 07/30/1999 | [Manifesting Self-Empowerment (Workshop Expo)](/research/other/alien/essassani/transmissions/1999/1999-07-30/) | — |
