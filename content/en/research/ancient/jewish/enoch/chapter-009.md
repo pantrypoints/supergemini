@@ -1,11 +1,11 @@
 ---
 heading: Chapters 9-13
-title: "Enki Gives Orders Before the Great Flood"
+title: "Enlil Gives Orders Before the Great Flood"
 weight: 4
 c: "indigo"
 a: Enoch
 # youtube: "sxq8vIm4Cwc"
-description: ""
+description: "We replace God with Anu or Enlil or Enlil representing the Anunnaki"
 ---
 
 
@@ -46,16 +46,16 @@ You behold all things, and nothing can be concealed from thee.
 
 ## Chapter 10
 
-1. Then the Most High, Holy One Enki spoke 2. and sent Arsayalalyur to the son of Lamech, 3. saying:
+1. Then the Most High, Holy One Enlil spoke 2. and sent Arsayalalyur to the son of Lamech, 3. saying:
 
-{{< l a="Enki" >}}
+{{< l a="Enlil" >}}
 Say to him in my name, Conceal yourself. 4. Then explain to him what will happen. For all the earth shall perish. The waters of a deluge shall come over the whole earth, and all things which are in it shall be destroyed.
 
 5. Teach him how he may escape, and how his seed may remain in all the earth.
 {{< /l >}}
 
 
-6. Enki said to Raphael, Bind Azazyel hand and foot. Cast him into darkness; and opening the desert which is in Dudael, cast him in there.
+6. Enlil said to Raphael, Bind Azazyel hand and foot. Cast him into darkness; and opening the desert which is in Dudael, cast him in there.
 
 7. Throw upon him hurled and pointed stones, covering him with darkness;
 
@@ -69,17 +69,17 @@ Say to him in my name, Conceal yourself. 4. Then explain to him what will happen
 
 12. All the earth has been corrupted by the effects of the teaching of Azazyel. To him therefore ascribe the whole crime.
 
-13. To Gabriel also Enki said:
+13. To Gabriel also Enlil said:
 
-{{< l a="Enki" >}}
+{{< l a="Enlil" >}}
 Go to the biters, to the reprobates, to the children of fornication; and destroy the children of fornication, the offspring of the Watchers, from among men; bring them forth, and excite[35] them one against another. Let them perish by mutual slaughter; for length of days shall not be theirs.
 
 14. They shall all entreat you, but their fathers shall not obtain their wishes respecting them; for they shall hope for eternal life, and that they may live, each of them, five hundred years.
 {{< /l >}}
 
-15. To Michael Enki said:
+15. To Michael. Enlil said:
 
-{{< l a="Enki" >}}
+{{< l a="Enlil" >}}
 Go and announce his crime to Samyaza, and to the others 12who are with him, who have been associated with women, that they might be polluted with all their impurity. And when all their sons shall be slain, when they shall see the perdition of their beloved, bind them for seventy generations underneath the earth, even to the day of judgment, and of consummation, until the judgment, the effect of which will last for ever, be completed.
 
 16. Then shall they be taken away into the lowest depths of the fire in torments; and in confinement shall they be shut up for ever.

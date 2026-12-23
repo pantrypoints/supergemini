@@ -5,13 +5,13 @@ weight: 2
 c: "indigo"
 a: Enoch
 # youtube: "sxq8vIm4Cwc"
-description: ""
+description: "We replace God with Anu or Enki or Enlil representing the Anunnaki"
 ---
 
 
 1. The word of the blessing of Enoch, how he blessed the elect and the righteous, who were to exist in the time of trouble; rejecting all the wicked and ungodly. 
 
-Enoch, a righteous man, who was with God, answered and spoke, while his eyes were open, and while he saw a holy vision in the heavens.[22] This the angels showed me.
+Enoch, a righteous man, who was with Anu, answered and spoke, while his eyes were open, and while he saw a holy vision in the heavens.[22] This the angels showed me.
 
 2. From them I heard all things, and saw that which will not take place in this generation, but in a distant future generation.
 
@@ -29,7 +29,7 @@ The lofty mountains shall be troubled, and the exalted hills depressed, melting 
 
 7. But to them shall he give peace: he shall preserve the elect, and towards them exercise clemency.
 
-8. Then shall all belong to God; be happy and blessed; and the splendour of the Godhead shall illuminate them.
+8. Then shall all belong to Anu; be happy and blessed; and the splendour of the Godhead shall illuminate them.
 
 
 ## Chapter 2
@@ -65,11 +65,11 @@ They consider the days of summer, that the sun is upon it at its very beginning;
 
 1. They consider how the trees, when they put forth their green leaves, become covered, and produce fruit; understanding everything, and knowing that He who lives for ever does all these things for you:
 
-2. That the works at the beginning of every existing year, that all his works, are subservient to him, and invariable; yet as God has appointed, so are all things brought to pass.
+2. That the works at the beginning of every existing year, that all his works, are subservient to him, and invariable; yet as Anu has appointed, so are all things brought to pass.
 
 3. They see how the seas and the rivers together complete their respective operations:
 
-4. But you endure not patiently, nor fulfil the commandments of the Lord; but you transgress and calumniate his greatness; and malignant are the words in your polluted mouths against his Majesty.
+4. But you endure not patiently, nor fulfil the commandments of Anu. But you transgress and calumniate his greatness; and malignant are the words in your polluted mouths against his Majesty.
 
 5. Ye withered in heart, no peace shall be to you!
 
@@ -94,7 +94,13 @@ They consider the days of summer, that the sun is upon it at its very beginning;
 
 1. It happened after the sons of men had multiplied in those days, that daughters were born to them, elegant and beautiful.
 
-2. The angels, the sons of heaven, saw them and became enamoured with them, saying to each other: "Come, let us select for ourselves wives from the progeny of men, and let us beget children."
+<!-- angels, the sons of heaven, -->
+2. The Anunnaki saw them and became enamoured with them, saying to each other: 
+
+{{< r a="Anunnaki" >}}
+Come, let us select for ourselves wives from the progeny of men, and let us beget children.
+{{< /r >}}
+
 
 3. Then their leader Samyaza said to them: 
 

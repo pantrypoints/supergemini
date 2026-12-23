@@ -1,6 +1,6 @@
 ---
 title: Part 2
-heading: "Part 2: Human Rights"
+heading: "Part 2: Entity Rights"
 description: "Perpetual Unity is based on feelings."
 image: "/covers/unity.jpg"
 writer:
@@ -12,14 +12,14 @@ weight: 4
 
 ### Article 5: Condition
 
-These human rights are not available to the inhumane which will have the non-human rights instead.
+These Entity Rights are not available to the inhumane which will have the non-human Entity Rights instead.
 
 
 ### Article 6: Unity and Society
 
 All humans are born free and equal in dignity and rights within a society, predisposed to unity.
 
-The existence of human society is a manifestation of this predisposition. These unified human rights, therefore, can only exist within a structure of a society. 
+The existence of human society is a manifestation of this predisposition. These unified Entity Rights, therefore, can only exist within a structure of a society. 
 
 
 ### Article 7: Ego and Human Limitation
@@ -50,8 +50,6 @@ All are entitled to equal protection against any discrimination in violation of 
 Article 8
 
 Everyone has the right to an effective remedy by the competent national tribunals for acts violating the fundamental rights granted him by the constitution or by law.
-
-
 
 
 Article 10

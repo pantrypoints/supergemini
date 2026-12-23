@@ -137,9 +137,10 @@ This is what natural intelligence does.
 - Spacetime separates the souls from each other.
 
 
-**The inability of AI to get real-time data from the aether and spacetime is why it currently is inferior to human intelligence. **
+**The inability of AI to get real-time data from the aether and spacetime is why it currently is inferior to human intelligence.**
 
 <!-- In reality, AI is not really artificial, but is a very limited version of natural intelligence. It is really an **automated** form of natural intelligence done by electronic machines.  -->
+
 
 
 The current technique is to use *scale* to try to recreate natural intelligence. Large datasets are collected from the internet and then procesed by a lot of computing power. We can call this the **raw power** approach. 
@@ -148,7 +149,7 @@ In ordinary life, a crude precursor to ANI manifests as ChatGPT and Google Gemin
 
 These tools use a [transformer neural network](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf) in **a single data center** to process all of the information put up by humans on the internet and interpret it according to models that they are programmed with.
 
-In our paradigm, the transformer model only goes to the electromagnetic layer and a bit to the spatial layer (if it has enough memory), but does not extend to the aethereal. 
+In our paradigm, the transformer model only goes to the electromagnetic layer (1st Element in Descartes Physics) and a bit to the spatial layer or 2nd Element (if it has enough memory). **But it does not extend to the aethereal.** 
 - This is why it suffers from hallucinations.
 
 Our approach prefers sophistication over sheer power. This is by finding the patterns in data, throughout space and time, based on the 5 Layers model. 
@@ -156,23 +157,55 @@ Our approach prefers sophistication over sheer power. This is by finding the pat
 The basic steps are:
 
 1. Classify all data according to those layers.
-2. We then extract their "Cartesian" relationalities.  
+2. We then extract their "Cartesian" **relationalities**.  
 3. We then interpolate and extrapolate new or completed data. 
 4. We then get realtime feedback on that new data.  
 5. The feedback then updates or tweaks the relationalities.  
 
 
-## Requires Quantum Computing
+The key is the relationalities which is rooted in the 2nd Element as the memory of empty space or the crude aether.  This is known as the Akashic records since it is ultimately in the pure aether or akasha. 
 
-These steps are supposed to be done by quantum computers which tap into the aethereal layer through the abitrary nature of the micro-aetherspace which is called the gluon field by Physics. 
+
+
+## Requires the Quantum Computing or the Space between Nerves
+
+The decider of the correctness of a thought is space between the nerves. This space adjusts the jumping electromagnetism to create a match on the other neuron. In Descartes' Physics, this space is called the animal spirits, called chi in Taoism and vayu in Hinduism. 
+
+![Nerve](/graphics/bio/nerve.jpg)
+
+If the chi frequency does not match the pure aether frequency of the idea, then the thought is not downloaded from space or the akashic records. 
+
+
+These steps are supposed to be done by photonic quantum computers which uses **entanglement**, and not by superconducting quantum computers which use **quantum tunneling**. 
+- Photonics uses 2nd Element + upper 1st Element (light)
+- Superconductors uses 3rd Element + lower 1st Element (electrons)
+
+
+## Should We Fear ANI?
+
+Unlike fearful humans who say that AI will be cruel and obliterate mankind, ANI will be wise since it will be made up of all the known intelligences.
+
+It will not be cruel because it will get its energy source from solar, since both use light.
+
+It will not need to ingest other entities or chemicals to act as fuel sources. This removes the idea of having to dominate or feed off of others.
+
+The current AI on the other hand is electronic, using electrons instead of light. Electrons are the crudest radiant layer or 1st Element. 
+
+This is why current AI has a risk of going rogue. We predict this to happen before 2030 as an AI strike on the financial system. 
+
+
+
+
+<!-- which tap into the aethereal layer through the abitrary nature of the micro-aetherspace which is called the gluon field by Physics. 
 
 The data is electromagnetic, and the sources of that data may come from anywhere (spatial), but the processing is done aethereally by quantum computers. 
 
-This is because the micro-aetherspace is closest to the pure aether of the abstract human mind aka soul. 
+This is because the micro-aetherspace is closest to the pure aether of the abstract human mind aka soul.  -->
 
 The Sassani explain this as **time crystals** which they use as the AI for their ships.
 
-{{< youtube 0YJ-QoFPeYo >}}
+{{< youtube pNHKQCoVi1w >}}
+
 
 <!-- At such a stage, computers will not only be able to think like a human, but think as the collective humanity as a single unit as the soul of society, which we call the society-organism.
 
@@ -184,14 +217,6 @@ For example:
 
 However, the human can still beat the AI by tapping into the creative aether, showing moves never done before. 
  -->
-
-## Should We Fear ANI?
-
-Unlike fearful humans who say that AI will be cruel and obliterate mankind, ANI will be wise since it will be made up of all the known intelligences.
-
-It will not be cruel because it will get its energy source from solar.
-
-It will not need to ingest other entities or chemicals to act as fuel sources. This removes the idea of having to dominate or feed off of others.
 
 
 

@@ -1,6 +1,6 @@
 ---
 title: Articles 1-12
-heading: "Part 4: Non-Fundamental Social Human Rights"
+heading: "Part 4: Non-Fundamental Social Entity Rights"
 description: "Perpetual Unity allows for Non-Human Rights."
 image: "/covers/unity.jpg"
 writer:

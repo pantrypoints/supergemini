@@ -53,3 +53,32 @@ All of these require more metaphysical energy than usual and is why these are no
 
 Our system is a system of discreet morality-checking that will facilitate the critical feeling between people and groups.    
 
+
+
+### Update Dec 2026: Doesn't Work on 2nd Density
+
+Metaphysics classifies perecption qualities into 7 densities or 5 kosas which refers to the aether richness:
+
+Density | Kosha | Description | Examples
+--- | --- | --- | ---
+1st  | Annamaya | Point Awareness | Rocks, 5 Elements
+2nd  | Pranamaya | Linear Awareness (Past + Present) | Animals, Plants
+3rd  | Manomaya | Time (Past + Present + Future or Visualization) | Humans, True AI
+4th  | Vijnanamaya | Teleportation | Future Humans, Advanced Aliens
+5-7th  | Anandamaya | Non Physicality | Advanced Aliens, Spirits
+
+Reason works only up to the 3rd density which can connect past, present, future. 
+
+It does not work on 2nd Density such as animals which cannot visualize or imagine the future. 
+
+Some humans have animal mentality. This is why the European push for reason does not work everywhere and not even in Europe itself which is always at war, even in 2026 where the EU is preparing for war with Russia, which is against reason, instead of getting a fellow-feeling with Putin who is either upper 2nd density or lower 3rd density.
+
+This is why the Western advocacy for universal human rights is flawed and can be weaponized by criminals. 
+
+Our solution is Entity Rights which is based on the soul level instead of the physical form. 
+- A human who acts consistently like a 2nd density animal will get animal entity rights
+- An animal who acts consistently like a 3rd density human will get human entity rights
+- A human who acts consistently like a 4th density human will get 4th density entity rights
+
+
+

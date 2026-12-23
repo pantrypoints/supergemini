@@ -1,6 +1,6 @@
 ---
 title: Articles
-heading: "Part 3: Fundamental Human Social Rights"
+heading: "Part 3: Social Entity Rights"
 description: "Perpetual Unity allows for Non-Human Rights."
 image: "/covers/unity.jpg"
 writer:
