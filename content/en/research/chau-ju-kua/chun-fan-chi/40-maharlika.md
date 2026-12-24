@@ -34,8 +34,8 @@ The Maharlikans cover themselves with a sheet of cotton cloth or hide the lower 
 
 ![Sarong](https://i.pinimg.com/originals/c8/95/5b/c8955b524dad6d35d832f9991f3bc02e.jpg)
 
-Theft is rare. 
-<!-- Pirates seldom come to this country. -->
+<!-- Theft is rare.  -->
+Pirates seldom come to this country.
 
 When merchant ships arrive in their territory, they enter the harbor and anchor before the government market. 
 
