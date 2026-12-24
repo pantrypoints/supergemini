@@ -23,16 +23,29 @@ Part 3 explained that particles can have a male or female charge as plenum and v
 
 When combined as liquid molecules, these become bases or acids respectively. 
 
-This is classified under the Convertible Layer because acids and bases require water. The Convertible Layer was historically called the Water element. 
+This is classified under the Convertible Layer because acids and bases require water which is neutral, neight masculine nor feminine.
 
-They are defined by how they behave with protons (H⁺) and electrons. 
+Unlike Physics which bases acidity on alkalinity on electrons and protons, Material Superhysics bases it on the geometry of the molecule.
+- The geometry is fundamentally caused by the microaetherspace.
+- This microaetherspace geometry then affects the intra- and inter-aetherspaces.
+
+This is why some liquids can be made acidic or alkaline **without** proton or electron transfer
 
 
-Acids are substances that produce female v1 voids (hydrogen ions H⁺) in water.
+### Water
+
+The Convertible Layer was historically called the Water element. 
+
+<!-- They are defined by how they behave with protons (H⁺) and electrons.  -->
+
+Acids are substances that produce female v1 voids (hydrogen ions H⁺) in water. We say that acids are feminine. 
 
 <!--  release voids   or accept electron pairs in water.  -->
 
-Bases are substances that produce male v8 plenum (hydroxide ions OH⁻) that accept the v1 voids.
+Bases are substances that produce male v8 plenum (hydroxide ions OH⁻) that accept the v1 voids. We say that bases are masculine. 
+
+These neutralize each other when combined as they smooth out the geometry of the other.
+
 
 <!-- (hydrogen ions H⁺) in water.  -->
 

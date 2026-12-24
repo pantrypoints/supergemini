@@ -117,7 +117,11 @@ His grandson Ardashir I then used this to declare himself King of Kings and expa
 
 <!-- the khshayathiya -->
 
-Bashar does the general work of introducing 4th and 5th density concepts. The other Sassani give the details. 
+Bashar does the general work of introducing 4th and 5th density concepts. The other Sassani and Hybrids give the details:
+- Bashar is a 1st Contact Specialist
+- Anima is a Social Engineer Specialist (3rd-Level Contact Specialist)
+- Willa is a Parallal Reality Specialist 
+
 
 
 ## Common Effects of Sassani Teachings

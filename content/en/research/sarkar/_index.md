@@ -1,7 +1,7 @@
 ---
 title: "Sarkar, PR"
 heading: "Enlightened but Cultish"
-description: "To us, PR Sarkar is a 4th density human who was Ram Chandra Upadhyaya in a past life. He is different from Anandamurti which is a 7th density world consciousness. The collapse of Ananda Marga is simply from the common 3rd density mistake of worshipping 4th density Sarkar simply because that is cruder and closer in vibration to 3rd density"
+description: "To us, PR Sarkar is a 4th density human who was Ram Chandra Upadhyaya in a past life. He is different from Anandamurti which is a 7th density world consciousness. The collapse of PR Sarkar's <i>Ananda Marga</i> is simply from the common 3rd density mistake of worshipping 4th density Sarkar simply because that is cruder and closer in vibration to 3rd density"
 weight: 750
 c: "indigo"
 a: "PR Sarkar"

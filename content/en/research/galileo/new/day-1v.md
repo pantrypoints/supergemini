@@ -9,8 +9,8 @@ icon: Galileo
 writer:
   name: Galileo
   url: https://en.wikipedia.org/wiki/Galileo_Galilei
+tags: ['resonance']
 ---
-
 
 
 
@@ -18,21 +18,18 @@ Aristotle has discussed accoustical questions.
 
 
 {{< r a="Sagredo" >}}
-I take pleasure in every kind of musical instrument and have paid considerable attention to harmony. But I have never been able to fully understand why some combinations of tones are more pleasing than others, or why certain combinations not only fail to please but are even highly offensive. 
-
-Then there is the old problem of two stretched strings in unison; when one of them is sounded, the other begins to vibrate and to emit its note; nor do I understand the different ratios of harmony [forme delle consonanze] and some other details.
+I enjoy every kind of musical instrument and have paid attention to harmony. But I do not understand why some combinations of tones are pleasing while others are offensive. There is the old problem of 2 stretched strings in unison. When one of them is sounded, the other begins to vibrate and to emit its note. I do not understand the different ratios of harmony [forme delle consonanze] and some other details. Can one and the same pendulum really perform its vibrations, large, medium, and small, all in exactly the same time?
 {{< /r >}}
 
 
 {{< l a="Salviati" >}}
-Can one and the same pendulum really perform its vibrations, large, medium, and small, all in exactly the same time?
-
 Aristotle has shown that the time of descent is the same along all chords, whatever the arcs which subtend them, as well along an arc of 180° (i. e., the whole diameter) as along one of 100°, 60°, 10°, 2°, ½°, or 4′. It is understood, of course, that these arcs all terminate at the lowest point of the circle, where it touches the horizontal plane.
 
-If we consider descent along arcs instead of their chords then, provided these do not exceed 90°, experiment shows that they are all traversed in equal times.
+If we consider descent along arcs instead of their chords then, provided these do not exceed 90°, experiment shows that they are all traversed in equal times. But these times are greater for the chord than for the arc, an effect which is all the more remarkable because at first glance one would think just the opposite to be true. For since the terminal points of the two motions are the same and since the straight line included between these two points is the shortest distance between them, it would seem reasonable that motion along this line should be executed in the shortest time; but this is not the case, for the shortest time—and therefore the most rapid motion—is that employed along the arc of which this straight line is the chord.
+{{< /l >}}
 
-But these times are greater for the chord than for the arc, an effect which is all the more remarkable because at first glance one would think just the opposite to be true. For since the terminal points of the two motions are the same and since the straight line included between these two points is the shortest distance between them, it would seem reasonable that motion along this line should be executed in the shortest time; but this is not the case, for the shortest time—and therefore the most rapid motion—is that employed along the arc of which this straight line is the chord.
 
+{{< l a="Salviati" >}}
 As to the times of vibration of bodies suspended by threads of different lengths, they bear to each other the same proportion as the square roots of the lengths of the thread; or one might say the lengths are to each other as the squares of the times; so that if one wishes to make the vibration-time of one pendulum twice that of another, he must make its suspension four times as long. 
 
 In like manner, if one pendulum has a suspension nine times as long as another, this second pendulum will execute three vibrations during each one of the first; from which it follows that the lengths of the suspending cords bear to each other the [inverse] ratio of the squares of the number of vibrations performed in the same time.
@@ -40,9 +37,7 @@ In like manner, if one pendulum has a suspension nine times as long as another, 
 
 
 {{< r a="Sagredo" >}}
-I can easily measure the length of a string whose upper end is attached at any height whatever even if this end were invisible and I could see only the lower extremity.
-
-If I attach to the lower end of this string a rather heavy weight and give it a to-and-fro motion, and if I ask a friend to count a number of its vibrations, while I, during the same time-interval, count the number of vibrations of a pendulum which is exactly one cubit in length, then knowing the number of vibrations which each pendulum makes in the given interval of time one can determine the length of the string. 
+I can easily measure the length of a string whose upper end is attached at any height whatever even if this end were invisible and I could see only the lower extremity. If I attach to the lower end of this string a rather heavy weight and give it a to-and-fro motion, and if I ask a friend to count a number of its vibrations, while I, during the same time-interval, count the number of vibrations of a pendulum which is exactly one cubit in length, then knowing the number of vibrations which each pendulum makes in the given interval of time one can determine the length of the string. 
 
 Suppose that my friend counts 20 vibrations of the long cord during the same time in which I count 240 of my string which is one cubit in length.
 
@@ -78,7 +73,10 @@ Each pendulum has its own time of vibration so definite and determinate.
 For let any one take in his hand the cord to which the weight is attached and try, as much as he pleases, to increase or diminish the frequency [frequenza] of its vibrations.
 
 It will be time wasted.
+{{< /l >}}
 
+
+{{< l a="Salviati" >}}
 On the other hand, one can confer motion upon even a heavy pendulum which is at rest by simply blowing against it; by repeating these blasts with a frequency which is the same as that of the pendulum one can impart considerable motion. 
 
 Suppose that by the first puff we have displaced the pendulum from the vertical by, say, half an inch; then if, after the pendulum has returned and is about to begin the second vibration, we add a second puff, we shall impart additional motion.
@@ -91,11 +89,7 @@ Continuing thus with many impulses [impulsi] we impart to the pendulum such mome
 
 
 {{< r a="Sagredo" >}}
-One man can give these impulses at the right instant as to ring a bell so large.
-
-When six men seized the rope and tried to stop it they were lifted from the ground.
-
-All of them were unable to counterbalance the momentum which a single man, by properly-timed pulls, had given it.
+One man can give these impulses at the right instant as to ring a bell so large. When six men seized the rope and tried to stop it they were lifted from the ground. All of them were unable to counterbalance the momentum which a single man, by properly-timed pulls, had given it.
 {{< /r >}}
 
 
@@ -111,7 +105,11 @@ These vibrations cause the immediately-surrounding air to vibrate and quiver.
 Then these ripples in the air expand far into space.
 
 They strike all the strings of the same instrument and even those of neighboring instruments. 
+{{< /l >}}
 
+
+
+{{< l a="Salviati" >}}
 That string which is tuned to unison with the one plucked can vibrate with the same frequency.
 
 It acquires, at the first impulse, a slight oscillation.
@@ -121,7 +119,10 @@ After receiving 2, 3, 20, or more impulses, delivered at proper intervals, it fi
 This is clearly shown by equality of amplitude in their vibrations.
 
 This undulation expands through the air and sets into vibration the strings and any other body which has the same period as that of the plucked string. 
+{{< /l >}}
 
+
+{{< l a="Salviati" >}}
 Accordingly, if we attach to the side of an instrument small pieces of bristle or other flexible bodies, we shall observe that, when a spinet is sounded, only those pieces respond that have the same period as the string which has been struck.
 
 The remaining pieces do not vibrate in response to this string, nor do the former pieces respond to any other tone.
@@ -132,3 +133,4 @@ That the undulations of the medium are widely dispersed about the sounding body 
 
 The same phenomenon is observed to better advantage by fixing the base of the goblet upon the bottom of a rather large vessel of water filled nearly to the edge of the goblet; for if, as before, we sound the glass by friction of the finger, we shall see ripples spreading with the utmost regularity and with high speed to large distances about the glass. I have often remarked, in thus sounding a rather large glass nearly full of water, that at first the waves are spaced with great uniformity, and when, as sometimes happens, the tone of the glass jumps an octave higher I have noted that at this moment each of the aforesaid waves divides into two; a phenomenon which shows clearly that the ratio involved in the octave [forma dell’ ottava] is two.
 {{< /l >}}
+
