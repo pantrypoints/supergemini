@@ -1,6 +1,6 @@
 ---
 heading: Chapter 1
-title: ""
+title: "Hannah's Vow and the Birth of Samuel"
 description: ""
 weight: 2
 c: "firebrick"

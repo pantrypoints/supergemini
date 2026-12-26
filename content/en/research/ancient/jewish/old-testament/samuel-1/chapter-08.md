@@ -1,6 +1,6 @@
 ---
 heading: Chapter 8
-title: "The Ark is Taken By the Enemey"
+title: "The Sons of Samuel"
 description: "We replace God with Yew"
 weight: 6
 c: "firebrick"

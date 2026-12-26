@@ -1,8 +1,8 @@
 ---
 heading: Chapter 10
-title: "The Ark is Taken By the Enemey"
+title: "Samuel Anoints as King"
 description: "We replace God with Yew"
-weight: 6
+weight: 16
 c: "firebrick"
 a: Samuel
 # youtube: "sxq8vIm4Cwc"
@@ -10,16 +10,27 @@ a: Samuel
 
 
 
-And Samuel took the vial of oil, and poured it on his head, and kissed him. And he said, "Indeed, the Lord has anointed you to be a ruler over His inheritance.
-2When you go from me today, you will find two men by Rachel's tomb, in the border of Benjamin, in Zelzah, and they will say to you, The she-asses which you went to seek, were found. And your father had abandoned the matter of the she-asses, and is worried about you, saying, What shall I do about my son?
-3And you shall go on forward from there, and you shall come to the plain of Tabor, and there will meet you there three men, going up (to bow) to (God), to Bethel, one carrying three kids, and one carrying three loaves of bread, and one carrying an earthenware jug of wine.
-4And they will greet you, and give you two cakes of bread, and you shall take (them) from their hand.
-5Afterwards, you shall come to the hill of God, where there are Philistine officers, and it will be, that when you come there to the city, you will meet a band of prophets descending from the high place, and before them will be a psaltery and a drum, and a flute and a harp, and they will prophesy.
-6And the spirit of the Lord will pass over you, and you will prophesy with them, and you will be turned into another man.
-7And it will be, that when these signs will come to you, do for yourself what your hand will find, for God is with you.
-8And you shall come down before me to Gilgal, and behold, I shall go down to you to offer up burnt offerings, and to slaughter peace-offerings. Seven days shall you wait until I come to you, and I shall let you know what you shall do."
-9And it was, when he turned his shoulder to go away from Samuel, that God gave him another heart, and all these signs came about on that day.
-10And they came there to the hill, and behold, a band of prophets (came) toward him, and the spirit of God passed upon him, and he prophesied in their midst.
+
+Samuel took the vial of oil, and poured it on his head, and kissed him. And he said, "Indeed, the Lord has anointed you to be a ruler over His inheritance.
+
+2 When you go from me today, you will find two men by Rachel's tomb, in the border of Benjamin, in Zelzah, and they will say to you, The she-asses which you went to seek, were found. And your father had abandoned the matter of the she-asses, and is worried about you, saying, What shall I do about my son?
+
+3 You shall go on forward from there, and you shall come to the plain of Tabor, and there will meet you there three men, going up (to bow) to (God), to Bethel, one carrying three kids, and one carrying three loaves of bread, and one carrying an earthenware jug of wine.
+
+4 They will greet you, and give you two cakes of bread, and you shall take (them) from their hand.
+
+5 Afterwards, you shall come to the hill of God, where there are Philistine officers, and it will be, that when you come there to the city, you will meet a band of prophets descending from the high place, and before them will be a psaltery and a drum, and a flute and a harp, and they will prophesy.
+
+6 The spirit of the Lord will pass over you, and you will prophesy with them, and you will be turned into another man.
+
+7 It will be, that when these signs will come to you, do for yourself what your hand will find, for God is with you.
+
+8 You shall come down before me to Gilgal, and behold, I shall go down to you to offer up burnt offerings, and to slaughter peace-offerings. Seven days shall you wait until I come to you, and I shall let you know what you shall do."
+
+9 It was, when he turned his shoulder to go away from Samuel, that God gave him another heart, and all these signs came about on that day.
+
+10 They came there to the hill, and behold, a band of prophets (came) toward him, and the spirit of God passed upon him, and he prophesied in their midst.
+
 11And it was, that all who had known him before, saw that behold, he was prophesying with the prophets. And the people said to one another, "What is this that has happened to the son of Kish? Is Saul also among the prophets?"
 12And a man from there, answered and said, "And who was their father?" It, therefore became a proverb, "Is Saul also among the prophets?"
 13And he finished prophesying and came to the high place.

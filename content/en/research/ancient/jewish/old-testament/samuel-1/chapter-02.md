@@ -1,6 +1,6 @@
 ---
 heading: Chapter 2
-title: "Samuel"
+title: "Hannah's Prayer and the Corruption of Eli's Sons"
 description: ""
 weight: 4
 c: "firebrick"

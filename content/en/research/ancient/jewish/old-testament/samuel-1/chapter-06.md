@@ -1,6 +1,6 @@
 ---
 heading: Chapter 6
-title: "The Ark is Taken By the Enemey"
+title: "The Philistines Return the Ark of Saklas"
 description: "We replace God with Yew"
 weight: 6
 c: "firebrick"

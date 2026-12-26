@@ -1,6 +1,6 @@
 ---
 heading: Chapter 9
-title: "The Ark is Taken By the Enemey"
+title: "Saul Meets Samuel"
 description: "We replace God with Yew"
 weight: 6
 c: "firebrick"
@@ -9,19 +9,31 @@ a: Samuel
 ---
 
 
+
 Now there was a man of Benjamin, and his name was Kish, the son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah, the son of a Benjamite man, a mighty man of power.
-2And he had a son whose name was Saul. He was young and handsome, there being no one of the children of Israel handsomer than he; from his shoulders and upwards he was taller than any of the people.
-3Now, the she-asses of Kish, Saul's father, became lost, and Kish said to Saul his son, "Now, take one of the servants and arise and go, seek the she-asses."
-4And he passed through Mt. Ephraim, and he passed through the land of Shalishah, and they did not find them, and they passed through the land of Shaalim and they were not there, and he passed through the land of Benjamin and they did not find them.
+
+2 He had a son whose name was Saul. He was young and handsome, there being no one of the children of Israel handsomer than he; from his shoulders and upwards he was taller than any of the people.
+
+3 The she-asses of Kish, Saul's father, became lost, and Kish said to Saul his son, "Now, take one of the servants and arise and go, seek the she-asses."
+
+4 He passed through Mt. Ephraim, and he passed through the land of Shalishah, and they did not find them, and they passed through the land of Shaalim and they were not there, and he passed through the land of Benjamin and they did not find them.
 5When they had come into the land of Zuph, Saul said to his servant who was with him, "Come, let us return, lest my father cease to worry about the she-asses, and worry about us."
-6And he said to him, "Behold now, a man of God is in this city, and the man is held in high esteem; everything which he speaks, surely comes to pass. Now, let us go there; perhaps he will tell us our way upon which we have gone."
-7And Saul said to his servant, "And behold, if we go what shall we bring to the man, for the bread is used up from our vessels, and there is no present to bring to the man of God: what have we?"
-8The lad answered Saul again, and said, "Behold, I have in my possession a fourth of a shekel of silver, and I shall give it to the man of God, that he may tell us our way."
-9Formerly, in Israel, when a man went to inquire of God, he would say thus, "Come and let us go to the seer," for he who is called a prophet today, was formerly called a seer.
-10And Saul said to his servant, "Well said, come, let us go." And they went to the city where the man of God was.
-11As they were going up the ascent to the city, they found young maidens coming out to draw water, and they said to them, "Is the seer here?"
-12And they answered them and said, "He is. Behold, he is before you. Hurry now, for today he has come to the city, for the people will have the sacrifice of the day in the high place.
-13When you come to the city, straightway you will find him, before he ascends the high place to eat, for the people will not eat until he comes, for he will bless the sacrifice, and afterwards the invited guests will eat. Now go up, for at this time, you will find him.
+
+6 He said to him, "Behold now, a man of God is in this city, and the man is held in high esteem; everything which he speaks, surely comes to pass. Now, let us go there; perhaps he will tell us our way upon which we have gone."
+
+7 Saul said to his servant, "And behold, if we go what shall we bring to the man, for the bread is used up from our vessels, and there is no present to bring to the man of God: what have we?"
+
+8 The lad answered Saul again, and said, "Behold, I have in my possession a fourth of a shekel of silver, and I shall give it to the man of God, that he may tell us our way."
+
+9 Formerly, in Israel, when a man went to inquire of God, he would say thus, "Come and let us go to the seer," for he who is called a prophet today, was formerly called a seer.
+
+10 Saul said to his servant, "Well said, come, let us go." And they went to the city where the man of God was.
+
+11 As they were going up the ascent to the city, they found young maidens coming out to draw water, and they said to them, "Is the seer here?"
+
+12 They answered them and said, "He is. Behold, he is before you. Hurry now, for today he has come to the city, for the people will have the sacrifice of the day in the high place.
+
+13 When you come to the city, straightway you will find him, before he ascends the high place to eat, for the people will not eat until he comes, for he will bless the sacrifice, and afterwards the invited guests will eat. Now go up, for at this time, you will find him.
 14And they went up to the city. As they were coming into the midst of the city, and behold, Samuel was coming out toward them, to ascend the high place.
 15Now, the Lord had revealed to Samuel one day before Saul's coming, saying,
 16"At this time tomorrow, I shall send to you a man from the land of Benjamin, and you shall anoint him to be a ruler of My people Israel, and he will save My people from the hand of the Philistines, for I have looked upon My people, for their cry has come to Me."

@@ -1,6 +1,6 @@
 ---
 heading: Chapter 5
-title: "The Ark is Taken By the Enemey"
+title: "The Ark among the Philistines"
 description: "We replace God with Yew"
 weight: 6
 c: "firebrick"

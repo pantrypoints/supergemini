@@ -1,6 +1,6 @@
 ---
 heading: Chapter 7
-title: "The Ark is Taken By the Enemey"
+title: "Samuel Leads Israel at Ebenezer"
 description: "We replace God with Yew"
 weight: 6
 c: "firebrick"
@@ -10,7 +10,7 @@ a: Samuel
 
 
 
-And the men of Kiriath-jearim came and took up the Ark of the Lord, and brought it to the house of Abinadab, (which was) on the hill, and they designated Eleazar, his son to guard the Ark of the Lord.
+The men of Kiriath-jearim came and took up the Ark of the Lord, and brought it to the house of Abinadab, (which was) on the hill, and they designated Eleazar, his son to guard the Ark of the Lord.
 
 2 And it was that from the day the Ark was stationed in Kiriath-jearim, that the time ran on, to twenty years, and all the house of Israel were drawn after the Lord.
 
