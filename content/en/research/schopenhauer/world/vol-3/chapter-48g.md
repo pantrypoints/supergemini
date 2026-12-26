@@ -1,6 +1,6 @@
 ---
-heading: Chapter 47c
-title: "Christian Sects"
+heading: Chapter 47g
+title: "The Denial of the Will to Live"
 description: ""
 weight: 260
 icon: Schopenhauer
@@ -165,4 +165,59 @@ the will by one's own deeply felt suffering, thus not merely by
 the appropriation of the suffering of others, and the knowledge
 of the vanity and wretchedness of our existence introduced by
 this. 
+
+
+
+
+We can understand what a man feels in the case of an elevation of this kind and the accompanying purifying process, by considering what every emotional man experiences on beholding a tragedy, which is of kindred nature to this. 
+
+In the third and fourth acts, perhaps such a man is distressed and disturbed by the ever more clouded and threatened happiness of the hero; but when, in the fifth act, this happiness is entirely wrecked and shattered, he experiences a certain elevation of the soul, which affords him an infinitely higher kind of pleasure than the sight of the happiness of the hero, however great it might be, could ever have given.
+
+Now this is the same thing, in the weak water-colours of sympathy which is able to raise a well-known illusion, as that which takes place with the energy of reality in the feeling of our own fate when it is heavy misfortune that drives the man at last into the haven of entire resignation.
+
+Upon this occurrence depend all those conversions which completely transform men such as are described in the text. I may give here in a few words the story of the conversion of the Abbé Rancé, as it is strikingly similar to that of Raymond Lully, which is told in the text, and besides this is memorable on account of its result.
+
+His youth was devoted to enjoyment and pleasure; finally, he lived in a relation of passion with a Madame de Montbazon. One evening, when he visited her, he found her room empty, in disorder and darkness. He struck something with his foot; it was her head, which had been severed from the trunk, because after her sudden death her corpse could not otherwise be got into the lead coffin that stood beside it.
+
+After overcoming an immense sorrow, Rancé now became, in 1663, the reformer of the order of the Trappists, which at that time had entirely relaxed the strictness of its rules. He joined this order, and through him it was led back to that terrible degree of renunciation which is still maintained at the present day at La Trappe, and, as the methodically carried out denial of the will, aided by the severest renunciation and an incredibly hard and painful manner of life, fills the visitor with sacred awe, after he has been touched at his reception by the humility of these genuine monks, who, emaciated by fasting, by cold, by night watches, prayers and penances, kneel before him, the worldling and the sinner, to implore his blessing.
+
+Of all orders of monks, this one alone has maintained itself in perfection in France, through all changes; which is to be attributed to the profound earnestness which in it is unmistakable, and excludes all secondary ends. It has remained untouched even by the decline of religion, because its root lies deeper in human nature than any positive system of belief.
+
+This great and rapid change of the inmost being of man which we are here considering, and which has hitherto been entirely neglected by philosophers, appears most frequently when, with full consciousness, he stands in the presence of a violent and certain death, thus in the case of executions.
+
+But, in order to bring this process much more distinctly before our eyes, I regard it as by no means unbecoming to the dignity of philosophy to quote what has been said by some criminals before their execution, even at the risk of incurring the sneer that I encourage gallows' sermons.
+
+I certainly rather believe that the gallows is a place of quite peculiar revelations, and a watch-tower from which the man who even then retains his presence of mind obtains a wider, clearer outlook into eternity than most philosophers over the paragraphs of their rational psychology and theology.
+
+The following speech on the gallows was made on the 15th April, 1837, at Gloucester, by a man called Bartlett, who had murdered his mother-in-law: "Englishmen and fellow countrymen,—I have a few words to say to you, and they shall be but very few. Yet let me entreat you, one and all, that these few words that I shall utter may strike deep into your hearts. 
+
+Bear them in your mind, not only now while you are witnessing this sad scene, but take them to your homes, take them, and repeat them to your children and friends. I implore you as a dying man—one for whom the instrument of death is even now prepared—and these words are that you may loose yourselves from the love of this dying world and its vain pleasures. Think less of it and more of your God. 
+
+Do this: repent, repent, for be assured that without deep and true repentance, without turning to your heavenly Father, you will never attain, nor can hold the slightest hope of ever reaching those bowers of bliss to which I trust I am now fast advancing" (Times, 18th April 1837).
+
+Still more remarkable are the last words of the well-known murderer, Greenacre, who was executed in London on the 1st of May 1837. The English newspaper the Post gives the following account, which is also reprinted in Galignani's Messenger of the 6th of May 1837: "On the morning of his execution a gentleman advised him to put his trust in God, and pray for forgiveness through the mediation of Jesus Christ. Greenacre replied that forgiveness through the mediation of Christ was a matter of opinion; for his part, he believed that in the sight of the highest Being, a Mohammedan was as good as a Christian and had just as much claim to salvation. Since his imprisonment he had had his attention directed to theological subjects, and he had become convinced that the gallows is a passport to heaven."
+
+The indifference displayed here towards positive religions is just what gives this utterance greater weight, for it shows that it is no fanatical delusion, but individual immediate knowledge that lies at its foundation.
+
+The following incident may also be mentioned which is given by Galignani's Messenger of the 15th August 1837, from the Limerick Chronicle: "Last Monday Maria Cooney was executed for the revolting murder of Mrs. Anderson. So deeply was this wretched woman impressed with the greatness of her crime that she kissed the rope which was put round her neck, while she humbly implored the mercy of God."
+
+Lastly this: the Times, of the 29th April 1845 gives several letters which Hocker, who was condemned for the murder of Delarue, wrote the day before his execution. In one of these he says: "I am persuaded that unless the natural heart be broken, and renewed by divine mercy, however noble and amiable it may be deemed by the world, it can never think of eternity without inwardly shuddering."
+
+These are the outlooks into eternity referred to above which are obtained from that watch-tower; and I have had the less hesitation in giving them here since Shakspeare also says—
+
+"Out of these convertites
+There is much matter to be heard and learned."
+—As You Like It, last scene.
+
+Strauss, in his "Life of Jesus," has proved that Christianity also ascribes to suffering as such the purifying and sanctifying power here set forth (Leben Jesu, vol. i. ch. 6, §§ 72 and 74). He says that the beatitudes in the Sermon on the Mount have a different sense in Luke (vi. 21) from that which they have in Matthew (v. 3), for only the latter adds to the poor in spirit, and to them that hunger and thirst after righteousness. Thus by him alone are the simple-minded, the humble, &c., meant, while by Luke are meant the literally poor; so that here the contrast is that between present suffering and future happiness.
+
+With the Ebionites it is a capital principle that whoever takes his portion in this age gets nothing in the future, and conversely. Accordingly in Luke the blessings are followed by as many woes, which are addressed to the rich, the full, and to them that laugh, in the Ebionite spirit.
+
+In the same spirit, he says, p. 604, is the parable (Luke xvi. 19) of the rich man and Lazarus given, which nowhere mentions any fault of the former or any merit of the latter, and takes as the standard of the future recompense, not the good done or the wickedness practised, but the evil suffered here and the good things enjoyed, in the Ebionite spirit. "A like estimation of outward poverty," Strauss goes on, "is also attributed to Jesus by the other synoptists (Matt. xix. 16; Mark x. 17; Luke xviii. 18), in the story of the rich young man and the saying about the camel and the eye of a needle."
+
+If we go to the bottom of the matter we will recognise that even in the most famous passages of the Sermon on the Mount there is contained an indirect injunction to voluntary poverty, and thereby to the denial of the will to live. For the precept (Matt. v. 40 seq.) to consent unconditionally to all demands made upon us, to give our cloak also to him who will take away our coat, &c., similarly (Matt. vi. 25-34) the precept to cast aside all care for the future, even for the morrow, and so to live simply in the present, are rules of life the observance of which inevitably leads to absolute poverty, and which therefore just say in an indirect manner what Buddha directly commands his disciples and has confirmed by his own example: throw everything away and become bhikkhu, i.e., beggars.
+
+This appears still more decidedly in the passage Matt. x. 9-15, where all possessions, even shoes and a staff, are forbidden to the Apostles, and they are directed to beg. These commands afterwards became the foundation of the mendicant order of St. Francis (Bonaventuræ vita S. Francisci, c. 3). Hence, then, I say that the spirit of Christian ethics is identical with that of Brahmanism and Buddhism.
+
+In conformity with the whole view expounded here Meister Eckhard also says (Works, vol. i. p. 492): "The swiftest animal that bears thee to perfection is suffering."
 

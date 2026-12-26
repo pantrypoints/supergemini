@@ -23,13 +23,11 @@ a: Samuel
 6 Her rival would frequently anger her, in order to make her complain, for the Lord had shut up her womb.
 
 7 And so he would do year by year, as often as she went up to the house of the Lord, so she would anger her, and she wept and would not eat.	 	
+8 Elkanah her husband said to her, "Hannah, why do you weep? And why do you not eat? And why is your heart sad? Am I not better to you than ten sons?"
 
+9 Hannah arose after eating in Shiloh and after drinking, and Eli the priest was sitting on the chair beside the doorpost of the Temple of the Lord.
 
-8 Elkanah her husband said to her, "Hannah, why do you weep? And why do you not eat? And why is your heart sad? Am I not better to you than ten sons?"	 	חוַיֹּ֨אמֶר לָ֜הּ אֶלְקָנָ֣ה אִישָׁ֗הּ חַנָּה֙ לָ֣מֶה תִבְכִּ֗י 
-
-9 Hannah arose after eating in Shiloh and after drinking, and Eli the priest was sitting on the chair beside the doorpost of the Temple of the Lord.	 	טוַתָּ֣קָם חַנָּ֔ה אַחֲרֵ֛י אָכְלָ֥ה בְשִׁלֹ֖ה וְאַחֲרֵ֣י שָׁתֹ֑ה 
-
-10 She was bitter in spirit, and she prayed to the Lord, and wept.	 	יוְהִ֖יא מָ֣רַת נָ֑פֶשׁ וַתִּתְפַּלֵּ֥ל עַל־יְהֹוָ֖ה וּבָכֹ֥ה תִבְכֶּֽה:
+10 She was bitter in spirit, and she prayed to the Lord, and wept.
 
 11 She vowed a vow, and said: to Lord of Hosts, if You will look upon the affliction of Your bondswoman, and You will remember me, and You will not forget Your bondswoman and You will give Your bondswoman a man-child, and I shall give him to the Lord all the days of his life, and no razor shall come upon his head.
 

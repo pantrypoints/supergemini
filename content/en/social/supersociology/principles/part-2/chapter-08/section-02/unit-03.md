@@ -1,5 +1,5 @@
 ---
-heading: "Section 4"
+heading: "Unit 3"
 title: "Libertarianism"
 # date: 2022-07-30
 weight: 15
@@ -26,6 +26,12 @@ Later writers like **Ayn Rand** and **Murray Rothbard** further developed its pr
 3. **Free Markets**: Economic activity should be driven by voluntary exchange, competition, and private ownership. Libertarians believe markets allocate resources more fairly and efficiently than central planning.
 4. **Personal Liberty**: In social and cultural matters, the state should not dictate lifestyle, religion, speech, or personal relationships. Laws should not enforce morality or tradition—only protect rights.
 5. **Rule of Law**: Laws must be clear, consistent, and apply equally to everyone, including government officials.
+
+
+In Supersociology, this is a worker + trader mentality. It happens when a society becomes rich using trader philosophies or systems such as in Europe of the United States, as opposed to warrior or thinker ways such as in Japan or China. 
+
+![Libertarian](/graphics/econ/liberal.jpg)
+
 
 
 <!-- ## Main Variations

@@ -11,6 +11,50 @@ writer:
 ---
 
 
+
+There is only one inborn error, and that is, that we exist in order to be happy. It is inborn in us because it is one with our existence itself, and our whole being is only a paraphrase of it, nay, our body is its monogram. We are nothing more than will to live and the successive satisfaction of all our volitions is what we think in the conception of happiness.
+
+As long as we persist in this inborn error, indeed even become rigidly fixed in it through optimistic dogmas, the world appears to us full of contradictions. For at every step, in great things as in small, we must experience that the world and life are by no means arranged with a view to containing a happy existence.
+
+While now by this the thoughtless man only finds himself tormented in reality, in the case of him who thinks there is added to his real pain the theoretical perplexity why a world and a life which exist in order that one may be happy in them answer their end so badly. First of all it finds expression in pious ejaculations, such as, "Ah! why are the tears on earth so many?" &c. &c. But in their train come disquieting doubts about the assumptions of those preconceived optimistic dogmas.
+
+One may try if one will to throw the blame of one's individual unhappiness now upon the circumstances, now upon other men, now upon one's own bad luck, or even upon one's own awkwardness, and may know well how all these have worked together to produce it; but this in no way alters the result that one has missed the real end of life, which consists indeed in being happy.
+
+The consideration of this is, then, often very depressing, especially if life is already on the wane; hence the countenances of almost all elderly persons wear the expression of that which in English is called disappointment.
+
+Besides this, however, hitherto every day of our life has taught us that joys and pleasures, even if attained, are in themselves delusive, do not perform what they promise, do not satisfy the heart, and finally their possession is at least embittered by the disagreeables that accompany them or spring from them; while, on the contrary, the pains and sorrows prove themselves very real, and often exceed all expectation.
+
+Thus certainly everything in life is calculated to recall us from that original error, and to convince us that the end of our existence is not to be happy. Indeed, if we regard it more closely and without prejudice, life rather presents itself as specially intended to be such that we shall not feel ourselves happy in it, for through its whole nature it bears the character of something for which we have no taste, which must be endured by us, and from which we have to return as from an error that our heart may be cured of the passionate desire of enjoyment, nay, of life, and turned away from the world.
+
+In this sense, it would be more correct to place the end of life in our woe than in our welfare. For the considerations at the conclusion of the preceding chapter have shown that the more one suffers the sooner one attains to the true end of life, and that the more happily one lives the longer this is delayed.
+
+The conclusion of the last letter of Seneca corresponds with this: bonum tunc habebis tuum, quum intelliges infelicissimos esse felices; which certainly seems to show the influence of Christianity.
+
+The peculiar effect of the tragic drama also ultimately depends upon the fact that it shakes that inborn error by vividly presenting in a great and striking example the vanity of human effort and the nothingness of this whole existence, and thus discloses the profound significance of life; hence it is recognised as the sublimest form of poetry.
+
+Whoever now has returned by one or other path from that error which dwells in us a priori, that desire of our existence, will soon see all in another light, and will now find the world in harmony with his insight, although not with his wishes. Misfortunes of every kind and magnitude, although they pain him, will no longer surprise him, for he has come to see that it is just pain and trouble that tend towards the true end of life, the turning away of the will from it.
+
+This will give him indeed a wonderful composedness in all that may happen, similar to that with which a sick person who undergoes a long and painful cure bears the pain of it as a sign of its efficacy.
+
+In the whole of human existence suffering expresses itself clearly enough as its true destiny. Life is deeply sunk in suffering, and cannot escape from it; our entrance into it takes place amid tears, its course is at bottom always tragic, and its end still more so. There is an unmistakable appearance of intention in this.
+
+As a rule man's destiny passes through his mind in a striking manner, at the very summit of his desires and efforts, and thus his life receives a tragic tendency by virtue of which it is fitted to free him from the passionate desire of which every individual existence is an example, and bring him into such a condition that he parts with life without retaining a single desire for it and its pleasures.
+
+Suffering is, in fact, the purifying process through which alone, in most cases, the man is sanctified, i.e., is led back from the path of error of the will to live. In accordance with this, the salutary nature of the cross and of suffering is so often explained in Christian books of edification, and in general the cross, an instrument of suffering, not of doing, is very suitably the symbol of the Christian religion.
+
+Nay, even the Preacher, who is still Jewish, but so very philosophical, rightly says: "Sorrow is better than laughter: for by the sadness of the countenance the heart is made better" (Eccles. vii. 3).
+
+Under the name of the "ascetic" I have presented suffering as to a certain extent a substitute for virtue and holiness; but here I must make the bold assertion that, taking everything into consideration, we have more to hope for our salvation and deliverance from what we suffer than from what we do.
+
+Precisely in this spirit Lamartine very beautifully says in his "Hymne à la douleur," apostrophising pain:—
+
+"Tu me traites sans doute en favori des cieux,
+Car tu n'épargnes pas les larmes à mes yeux.
+Eh bien! je les reçois comme tu les envoies,
+Tes maux seront mes biens, et tes soupirs mes joies.
+Je sens qu'il est en toi, sans avoir combattu,"
+
+
 <!-- Une vertu divine au lieu de ma vertu,
 Que tu n'es pas la mort l'âme, mais sa vie,
 Que ton bras, en frappant, guérit et vivifie.” -->

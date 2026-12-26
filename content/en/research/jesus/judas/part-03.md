@@ -84,8 +84,8 @@ The 12 rulers spoke with the 12 angels:
 
 'Let each of you […] and let them […] generation [… 5] angels:
 
-1. Yaoth. He is called 'the Good One'
-2. Harmathoth, the eye of fire
+1. Yaoth [Seth]. He is called 'the Good One'
+2. Harmathoth, the eye of fire [singularity]
 3. Galila
 4. Yobel
 5. Adonaios

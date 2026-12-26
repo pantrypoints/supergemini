@@ -2,7 +2,7 @@
 heading: Chapter 2
 title: "Samuel"
 description: ""
-weight: 2
+weight: 4
 c: "firebrick"
 a: Samuel
 # youtube: "sxq8vIm4Cwc"

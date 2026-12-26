@@ -1,5 +1,5 @@
 ---
-heading: "Section 3"
+heading: "Unit 2"
 title: "Socialism"
 # date: 2022-07-30
 weight: 7
