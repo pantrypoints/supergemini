@@ -121,8 +121,6 @@ This instance is so singular that it:
 {{< n n="In Superphysics, this filling up of missing ideas automatically is still part of the intuition process. In generative AI, this is known as hallucinations." >}}
 
 
-
-
 <!-- 17. Here, therefore, is a proposition, which not only seems, in itself, simple and intelligible; but, if a proper use were made of it, might render every dispute equally intelligible, and banish all that jargon, which has so long taken possession of metaphysical reasonings, and drawn disgrace upon them.  -->
 
 <sup>17</sup> All ideas, especially abstract ones, are naturally faint and obscure. 

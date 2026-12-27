@@ -1,6 +1,6 @@
 ---
-title: The Importance of Metaphysics Research
 heading: "Section 1b"
+title: The Importance of Metaphysics Research
 description: Hume explains the Importance of Metaphysics Research
 c: "steelblue"
 weight: 4
