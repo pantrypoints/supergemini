@@ -1,4 +1,5 @@
-baseURL = "https://superphysics.org/"
+baseURL = "https://superphysics.pages.dev/"
+# baseURL = "https://superphysics.org/"
 title = "Superphysics"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
