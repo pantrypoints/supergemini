@@ -11,42 +11,35 @@ heading: Chapter 16c
 
 ### Bureau of Land Management Headquarters
 
-BLM headquarters belongs in the American West. After all, the overwhelming majority of the 245 million surface acres (10 percent of the nation’s landmass) managed by the agency lies in the 11 western states and Alaska: A mere 50,000 surface acres lie elsewhere. Moreover, 97 percent of BLM employees are located in the American West.
+BLM headquarters belongs in the American West as:
+- the majority of the 245 million surface acres (10% of the nation’s landmass) managed by the agency lies in the 11 western states and Alaska: A mere 50,000 surface acres lie elsewhere.
+- 97% of BLM employees are located in the American West.
 
-Thus, the Trump Administration’s decision to relocate BLM headquarters from Washington, D.C., to the West was the epitome of good governance: That is, it was not only well-informed, but it was also implemented efficiently, effectively, and with an eye toward affected career civil servants. Plus, despite overblown chatter from the inside-the-Beltway media, Congress, with bipartisan support, approved funding the move.
+Thus, the Trump Administration’s decision to relocate BLM headquarters from Washington, D.C., to the West was the epitome of good governance.
 
-Meanwhile, state, tribal, and local officials, the diverse collection of stakehold- ers who use public lands and western neighbors became accustomed to having top BLM decision-makers in Grand Junction, Colorado, rather than up to 4 time zones away. All of them also appreciated that the BLM’s top subject matter experts were located not in the District of Columbia, but in the western states that most need their knowledge and expertise. Westerners no longer had to travel cross country to address BLM issues. Neither did officials in the West, closest to the resources and people they manage.
+Plus, despite overblown chatter from the inside-the-Beltway media, Congress, with bipartisan support, approved funding the move.
 
-On July 16, 2019, Secretary of the Interior David L. Bernhardt delivered to Con-
-gress the proposal for the relocation of nearly 600 BLM headquarters employees.
-On August 10, 2020, Secretary Bernhardt formally established the Robert F. Burford
-headquarters—named after the longest-serving BLM director, a Grand Junction
-native—with a staff of 41 senior officials and assistants. Another 76 positions were
-assigned to BLM state offices in western communities such as Billings, Montana;
-Boise, Idaho; Reno, Nevada; Salt Lake City, Utah; and Cheyenne, Wyoming, to meet
-critical needs. Scores of other positions were assigned to the states that required
-BLM expertise. For example, wild horse and burro professionals were relocated
-to Nevada, home to nearly 60 percent of these western icons. Sixty-one positions
-were retained in Washington, D.C., to address public, congressional, and regulatory
-affairs, Freedom of Information Act compliance, and budget development.
+Meanwhile, state, tribal, and local officials, the diverse collection of stakehold- ers who use public lands and western neighbors became accustomed to having top BLM decision-makers in Grand Junction, Colorado, rather than up to 4 time zones away. 
+
+All of them also appreciated that the BLM’s top subject matter experts were located not in the District of Columbia, but in the western states that most need their knowledge and expertise. Westerners no longer had to travel cross country to address BLM issues. Neither did officials in the West, closest to the resources and people they manage.
+
+On July 16, 2019, Secretary of the Interior David L. Bernhardt delivered to Congress the proposal for the relocation of nearly 600 BLM headquarters employees.
+
+On August 10, 2020, Secretary Bernhardt formally established the Robert F. Burford headquarters—named after the longest-serving BLM director, a Grand Junction native—with a staff of 41 senior officials and assistants. 
+
+Another 76 positions were assigned to BLM state offices in western communities such as Billings, Montana; Boise, Idaho; Reno, Nevada; Salt Lake City, Utah; and Cheyenne, Wyoming, to meet critical needs. Scores of other positions were assigned to the states that required BLM expertise. 
+
+For example, wild horse and burro professionals were relocated to Nevada, home to nearly 60 percent of these western icons. Sixty-one positions were retained in Washington, D.C., to address public, congressional, and regulatory affairs, Freedom of Information Act compliance, and budget development.
+
 Despite the dislocating impact of the COVID-19 pandemic, the BLM successfully filled hundreds of long-vacant positions, as well as those that opened because of the move West.
 
-The BLM saw notable numbers of applicants for these positions—
-so numerous that the BLM capped the number of eligible applicants to no more
-than 50. Obviously, reduced commuting times (often from hours to mere minutes),
-lower cost of living, and opportunity to access vast public lands for recreation made
-these jobs attractive to potential employees. Many, if not most, applicants stated
-they would not have applied had the positions been based in Washington, D.C. At
-the same time, western positions attracted those with the skills needed to meet
-the BLM’s multiple-use, sustained-yield mandate, disproving the claim that the
-BLM was suffering a “brain drain.”
+The BLM saw notable numbers of applicants for these positions—so numerous that the BLM capped the number of eligible applicants to no more
+than 50. Obviously, reduced commuting times (often from hours to mere minutes),  lower cost of living, and opportunity to access vast public lands for recreation made these jobs attractive to potential employees. 
 
-The Trump Administration recognized that, despite its attractions, not every-
-one employed by BLM in Washington, D.C., could move West. The Administration
-applied a hands-on approach, with all-employee briefing and question-and-answer
-sessions, regular email communications, and a website devoted to frequently asked
-questions. Two human resources teams aided employees wishing to remain in
-federal jobs in the D.C. area: All received new opportunities.
+Many, if not most, applicants stated they would not have applied had the positions been based in Washington, D.C. At the same time, western positions attracted those with the skills needed to meet the BLM’s multiple-use, sustained-yield mandate, disproving the claim that the
+BLM was suffering a “brain drain.”
+ 
+The Trump Administration recognized that, despite its attractions, not everyone employed by BLM in Washington, D.C., could move West. The Administration applied a hands-on approach, with all-employee briefing and question-and-answer sessions, regular email communications, and a website devoted to frequently asked questions. Two human resources teams aided employees wishing to remain in federal jobs in the D.C. area: All received new opportunities.
 
 The BLM’s move West incurred no legal challenges, no formal Equal Employ-
 ment Opportunity or U.S. Merit Systems Protection Board complaints, and no
@@ -170,16 +163,13 @@ taxpayer of nearly USD50 million annually to care for them in off-range corrals.
 This is not a new issue—it is not just a western issue—it is an American issue.
 What is happening to these once-proud beasts of burden is neither compassionate
 nor humane, and what these animals are doing to federal lands and fragile ecosys-
-tems is unacceptable. In 2019, the American Association of Equine Practitioners
-and the American Veterinary Medication Association—two of the largest organi-
-zations of professional veterinarians in the world—issued a joint policy calling for
-further reducing overpopulation to protect the health and well-being of wild horses
-and burros on public lands. The National Wild Horse and Burro Advisory Board,
-a panel of nine experts and professionals convened to advise the BLM, endorsed
-the joint policy. Furthermore, animal welfare organizations such as the American
-Society for the Prevention of Cruelty to Animals and the Humane Society of the
-United States recognize that the prosperity of wild horses and burros on public
-lands is threatened if herds continue to grow unabated.
+tems is unacceptable. 
+
+In 2019, the American Association of Equine Practitioners and the American Veterinary Medication Association—two of the largest organi-
+zations of professional veterinarians in the world—issued a joint policy calling for further reducing overpopulation to protect the health and well-being of wild horses and burros on public lands.
+
+The National Wild Horse and Burro Advisory Board, a panel of nine experts and professionals convened to advise the BLM, endorsed
+the joint policy. Furthermore, animal welfare organizations such as the American Society for the Prevention of Cruelty to Animals and the Humane Society of the United States recognize that the prosperity of wild horses and burros on public lands is threatened if herds continue to grow unabated.
 
 The BLM’s multi-pronged approach in its 2020 Report to Congress46 included expanded adoptions and sales of horses gathered from overpopulated herds;
 increased gathers and increased capacity for off-range holding facilities and pastures; more effective use of fertility control efforts; and improved research, in concert with the academic and veterinary communities, to identify more effective contraceptive techniques and strategies. All of that will not be enough to solve the problem, however. Congress must enact laws permitting the BLM to dispose
