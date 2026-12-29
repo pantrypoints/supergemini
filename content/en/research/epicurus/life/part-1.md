@@ -3,8 +3,10 @@ heading: Part 1
 title: The Birth of Epicurus
 weight: 2
 description: Life Of Epicurus
-author: " Diogenes Laertius"
 c: "darkslategray"
+a: "Epicurus"
+icon: "Diogenes Laertius"
+author: "Diogenes Laertius"
 ---
 
 
@@ -83,9 +85,13 @@ He wrote 37 books on natural philosophy. But they say that:
 
 Epicurus: “But if any one else ever was afflicted in such a manner, then certainly this man had a continual labour, striving to bring forth the sophistical boastfulness of his mouth, like many other slaves.” 
 
-Epicurus also speaks of Nausiphanes in his letters, in the following terms: “These things led him on to such arrogance of mind, that he abused me and called me a schoolmaster.” He used also to call him Lungs, and Blockhead, and Humbug, and Fornicator. And he used to call Plato’s followers Flatterers of Dionysius, but Plato himself he called Golden. Aristotle he called a debauchee and a glutton, saying that he joined the army after he had squandered his patrimony, and[427] sold drugs. He used also to call Protagoras a porter, and the secretary of Democritus, and to say that he taught boys their letters in the streets. Heraclitus, he called a disturber; Democritus, he nicknamed Lerocritus;[138] and Antidorus, Sænidorus;[139] the Cynics he called enemies of Greece; and the Dialecticians he charged with being eaten up with envy. Pyrrho, he said, was ignorant and unlearned.
+Epicurus also speaks of Nausiphanes in his letters, in the following terms: “These things led him on to such arrogance of mind, that he abused me and called me a schoolmaster.”
+
+He used also to call him Lungs, and Blockhead, and Humbug, and Fornicator. And he used to call Plato’s followers Flatterers of Dionysius, but Plato himself he called Golden. Aristotle he called a debauchee and a glutton, saying that he joined the army after he had squandered his patrimony, and[427] sold drugs. He used also to call Protagoras a porter, and the secretary of Democritus, and to say that he taught boys their letters in the streets. Heraclitus, he called a disturber; Democritus, he nicknamed Lerocritus;[138] and Antidorus, Sænidorus;[139] the Cynics he called enemies of Greece; and the Dialecticians he charged with being eaten up with envy. Pyrrho, he said, was ignorant and unlearned.
 
 
-V. But these men who say this are all wrong, for there are plenty of witnesses of the unsurpassable kindness of the man to every body; both his own country which honoured him with brazen statues, and his friends who were so numerous that they could not be contained in whole cities; and all his acquaintances who were bound to him by nothing but the charms of his doctrine, none of whom ever deserted him, except Metrodorus, the son of Stratoniceus, who went over to Carneades, probably because he was not able to bear with equanimity the unapproachable excellence of Epicurus. Also, the perpetual succession of his school, which, when every other school decayed, continued without any falling off, and produced a countless number of philosophers, succeeding one another without any interruption. We may also speak here of his gratitude towards his parents, and his beneficence to his brothers, and his gentleness to his servants (as is plain from his will, and from the fact too, that they united with him in his philosophical studies, and the most eminent of them was the one whom I have mentioned already, named Mus); and his universal philanthropy towards all men.
+## 5
+
+But these men who say this are all wrong, for there are plenty of witnesses of the unsurpassable kindness of the man to every body; both his own country which honoured him with brazen statues, and his friends who were so numerous that they could not be contained in whole cities; and all his acquaintances who were bound to him by nothing but the charms of his doctrine, none of whom ever deserted him, except Metrodorus, the son of Stratoniceus, who went over to Carneades, probably because he was not able to bear with equanimity the unapproachable excellence of Epicurus. Also, the perpetual succession of his school, which, when every other school decayed, continued without any falling off, and produced a countless number of philosophers, succeeding one another without any interruption. We may also speak here of his gratitude towards his parents, and his beneficence to his brothers, and his gentleness to his servants (as is plain from his will, and from the fact too, that they united with him in his philosophical studies, and the most eminent of them was the one whom I have mentioned already, named Mus); and his universal philanthropy towards all men.
 
 His piety towards the Gods, and his affection for his country was quite unspeakable; though, from an excess of modesty, he avoided affairs of state. And though he lived when very difficult times oppressed Greece, he still remained in his own country, only going two or three times across to Ionia to see his friends, who used to throng to him from all quarters, and to live with him in his garden, as we are told by Apollodorus. (This garden he bought for eighty minæ.)

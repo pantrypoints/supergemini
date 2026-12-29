@@ -5,64 +5,89 @@ weight: 8
 description: Life Of Epicurus
 author: " Diogenes Laertius"
 c: "darkslategray"
+tags: ['atoms', '']
 ---
 
 
-XXIV. EPICURUS TO HERODOTUS, WISHING HE MAY DO WELL.
+
+### Letter 1
+
+24. EPICURUS TO HERODOTUS, WISHING HE MAY DO WELL.
 
 <!-- “For those, O Herodotus, who are not able accurately to comprehend all the things which I have written about nature, nor to investigate those larger books which I have composed on the subject, I have made an abridgment of the whole discussion[437] on this question, as far as I thought sufficient to enable them to recollect accurately the most fundamental points; that so, on all grave occasions, they might be able to assist themselves on the most important and undeniable principles; in proportion as they devoted themselves to speculations on natural philosophy. And here it is necessary for those who have made sufficient progress in their view of the general question, to recollect the principles laid down as elements of the whole discussion; for we have still greater need of a correct notion of the whole, than we have even of an accurate understanding of the details. We must, therefore, give preference to the former knowledge, and lay up in our memory those principles on which we may rest, in order to arrive at an exact perception of things, and at a certain knowledge of particular objects.
 
 “Now one has arrived at that point when one has thoroughly embraced the conceptions, and, if I may so express myself, the most essential forms, and when one has impressed them adequately on one’s senses. For this clear and precise knowledge of the whole, taken together, necessarily facilitates one’s particular perceptions, when one has brought one’s ideas back to the elements and simple terms. In short, a veritable synthesis, comprising the entire circle of the phænomena of the universe, ought to be able to resume in itself, and in a few words, all the particular facts which have been previously studied. This method being useful even to those who are already familiarised with the laws of the universe, I recommend them, while still pursuing without intermission the study of nature, which contributes more than anything else to the tranquillity and happiness of life, to make a concise statement or summary of their opinions. -->
 
-“Herodotus, one must determine exactly the notion comprehended under each separate word, in order to be able to refer to it, as to a certain criterion, the conceptions which emanate from ourselves, the ulterior researches and the difficulties. Otherwise the judgment has no foundation. 
+Herodotus, one must determine exactly the notion comprehended under each separate word.
+
+This will allow us to refer to it, as to a certain criterion, the conceptions which emanate from ourselves, the ulterior researches and the difficulties. Otherwise the judgment has no foundation. 
 
 One goes on from demonstration to demonstration infinitely or else one gains nothing beyond mere words. 
 
-In fact, it is absolutely necessary that in every word we should perceive directly, and without the assistance of any demonstration, the fundamental notion which it expresses, if we wish to[438] have any foundation to which we may refer our researches, our difficulties, and our personal judgments, whatever in other respects may be the criterion which we adopt, whether we take as our standard the impressions produced on our senses, or the actual impression in general; or whether we cling to the idea by itself, or to any other criterion.
+In fact, it is absolutely necessary that in every word we should perceive directly, and without the assistance of any demonstration, the fundamental notion which it expresses, if we wish to have any foundation to which we may refer our researches, our difficulties, and our personal judgments, whatever in other respects may be the criterion which we adopt, whether we take as our standard the impressions produced on our senses, or the actual impression in general; or whether we cling to the idea by itself, or to any other criterion.
 
 We must also note carefully the impressions which we receive in the presence of objects, in order to bring ourselves back to that point in the circumstances in which it is necessary to suspend the judgment, or even when the question is about things, the evidence of which is not immediately perceived.
 
 When these foundations are once laid we may pass to the study of those things, the evidence of which is not immediate.
 
-First of all, we must admit that nothing can come of that which does not exist; for, were the fact otherwise, then every thing would be produced from everything, and there would be no need of any seed. 
+Nothing can come of that which does not exist. For, were the fact otherwise, then every thing would be produced from everything, and there would be no need of any seed. 
 
 If that which disappeared were so absolutely destroyed as to become non-existent, then every thing would soon perish, as the things with which they would be dissolved would have no existence. 
 
-But, in truth, the universal whole always was such as it now is, and always will be such. For there is nothing into which it can change; for there is nothing beyond this universal whole which can penetrate into it, and produce any change in it.”
+But the universal whole always was such as it now is, and always will be such. For there is nothing into which it can change; for there is nothing beyond this universal whole which can penetrate into it, and produce any change in it.”
 
 (And Epicurus establishes the same principles at the beginning of the great Abridgment; and in the first book of his treatise on Nature.)[140] 
 
+
+
+### Empty Space is a Thing
+
 The universal whole is a body. Our senses bear us witness in every case that bodies have a real existence. The evidence of the senses should be the rule of our reasonings about everything which is not directly perceived. 
 
-Otherwise, if that which we call the vacuum, or space, or intangible nature, had not a real existence, there would be nothing on which the bodies could be contained, or across which they could move, as we see that they really do move.
+Otherwise, if that which we call the vacuum or space [aether] or intangible nature did not have a real existence, there would be nothing on which the bodies could be contained, or across which they could move.
 
-Let us add to this reflection that one cannot conceive, either in virtue of perception, or of any analogy founded on perception, any general quality peculiar[439] to all beings which is not either an attribute, or an accident of the body, or of the vacuum.”
+One cannot conceive, either in virtue of perception, or of any analogy founded on perception, any general quality peculiar[439] to all beings which is not either an attribute, or an accident of the body, or of the vacuum.”
 
 (The same principles are laid down in the first, and fourteenth, and fifteenth book of the treatise on Nature; and also in the Great Abridgment.)
 
 Some bodies are combinations. Some are the elements out of which these combinations are formed. These last are indivisible, and protected from every kind of transformation.
 
-Otherwise, everything would be resolved into non-existence. They exist by their own force, in the midst of the dissolution of the combined bodies, being absolutely full, and as such offering no handle for destruction to take hold of. 
+Otherwise, everything would be resolved into non-existence. 
 
-It follows, therefore, as a matter of absolute necessity, that the principles of things must be corporeal, indivisible elements.
+They exist by their own force, in the midst of the dissolution of the combined bodies, being absolutely full, and as such offering no handle for destruction to take hold of. 
+
+It follows that the principles of things must be corporeal, indivisible elements.
 
 The universe is infinite. For that which is finite has an extreme, and that which has an extreme is looked at in relation to something else. 
 
-Consequently, that which has not an extreme, has no boundary. If it has no boundary, it must be infinite, and not terminated by any limit. 
+Consequently, that which has not an extreme, has no boundary. 
+
+If it has no boundary, it must be infinite, and not terminated by any limit. 
 
 The universe then is infinite, both with reference to the quantity of bodies of which it is made up, and to the magnitude of the vacuum. If the vacuum were infinite, the bodies being finite, then, the bodies would not be able to rest in any place. 
 
-They would be transported about, scattered across the infinite vacuum for want of any power to steady themselves, or to keep one another in their places by mutual repulsion. If, on the other hand, the vacuum were finite, the bodies being infinite, then the bodies clearly could never be contained in the vacuum.
+They would be transported about, scattered across the infinite vacuum for want of any power to steady themselves, or to keep one another in their places by mutual repulsion. 
 
-The atoms which form the bodies, these full elements from which the combined bodies come, and into which they resolve themselves, assume an incalculable variety of forms, for the numerous differences which the bodies present cannot possibly result from an aggregate of the same forms. 
+If, on the other hand, the vacuum were finite, the bodies being infinite, then the bodies clearly could never be contained in the vacuum.
 
-Each variety of forms contains an infinity of atoms. But it has a finite number of atoms. It is only the number of them which is beyond all calculation.
+
+### Atoms
+
+Bodies are formed by atoms which are full elements that create the combined bodies.
+
+The bodies resolve themselves into atoms. 
+
+These atoms assume an incalculable variety of forms, for the numerous differences which the bodies present cannot possibly result from an aggregate of the same forms. 
+
+Each variety of forms contains an infinity of atoms.
+
+But it has a finite number of atoms. It is only the number of them which is beyond all calculation.
 
 (Epicurus adds, a little lower down, that divisibility, ad infinitum, is impossible; for, says he, the only things which change are the qualities; unless, indeed, one wishes to proceed from division to division, till one arrives absolutely at infinite littleness.)
 
 The atoms are in a continual state of motion.
 
-They move with an equal rapidity from all eternity, since the vacuum offers no more resistance to the lightest than it does to the heaviest.
+They move with an equal rapidity from all eternity, since the vacuum [aether] offers no more resistance to the lightest than it does to the heaviest.
 
 Some atoms are separated by great distances. Others come very near to one another in the formation of combined bodies, or at times are enveloped by others which are combining; but in this latter case they, nevertheless, preserve their own peculiar motion, thanks to the nature of the vacuum, which separates the one from the other, and yet offers them no resistance. 
 

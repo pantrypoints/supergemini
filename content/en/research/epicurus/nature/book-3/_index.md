@@ -7,6 +7,7 @@ linkTitle: Book 3
 weight: 6
 description: Which consists of infinite atoms moving in infinite space
 author: "Titus Lucretius Carus"
+icon: "Titus Lucretius Carus"
 c: "firebrick"
 ---
 

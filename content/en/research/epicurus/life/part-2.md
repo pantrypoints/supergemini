@@ -2,8 +2,10 @@
 heading: Part 2
 title: The Enemies of Epicurus
 weight: 4
-description: Life Of Epicurus
-author: " Diogenes Laertius"
+description: ""
+a: "Epicurus"
+icon: "Diogenes Laertius"
+author: "Diogenes Laertius"
 c: "darkslategray"
 ---
 
@@ -51,7 +53,7 @@ Such was the life of the man, and such was his death.
 
 X. He made his will in the following terms:—
 
-“According to this my will, I give all my possessions to Amynomachus, of Bate, the son of Philocrates, and to Timocrates, of Potamos, the son of Demetrius; according to the[430] deed of gift to each, which is deposited in the temple of Cybele; on condition that they make over my garden and all that is attached to it to Hermarchus, of Mitylene, the son of Agemarchus; and to those who study philosophy with him, and to whomsoever Hermarchus leaves as his successors in his school, that they may abide and dwell in it, in the study and practice of philosophy; 
+I give all my possessions to Amynomachus, of Bate, the son of Philocrates, and to Timocrates, of Potamos, the son of Demetrius; according to the[430] deed of gift to each, which is deposited in the temple of Cybele; on condition that they make over my garden and all that is attached to it to Hermarchus, of Mitylene, the son of Agemarchus; and to those who study philosophy with him, and to whomsoever Hermarchus leaves as his successors in his school, that they may abide and dwell in it, in the study and practice of philosophy; 
 
 I give it also to all those who philosophize according to my doctrines, that they may, to the best of their ability, maintain my school which exists in my garden, in concert with Amynomachus and Timocrates; and I enjoin their heirs to do the same in the most perfect and secure manner that they can; so that they also may maintain my garden, as those also shall to whom my immediate successors hand it down. As for the house in Melita, that Amynomachus and Timocrates shall allow Hermarchus that he may live in it during his life, together with all his companions in philosophy.
 
