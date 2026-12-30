@@ -98,85 +98,80 @@ will need to be some type of council in order to "pass a law."
 
 But in this case, all is understood on deeper levels, on mass-conscious levels. When they seek you out they cannot interact with you unless you have already given them permission. If any of you in this room have not given them permission, they cannot find you.
 
-So if there is an interaction occurring in your life and you  have not yet allowed yourself to totally embrace the idea that it is something you have chosen-that it is something of
-mutual benefit to both of you -then you might explore your own joining with them by your own choice, by your own willingness to be of service. You either play the role of victim or you do not; there is no middle ground.
+So if there is an interaction occurring in your life and you  have not yet allowed yourself to totally embrace the idea that it is something you have chosen-that it is something of mutual benefit to both of you -then you might explore your own joining with them by your own choice, by your own willingness to be of service. You either play the role of victim or you do not; there is no middle ground.
 
-They can see you only if you have given them permission to interact. Your mass consciousness at this time has given them permission to seek out those with whom they have formed in- dividual agreements. If you are having contact, you must have agreed. This can be a liberating idea if you allow it to be, be- cause once you allow yourself to understand that you have chosen this experience, you thus place yourself on an equal level with them and the nature of your interactions with them will change. You will no longer be a victim. You will be an equal participant. The quality of your interactions with them will change significantly.
+They can see you only if you have given them permission to interact. Your mass consciousness at this time has given them permission to seek out those with whom they have formed individual agreements. 
 
-This is one of the reasons they are interacting with you-in allowing you to understand that you are not a victim but an equal participant. As each and every one of you allow yourself to heal this rift, you will kick it into the mass consciousness with a critical-mass effect that will allow the entire mass consciousness to view this idea from a different perspective, a different light. You will also assist the Zeta Reticuli mass consciousness to view it in a different light, and thus evolutionary transformation will occur within both species. It is a
-partnership, always. It always has been, is now, and always will be.
+If you are having contact, you must have agreed. This can be a liberating idea if you allow it to be, because once you allow yourself to understand that you have chosen this experience, you thus place yourself on an equal level with them and the nature of your interactions with them will change. You will no longer be a victim. 
+
+You will be an equal participant. The quality of your interactions with them will change significantly.
+
+This is one of the reasons they are interacting with you-in allowing you to understand that you are not a victim but an equal participant. 
+
+As each and every one of you allow yourself to heal this rift, you will kick it into the mass consciousness with a critical-mass effect that will allow the entire mass consciousness to view this idea from a different perspective, a different light. You will also assist the Zeta Reticuli mass consciousness to view it in a different light, and thus evolutionary transformation will occur within both species. 
+
+It is a partnership, always. It always has been, is now, and always will be.
 
 **Asker:** Do you see that we have the same type of agreement with other species beside the Zetas? A cooperative interaction with others
 toward our evolution?
 
-Absolutely, yes. Your agreements with the Pleiadian races
-are other examples of evolutionary agreements. All interactions with ET races occur because of agreement
-so that you can learn from each other. There are no accidents.
+Absolutely, yes. Your agreements with the Pleiadian races are other examples of evolutionary agreements. All interactions with ET races occur because of agreement so that you can learn from each other. There are no accidents.
 
-I have had a lot of conscious contact the last year or two. I
-just want to comment that I feel such a sense of brotherhood. It
-is a feeling of love. I get very emotional because when it hap-
-pens, it is such a wonderful feeling of coming together.
+<!-- **Asker:** I have had a lot of conscious contact the last year or two. I just want to comment that I feel such a sense of brotherhood. It
+is a feeling of love. I get very emotional because when it happens, it is such a wonderful feeling of coming together. 
+
 We thank you for your willingness to allow yourself to move
-through the fear and to be of service by transmitting the vibra-
-tion of love rather than the vibration of fear. Your service is
-felt and appreciated.
+through the fear and to be of service by transmitting the vibra tion of love rather than the vibration of fear. Your service is
+felt and appreciated. -->
 
-At this time we will stop and bring through the energy that
-is called Harone. He will speak to you about many of the dis-
-coveries he has made [through the Zeta experiments]. We
-thank all of you -each and every one of you-for the gifts that
-you have given by your questions.
 
-This is the consciousness Harone. We will share with you
-what we consider to be a major discovery we have made. In
-conversationwith several of you through several channels and
-in interaction with you in dream state levels, we have thus
-come to the conclusion that we have been searching for emo-
-tion within ourselves. For much time we have been search-
-ing for emotion. We have bred and cloned emotion out of our
-species in the belief that it would accelerate our growth and
-provide us with superior development. We have since under-
-stood this was not the case. You on Earth represent a genetic
-combination that is the closest to our original species. So the
-interactions we have with you (especially those you call "abductions") are, on one level, our way of observing you. This
-is in order to learn how to become emotional once again.
 
-Let us address the experience some of you have read about
-or have had of having probes inserted into your craniums. We
-wish to tell you that the purpose of this is not for controlling
-you. These probes are organic in nature and will absorb
-neurochemicals from your brains. When they are extracted
-we analyze those neurochemicals. Through that analysis we
-expect to achieve the ability to simulate your neurochemical
-secretions. Perhaps if we can simulate these neurochemical
-secretions, we will thus be able to recapture the idea of emotion.
+### Harone
 
-This is not in any way meant to harm you, to hurt you, to
-frighten you or to control you -this is something we wish to
-stress. If you can begin to understand why these procedures
-are undertaken, perhaps you will allow yourself not to be so
-frightened of them. Perhaps you will allow yourself to trans-
-mute your fear into 'an active and conscious cooperation with
-us. This will be of service to us greatly. It will also be of great
-service to you.
-In conversations we have had with other species not of your
-planet and in our analysis of the data received from you, it has
-become clear that we have indeed discovered the beginnings
-of emotional development within ourselves, crude as it may
+We will bring Harone through. He will speak to you about many of the discoveries he has made [through the Zeta experiments]. 
+
+<!-- We thank all of all of you for the gifts that you have given by your questions. -->
+
+<!-- This is the consciousness Harone. -->
+
+Harone: We will share with you our major discovery. By conversing with several of you through several channels and in interaction with you in dream state levels, we have concluded that we have been searching for emotion within ourselves.
+
+For much time we have been searching for emotion. We have bred and cloned emotion out of our species in the belief that it would accelerate our growth and provide us with superior development. We have since understood this was not the case.
+
+You on Earth represent a genetic combination that is the closest to our original species*. 
+
+{{< n n="This proves that Grays are not human as Bashar asserts" >}}
+
+
+So the interactions we have with you (especially those you call "abductions") are, on one level, our way of observing you. This is in order to learn how to become emotional once again.
+
+We wish to tell you that the probes inserted into your craniums is not for controlling you.
+
+These are organic and will absorb neurochemicals from your brains. When they are extracted, we analyze those neurochemicals.
+
+Through that analysis we expect to achieve the ability to simulate your neurochemical secretions. Perhaps if we can simulate these neurochemical secretions, we will thus be able to recapture the idea of emotion.
+
+This is not meant to harm or frighten or control you. 
+
+If you understand why these procedures are undertaken, you will replace fear with a conscious cooperation with us.
+
+<!-- This will be of service to us greatly. It will also be of great service to you. -->
+
+In conversations we have had with other species not of your planet and in our analysis of the data received from you, it has
+become clear that we have indeed discovered the beginnings of emotional development within ourselves, crude as it may
 be. We have been misinterpreting some of our motivations
 to be purely mental. We now understand that some of our
 motivations are not mental at all, but are driven by emotion.
-Though we do not understand this emotion in its entirety or
-even in little pieces, we allow ourselves to recognize it as the
+
+Though we do not understand this emotion in its entirety or even in little pieces, we allow ourselves to recognize it as the
 beginning of an emergence of an emotional body.
-This recognition we have made is the recognition that the
-idea called "curiosity" is indeed an emotional expression on
-our part and not a mental one. Our motivation, as we have
-always said, is one of curiosity. But we have mislabeled it as
+
+This recognition we have made is the recognition that the idea called "curiosity" is indeed an emotional expression on
+our part and not a mental one. Our motivation, as we have always said, is one of curiosity. But we have mislabeled it as
 mentality instead of emotionality.
 
 We do not know if you understand the implications of this.
+
 For us, this is a milestone. We can understand that all of the
 work we have done in observing you and in conversation and
 interaction with other species is an indication to us that we
@@ -189,6 +184,7 @@ to you and thank you as a group in this room, know that this
 gratitude is emerging into your mass consciousness. I speak
 this as a representative. I speak this with all motivation. You
 are thanked by us.
+
 You mentioned that you had misinterpreted curiosity to be
 from your mentality, rather than being emotionally based. Is
 that analogous to what happens to some people on this planet
@@ -326,42 +322,37 @@ Sasha. [a Pleiadian].
 
 Do you then personally understand the different layers of our
 consciousness?
+
 I do not understand the intricacies, but I now understand
 that they exist.
+
 Are our different layers of consciousness a valuable tool for
 your growth?
+
 We do not know enough about them at this point to be able
 to understand their value. From our point of view, they seem
 more a disservice to you than a service, so we have not ex-
 amined it in its totality. However, it must serve you, other-
+
 wise you would not perpetuate it.
-As I speak to you, do you understand me on a fuller level than
-just my conscious thoughts?
 
-Yes. However, part of the reason I have chosen this type
-of communication is so I may communicate directly with your
-conscious minds. Right now, in this communication your con-
-scious minds speak loudest. The other portions are very
-dim -for this communication. If I need to access other por-
-tions of you in order to bring through an answer to one of your
+Do you understand me on a fuller level than just my conscious thoughts?
+
+Yes. However, part of the reason I have chosen this type of communication is so I may communicate directly with your
+conscious minds. Right now, in this communication your conscious minds speak loudest. The other portions are very
+dim -for this communication. If I need to access other portions of you in order to bring through an answer to one of your
 comments, my facilitators will assist me with it.
-It is our understanding that you do not understand emotions
-from an experiential standpoint. What is it like for you to be dis-
-cussing our emotions with us when you do not have an experien-
-tial understanding of it?
 
-I obtain much of my data through interfacing with my
-facilitators. The conversation that is shared with you is
-recorded and I use it for later research. You are communicat-
-ing with the Zeta consciousness called Harone. But it is
-tainted with communication or flavoring from the entities
-Sasha and Bashar.
+It is our understanding that you do not understand emotions from an experiential standpoint. What is it like for you to be dis-
+cussing our emotions with us when you do not have an experiential understanding of it?
 
-But the subjects we are discussing about emotion, uren 't they
-an enigma to you?
+I obtain much of my data through interfacing with my facilitators. The conversation that is shared with you is
+recorded and I use it for later research. You are communicating with the Zeta consciousness called Harone. But it is
+tainted with communication or flavoring from the entities Sasha and Bashar.
 
-Some are, some are not. Some are not necessary to ex-
-perience in order to understand.
+But the subjects we are discussing about emotion, uren 't they an enigma to you?
+
+Some are, some are not. Some are not necessary to experience in order to understand.
 
 When you did away with emotions, was love part of that?
 Love is so intimately related with God. Where did God fit in?
@@ -373,6 +364,7 @@ a way that we could survive. We built underground facilities
 to house our physical bodies and began seeing emotion as the
 root of our problems. (We are not necessarily saying this is
 the right thing, but this is what we did.)
+
 Through various things that happened, we were unable to
 bear children and had to survive through the means of clon-
 ing. Because we were becoming adept at cloning, we thus
@@ -388,11 +380,11 @@ is expressed in a different way than you express it. We understand that we are a
 
 This unit loves itself unconditionally. We can love every portion of the
 unit.
+
 I am being told by my facilitators that what we experience
 is not necessarily love as we think it is. It is more akin to ac-
 ceptance. I do not know if this is accurate, but this is what I
-am told. I am also told that we are beginning to have a
-relationship with the idea of love as we communicate with
+am told. I am also told that we are beginning to have a relationship with the idea of love as we communicate with
 you, This is another idea for study, for it is not something I
 am aware of.
 
@@ -405,76 +397,78 @@ It was with great surprise about a month ago that I suddenly
 realized I had participated in some of your genetic projects. I
 actuallyperceived I hadproduced a fetus that was taken by you.
 Could you discuss this process?
+
 We will discuss the process of the creation of fetuses,
 though it is our understanding at this point that we shall not
 validate the truth on an individual level. This is because the
 discovery of the truth of this for each and every one of you (if
 applicable) is important for your growth.
+
 For those females who have made agreements in this
 process, there are several things that may occur. You may
 simply provide genetic material such as ova to us for further
-research. Some of the ova are joined with sperm. Some are
-used for other cloning processes. Sometimes just skin scrap-
-ing~can provide the DNA structure that we are looking for.
-Other females are impregnated with a sperm sample that has
-been altered by us to carry some of our genetics. The result-
-ing embryo is allowed to incubate no more than four months
+research. Some of the ova are joined with sperm. Some are used for other cloning processes. Sometimes just skin scraping~can provide the DNA structure that we are looking for.
+
+Other females are impregnated with a sperm sample that has 
+been altered by us to carry some of our genetics. The resulting embryo is allowed to incubate no more than four months
 at the maximum and then is removed without any trauma to
 the physical body.
 
 This is not a very widespread situation. More often than not you will be given detailed communication through the
-subconscious that this is taking place so that you will not ques-
-tion or become traumatized when the fetus is removed. We
-are being reminded once again by our facilitators to stress to
-you that this is a co-created choice, and that this is not a usage
-of you as a laboratory animal. It is an agreement on the part
-of both of us that you will assist us in creating a joyous blend-
-ing of our two species for the purpose of our own evolution-
-ary leaps together.
-Sometimes after these children are gestated approximate-
-ly 10-12 of your developmental months), you will be allowed
-to be brought to the incubation chamber and interact with
-these children for the purpose of giving them the love they
-need, which we are so far incapable of giving them. This is
-also for the purpose of our monitoring and researching your
-maternal responses. Though we cannot understand it, we
-know the definition of poignancy. All the demonstrations of
-emotion and affection are quite poignant between mother
-and child. It is understood to be a very joyous and profound
-experience. You are assisting in the birth of another race.
+subconscious that this is taking place so that you will not question or become traumatized when the fetus is removed. 
+
+We are being reminded once again by our facilitators to stress to you that this is a co-created choice, and that this is not a usage
+of you as a laboratory animal. It is an agreement on the part of both of us that you will assist us in creating a joyous blending of our two species for the purpose of our own evolutionary leaps together.
+
+Sometimes after these children are gestated approximately 10-12 of your developmental months), you will be allowed
+to be brought to the incubation chamber and interact with these children for the purpose of giving them the love they
+need, which we are so far incapable of giving them. 
+
+This is also for the purpose of our monitoring and researching your
+maternal responses. 
+
+Though we cannot understand it, we know the definition of poignancy. All the demonstrations of
+emotion and affection are quite poignant between mother and child.
+
+It is understood to be a very joyous and profound experience. You are assisting in the birth of another race.
 When this suddenly dawned on me, I felt good about it. It is
 not that there was any fear or regret.
-Thank you. There are others on your planet who may not
-feel that way. If you encounter them, we would encourage
+
+There are others on your planet who may not feel that way. If you encounter them, we would encourage
 you to share your feelings.
+
 If a woman is without a partner, is there a situation where a
 fetus could be created?
+
 It can come from a human donor. We call them donors, but
 those of you who are in fear may say it is "taken." We have
 vast sperm banks. Some of the sperm may be taken from
 those banks.
 Even if you have a partner in your life, the child may not be
 of his donated sperm. It may o r it may not be.
-VISITORS FROM WITHIN
-I remember seeing a six year-old child on a ship She was with
-two people. She had scars on her face. I bent down to acknow-
-ledge her. It was very important for me to love this child. They
-said she had been sick. I said I didn 't care, that I wanted to kiss
+
+I saw a six year-old child on a ship She was with 2 people. She had scars on her face. I bent down to acknow-
+ledge her. It was very important for me to love this child. They said she had been sick. I said I didn 't care, that I wanted to kiss
 her. I kissed all of the scars on her face, I felt a lot of love for
 her. Was she mine?
+
 Your emotions will answer the question for you. Trust
 those emotions.
+
 What happens to these hybrid children as they grow up? On
 Earth, children who are not given love experience some very
 traumatic emotional difliculties. In an environment where your
 species is unable to give children love, what happens to them?
+
 We have surrogate caretakers who are taken daily to the
 children in order to give them love. Understand that the
 population of your planet is great. There is no shortage of
 loving females. Even some males provide love for these
 children.
+
 Are these surrogates humans who are taken in the physical
 state?
+
 Yes. You asked what happens to the children. Many of
 them do not reach maturity, which is why we are working so
 diligently to find the strain we will concentrate on. Many of
@@ -482,101 +476,86 @@ these do not continue, and we are told to tell you that they live
 full lives while they exist. There is no regret, no sadness. They
 enjoy their time when they interact with you and receive your
 love and give you love in return,
+
 So you are saying they die before reaching adulthood?
+
 Yes. There are several who are surviving but retain a weak
 state; those are kept in specially created environments on a
-ship. The desire for the future is to create aplanetary environ-
-ment in which they can populate. We are not at that stage yet.
-ZETA RETICULI REVELATIONS
-With our DNA as part of their genetics, they must be able to
-feel emotions to some degree. Therefore, are they happy in the
-environment you provide?
-They radiate a calm, peaceful and strong spirituality that we
-would consider to be happy or content.
-When you say that you consider them to be happy, you are
-evaluating that from a standpoint of no experience. Would
+ship. The desire for the future is to create aplanetary environment in which they can populate. We are not at that stage yet.
+
+Asker: With our DNA as part of their genetics, they must be able to feel emotions to some degree. Therefore, are they happy in the environment you provide?
+
+They radiate a calm, peaceful and strong spirituality that we would consider to be happy or content. 
+
+When you say that you consider them to be happy, you are evaluating that from a standpoint of no experience. Would
 someone such as Bashar evaluate their emotional state as
 happy?
+
 Yes. We have other species who work with us frequently,
 such as Pleiadians. They evaluate it in the same way.
+
 Do these children get the opportunity to bond with in-
 dividuals?
+
 Not one on one. That is not our way.
 Is that not useful?
+
 It is our understanding-whether we are in error or not -
 that your one-on-one bonding with parental units are some-
 times (more often than not) dysfunctional.
-It is my understanding that the Zetas have been collecting a
-lot of data on codependency and addictions. Are you familiar
-with this?
-I am familiar with some of the units that are providing in-
-formation. I do not have it all in depth.
+
+It is my understanding that the Zetas have been collecting a lot of data on codependency and addictions. Are you familiar with this?
+
+I am familiar with some of the units that are providing information. I do not have it all in depth. 
+
 Well, why all the curiosity in that area?
+
 Our society was once severely dysfunctional and addictive.
-If we can understand dysfunction, we can understand how not
-to recreate it once we reestablish emotional connections. We
+
+If we can understand dysfunction, we can understand how not to recreate it once we reestablish emotional connections. We
 seek to understand our past in order to move into the future.
-VISITORS FROM WITHIN
-Do you have any idea what the percentages are now on our
-planet of people who suffer from dysfunction?
-It is very high. It is within the ninetieth percentile.
-Are you saying that bonding in and of itself is a negative ex-
-pression ?
+
+Do you have any idea what the percentages are now on our planet of people who suffer from dysfunction? 
+
+It is very high. It is within the ninetieth percentile. 
+
+Are you saying that bonding in and of itself is a negative expression ?
+
 Not all bonding. It depends on the nature of the bonding.
 It was the positive kind of bonding I was referring to that would
 be useful to the child in your environment.
 My consciousness does not understand the idea of bonding
 one on one because to us, we are all one.
+
 I am suggesting it is possible because of our emotional nature
 that without that kind of bonding, we would not have the will to
 survive to adulthood. That could be a possible reason why the
 children you have there do not grow to adulthood.
-You have an idea on your planet called "kibbutz." This is
-not necessarily a one-on-one bonding, and yet the children
-are loved. We are certain that this is not a major role in their
-ceasing to function.
+
+You have a "kibbutz." This is not necessarily a one-on-one bonding, and yet the children are loved. We are certain that this is not a major role in their ceasing to function.
+
 A lot of us experience our interactions with you as being quite
 frequent, and then all of a sudden there is no contact. Are the
 interactions realty cyclical like that? What kinds of variables
 would account for this?
-From our point of view, we never cease communication.
-Your perceived gaps in time are merely your way of or-
-chestrating the timing. Do you understand what we mean?
-So our own growth and development would then determine
-when we would have that experience?
-Exactly. You perceive gaps between the experiences you
-are having on your quasi-physical or dream state level. To us,
-it is a constant interaction.
-28
-ZETA RETICULI REVELATIONS
-I have a line of questioning I would like to pursue. It has to
-do with the quality of the detainments [abductions] of children
-in the 1950s and 1960s. What effect has this had on them today?
-Is there a response on the part of the Zeta Reticuli in changing
-the quality or flavor of the detainments with the children of
-today?
-We have not done anything differently in the quality of our
-detainments. The difference is in the state of the mass con-
-sciousness. In the 1950s of your time you were still allowing
-yourselves to feel vulnerable. You were still allowing your-
-selves the possibility of being victims more thoroughly than
-you are now. The children who were allowing themselves to
-be temporarily detained then were incarnate in order to play
-out that ideavoluntarily. Through the decades, you are allow-
-ing yourself to come to terms with your own feelings of vic-
-timization and disempowerment. You are, as you move
-through the decades, allowing yourself a major transform
-tional shift. What would you like further?
-What we have noted in our observations is that there was a lot
-of psychological damage done to people being abducted-
-primarily due to the misunderstanding of the nature of the event.
-I can assume by your answer that the same damage is not being
-done today as it was then?
+
+
+We never cease communication. Your perceived gaps in time are merely your way of orchestrating the timing.
+
+Asker: So our own growth and development would then determine when we would have that experience? 
+
+Exactly. You perceive gaps between the experiences you are having on your quasi-physical or dream state level. To us, it is a constant interaction.
+
+Asker: I want to ask about the quality of the abductions of children in the 1950s and 1960s. What effect has this had on them today?  Is there a response on the part of the Zeta Reticuli in changing the quality or flavor of the detainments with the children of today?
+
+We have not done anything differently in the quality of our detainments. The difference is in the state of the mass consciousness. In the 1950s of your time you were still allowing yourselves to feel vulnerable. You were still allowing yourselves the possibility of being victims more thoroughly than you are now. The children who were allowing themselves to be temporarily detained then were incarnate in order to play out that ideavoluntarily.
+
+Through the decades, you are allowing yourself to come to terms with your own feelings of victimization and disempowerment. You are, as you move through the decades, allowing yourself a major transform tional shift. What would you like further? 
+
+What we have noted in our observations is that there was a lot of psychological damage done to people being abducted-primarily due to the misunderstanding of the nature of the event.
+
+I can assume by your answer that the same damage is not being done today as it was then?
+
 Children who are detained today really fall in line with the
-idea of conscious volunteering. There is less detainment
-today and much more volunteering. That reflects a species
-shift.
-We will simply say again, thank you for allowing all of us to
-hold hands together and to make the quantum leap. Our
-gratitude is extended to you.
+idea of conscious volunteering. There is less detainment today and much more volunteering. That reflects a species shift.
 
