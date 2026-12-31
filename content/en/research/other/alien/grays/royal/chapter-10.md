@@ -18,24 +18,17 @@ Homo line to put away its childish things."
 
 ### Birth of a New Species
 
-Imagine what it would be like if the abduction phenomenon
-was talked about openly. What would happen to our species
-if, on a large scale, we actually acknowledged our interactions
-with the visitors? What would happen to us if we deliberate-
-ly sought to meet them in the daylight of our consciousness
-instead of the dark recesses of our minds?
+Imagine what it would be like if the abduction phenomenon was talked about openly. What would happen to our species if, on a large scale, we actually acknowledged our interactions with the visitors?
 
-Denial plays quite a profound role in our interactions with
-the visitors. The government denies their existence. The
-media ridicules the phenomenon. Individuals often choose
-to go through a personal hell rather than admit to loved ones
-that they have encountered the unknown. And most tragical-
-ly, we often keep it even from ourselves.
-Denial often shapes our lives because we must live in such
-a way as to keep the lie intact. As the denial increases, so does
-the personal pain. We have the power to heal this pain by
-taking full responsibility for not only the lie, but also that
-which the lie keeps hidden. Humans have the ability to take full responsibility for the visitor phenomenon and consciously choose how it manifests in their lives.
+What would happen to us if we deliberately sought to meet them in the daylight of our consciousness instead of the dark recesses of our minds?
+
+Denial plays quite a profound role in our interactions with the visitors. The government denies their existence. The media ridicules the phenomenon.
+
+Individuals often choose to go through a personal hell rather than admit to loved ones that they have encountered the unknown. And most tragically, we often keep it even from ourselves.
+
+Denial often shapes our lives because we must live in such a way as to keep the lie intact. As the denial increases, so does the personal pain.
+
+We have the power to heal this pain by taking full responsibility for not only the lie, but also that which the lie keeps hidden. Humans have the ability to take full responsibility for the visitor phenomenon and consciously choose how it manifests in their lives.
 
 In this chapter, Bashar addresses this human denial and
 how it can be used for personal and planetary transformation.

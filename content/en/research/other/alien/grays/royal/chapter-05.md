@@ -35,13 +35,18 @@ Asker: In regard to your genetic work, let us talk about the etheric and physica
 
 {{< l a="Harone" >}}To us, both etheric and physical aspects are equally important. Upon your world, you understand only half of the process of creation because you are looking only in the physical realms. So we will attempt to give you information to show you how we conduct this work on both the etheric and the physical levels.{{< /l >}}
 
-{{< l a="Harone" >}}First we will begin with the etheric levels. Your scientists have discovered atoms and the aspects that make up atoms—protons, electrons, neutrons. Your science is only now exploring even smaller particles. There are still smaller levels of reality from the electron level that are gaining a lot of attention. The etheric work that we do is done on a meta-atomic level. This level surpasses the level you can now see with your most finely tuned instruments. It is a level that exists outside of the physical dimension, although you simultaneously exist on this level. The primary means for manipulation on this level can be considered light plasmic in nature. Light plasma is induced in various areas to create specific codings, or a language. The physical matter adjacent to this nonphysical state forms itself according to the light plasmic language that is set up.{{< /l >}}
+{{< l a="Harone" >}}
+First we will begin with the etheric levels. Your scientists have discovered atoms and the aspects that make up atoms—protons, electrons, neutrons. Your science is only now exploring even smaller particles. There are still smaller levels of reality from the electron level that are gaining a lot of attention. The etheric work that we do is done on a meta-atomic level. This level surpasses the level you can now see with your most finely tuned instruments. It is a level that exists outside of the physical dimension, although you simultaneously exist on this level. The primary means for manipulation on this level can be considered light plasmic in nature. Light plasma is induced in various areas to create specific codings, or a language. The physical matter adjacent to this nonphysical state forms itself according to the light plasmic language that is set up.
+{{< /l >}}
 
 {{< l a="Harone" >}}When we do our genetic work in the creation of hybrids, we first begin on the most basic of levels, which to us is the meta-atomic level. We will create a template around which physical life will eventually form itself. What you call your genetic structure—chromosomes, DNA, RNA—represents some of the smallest genetic codes you can read right now. But there is a world beyond that. That is the world in which we begin.{{< /l >}}
 
-{{< l a="Harone" >}}We begin, first of all, by harnessing the template that exists for all forms of life in the reality we share with you. This template is a triadic structure that represents one polarity, its opposite, and the integration or the joining of the two. Life forms the way it does because of this template, which exists in the reality we share with you. We begin with this triadic template.{{< /l >}}
+{{< l a="Harone" >}}
+We begin by harnessing the template that exists for all forms of life in the reality we share with you. This template is a triadic structure that represents one polarity, its opposite, and the integration or the joining of the two. Life forms the way it does because of this template, which exists in the reality we share with you. We begin with this triadic template.
+{{< /l >}}
 
-{{< l a="Harone" >}}Within the energy dynamic of this template we then insert plasmic light energy with the language encoded into it at the most basic levels. It is difficult to describe exactly what this language "says," because it is a language that does not exist in physical reality. Its components eventually instruct physical matter how to create body structures. The language first affects the nonphysical, and then the physical realms. Work on the etheric level can be likened to building blocks. From the most basic level, the plasmic light language instructs the physical matter to arrange itself according to these etheric templates. We always start with the triadic template. We have been working on many different strains of hybrid beings to find the most resilient ones, so we alter the light plasmic language attached to the triadic template in order to find the most perfect body structure that can serve us.{{< /l >}}
+{{< l a="Harone" >}}
+Within the energy dynamic of this template we then insert plasmic light energy with the language encoded into it at the most basic levels. It is difficult to describe exactly what this language "says," because it is a language that does not exist in physical reality. Its components eventually instruct physical matter how to create body structures. The language first affects the nonphysical, and then the physical realms. Work on the etheric level can be likened to building blocks. From the most basic level, the plasmic light language instructs the physical matter to arrange itself according to these etheric templates. We always start with the triadic template. We have been working on many different strains of hybrid beings to find the most resilient ones, so we alter the light plasmic language attached to the triadic template in order to find the most perfect body structure that can serve us.{{< /l >}}
 
 {{< r a="Asker" >}}Before you talk about the physical work, can you bridge the two? Can you talk about how your work in the etheric connects with your work in the physical?{{< /r >}}
 
@@ -75,7 +80,8 @@ Asker: In regard to your genetic work, let us talk about the etheric and physica
 
 {{< l a="Harone" >}}Both male and female neurochemical data differ, and our working with the males is helping us to understand the differences between male and female. This will assist us in the creation of stable hybrid beings.{{< /l >}}
 
-# Hybrids and Their Creation
+
+### Hybrids and Their Creation
 
 {{< r a="Asker" >}}Tell us something about the strains of hybrids, both the successful and unsuccessful.{{< /r >}}
 
@@ -273,8 +279,6 @@ Within our laboratories perhaps 75% of the time; 20% of the time within the room
 {{< l a="Harone" >}}We have one more thing to say. We speak to you now from your time continuum that is roughly the transition point between 1990 and 1991 as you count time. It is our understanding that within the next ten of your years the hybrid experiments will be nearly complete. We do not know how this will occur, for it is only a theoretical projection. But you can hasten the pace of this work by understanding that there are no victims and that we have all chosen interaction in this way together.{{< /l >}}
 
 {{< l a="Harone" >}}The hybrids are symbolic of a marriage between our species and represent the future of both of our races. They represent the best of both of us. They represent the potential of the human soul.{{< /l >}}
-
-
 
 Not generally. As has been stated, all the hybrids are souls
 who have deliberately chosen to enter this experience. So

@@ -60,7 +60,8 @@ The 60% group.
 
 {{< r a="Interviewer">}}Why do these interactions occur?{{< /r >}}
 
-{{< l a="Speaker">}}The metahuman group from the future has several different agendas, but they are all intertwined. This has to do with stimulating the energy necessary in the individual or the mass-conscious mind of a society to trigger the evolutionary process—to make the leap. They have been known as the ones who, coming from the future, instigated the creation of the Asian races on your planet. They will also be present and active as the Zeta Reticuli resolve their genetic problems. They will be present and active as the Zeta Reticuli abandon their dying line and move into the new race they are creating through the hybrid experiments.{{< /l >}}
+{{< l a="Speaker">}}
+The metahuman group from the future has several different agendas, but they are all intertwined. This has to do with stimulating the energy necessary in the individual or the mass-conscious mind of a society to trigger the evolutionary process—to make the leap. They have been known as the ones who, coming from the future, instigated the creation of the Asian races on your planet. They will also be present and active as the Zeta Reticuli resolve their genetic problems. They will be present and active as the Zeta Reticuli abandon their dying line and move into the new race they are creating through the hybrid experiments.{{< /l >}}
 
 {{< l a="Speaker">}}On a more personal level in terms of the abduction experience, these humanoids also serve several functions. The metahumans serve as a conduit between the human detainee and the Zeta Reticuli consciousness the human is interacting with. They may act as an empath. The Zeta Reticuli, even in this future, have not yet mastered the understanding of emotions, but they have learned the value of using empaths to translate to them what the human is experiencing. The humanoids take the emotional expressions from the human, synthesize them into a form that the Zeta Reticuli can identify with, and channel those emotions through themselves so that the Zetas can understand.{{< /l >}}
 
@@ -86,7 +87,8 @@ The 60% group.
 
 {{< r a="Interviewer">}}What would determine whether one of these humanoids would be present?{{< /r >}}
 
-{{< l a="Speaker">}}It would really depend on the project that is being done. Generally speaking, the Zeta Reticuli are the instigators of the project and they would be the ones who decide what beings are present for what interaction. The lesser evolved Zeta Reticuli beings will, 99% of the time, not desire the metahuman to be present. The more evolved in consciousness the Zetas become, the more likely they are to request the presence of these beings.{{< /l >}}
+{{< l a="Speaker">}}
+It would really depend on the project that is being done. Generally speaking, the Zeta Reticuli are the instigators of the project and they would be the ones who decide what beings are present for what interaction. The lesser evolved Zeta Reticuli beings will, 99% of the time, not desire the metahuman to be present. The more evolved in consciousness the Zetas become, the more likely they are to request the presence of these beings.{{< /l >}}
 
 {{< r a="Interviewer">}}So it is currently happening in a very low ratio.{{< /r >}}
 

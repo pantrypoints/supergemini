@@ -2,10 +2,11 @@
 heading: Chapter 9
 title: First Contact
 # image: "/photos/alien/gray.jpg"
-description: ""
+description: "The Vegans and the Lyrans"
 c: "darkslategray"
 a: Holt
 weight: 28
+tags: ['Vega', 'Lyra']
 ---
 
 
@@ -97,21 +98,33 @@ Yes, it can be looked at that way. If you were of an accepting nature, there wou
 These case studies are taken from first-contact mission-team accounts from our race and others within the Association. The purpose of this is to demonstrate to you the differences in how societies evolve themselves toward embracing ET contact.
 {{< /l >}}
 
-{{< l a="Sasha" >}}
-ALPHA-3
 
-We will label the first example as Alpha-3. This planetary species was initially begun by the seeding of Lyran-based groups and left alone to develop its natural species identity. It was not necessary for this species to know throughout its evolution that they were seeded by a source external to their planet. It was not necessary because there was no longer any interaction with the seeding race. The Alpha-3 society was allowed a very free and natural evolutionary process untainted by any of the galactic dramas.
+### ALPHA-3
+
+{{< l a="Sasha" >}}
+We will label the first example as Alpha-3. 
+
+This planetary species was initially begun by the seeding of Lyran-based groups and left alone to develop its natural species identity.
+
+It was not necessary for this species to know throughout its evolution that they were seeded by a source external to their planet. This is  because there was no longer any interaction with the seeding race. 
+
+The Alpha-3 society was allowed a very free and natural evolutionary process untainted by any of the galactic dramas.
 
 They naturally progressed through time to a stage of developing technology. During this time they developed equal balance between technology and spirituality, so they were expanding at a balanced rate. One could say that Alpha-3 was a textbook case of planetary evolution. In that sense it had very little drama and was well orchestrated.
 
-FIRST CONTACT
-
-There was a period when this civilization became able to achieve space travel. Prior to this time they were watched very closely by some members of neighboring planetary systems. Before they actually left their planet, they were openly contacted. Let us describe this further.
-
-Stage One
-
-There are generally three stages of contact that occur with a species such as this. The first stage is telepathic contact with inhabitants of the planet. This is carried out approximately 50-100 years before the next stage is introduced. Telepathic contact is made with receptive individuals within the society. The telepathic contact is not saying, "We are here." It is instead a filtering of ideas about ET beings that seemingly enter the imagination of the recipient and the normal flow of their life. This is reflected in society as, for instance, fictional works such as books that introduce the society to this idea.
+There was a period when this civilization became able to achieve space travel. Prior to this time they were watched very closely by some members of neighboring planetary systems. Before they actually left their planet, they were openly contacted. 
 {{< /l >}}
+
+
+
+There are generally 3 stages of contact that occur with a species such as this.
+
+### Stage One
+
+Stage 1 is telepathic contact with inhabitants of the planet. 
+
+This is carried out approximately 50-100 years before the next stage is introduced. Telepathic contact is made with receptive individuals within the society. The telepathic contact is not saying, "We are here." It is instead a filtering of ideas about ET beings that seemingly enter the imagination of the recipient and the normal flow of their life. This is reflected in society as, for instance, fictional works such as books that introduce the society to this idea.
+
 
 {{< r a="Asker" >}}
 Would this also include archetypal contact through symbology?
@@ -119,19 +132,23 @@ Would this also include archetypal contact through symbology?
 
 {{< l a="Sasha" >}}
 Yes. It is on the unseen levels of the humanoid mind.
+{{< /r >}}
 
-Stage Two
 
-Stage two is contact of a physical nature with the inhabitants when the physical crafts of other civilizations are seen in the skies. This is not presented in a threatening way. It is usually presented where there are large gatherings of people so that it becomes very quickly known.
+### Stage Two
+
+Stage 2 is physical contact with the inhabitants when the physical crafts of other civilizations are seen in the skies. This is not presented in a threatening way. It is usually presented where there are large gatherings of people so that it becomes very quickly known.
 
 Often there will also be experiences with these physical crafts. For example, let us say there is a forest fire that is very difficult to contain. The ET crafts come by and assist the firefighters to put out the fire; then they disappear. This is a demonstration of benevolence and is continued for a span of perhaps 25 years. Then stage three is initiated.
 
-Stage Three
 
-Stage three takes advantage of the progress made in stage two. After one of these instances when the craft had actually assisted with a disaster, the craft would land and come face to face with some of the inhabitants of the planet. That is first contact.
+### Stage Three
+
+Stage 3 takes advantage of the progress made in stage two. After one of these instances when the craft had actually assisted with a disaster, the craft would land and come face to face with some of the inhabitants of the planet. That is first contact.
 
 Those are the three main stages. The species from Alpha-3 encountered contact in such a fashion with no resistance or fear. It was simply a natural expression of evolution on a planetary scale.
-{{< /l >}}
+
+
 
 {{< r a="Asker" >}}
 We've had all three stages simultaneously going on throughout our history, yes?
@@ -277,33 +294,47 @@ It seems pretty cut and dried. It is nothing like what occurs here!
 Some of these stages occur here, but because of the level of resistance that your planet has, these stages have had to be altered. The resistance your planet is experiencing comes from your thousands of years of intermittent ET contact as a primitive species.
 {{< /r >}}
 
-{{< l a="Sasha" >}}
-BETA-4
 
-Now then, we will share with you information about a culture that we will call Beta-4. Beta-4 is a civilization whose genetic connections are Vegan in nature. Their resistance to ET contact was very, very strong. They have a lot of fear. Let us give you their background.
+### BETA-4 (Vega)
 
-Beta-4 began as a penal colony. There were no prison structures built; instead they were simply abandoned there. They were not left with a lot of equipment or knowledge. After a period of time they degenerated somewhat. Their population grew very rapidly and segmented itself. They later came together and began forming a planetary identity.
+This is a civilization whose genetic connections are Vegan in nature. Their resistance to ET contact was very, very strong. They have a lot of fear. 
 
-When they came together, they retained no knowledge of their origins except through mythology. However, there was an underlying emotional memory that was a reaction to the abandonment they had experienced as the early penal colony. This created in them an unconscious desire to have nothing to do with those who abandoned them.
+Beta-4 began as a penal colony. There were no prison structures built. Instead they were simply abandoned there. They were not left with a lot of equipment or knowledge. After a period of time they degenerated somewhat. Their population grew very rapidly and segmented itself. They later came together and began forming a planetary identity.
 
-After thousands of years of evolution, they developed a society that utilized technology. When they were approaching planetary consciousness, they then began to question the idea of whether to build devices to take themselves off the planet. The species pain was still there concerning their abandonment, so the drive to go back out into space was not strong. They had an intense curiosity to see what was out there, but at the same time the pain they felt thinking about it kept them from building any machines to take them off the planet.
+When they came together, they retained no knowledge of their origins except through mythology.
 
-Using the garden-hose analogy, because they were unwilling to look at this pain, they formed a blockage. This blockage stopped the natural flow of species evolution. The inhabitants of Beta-4 were ready at this point to be indoctrinated into the galactic community. The extraterrestrials who began coming to their planet knew it would be challenging to assimilate that planet to the greater reality. They knew there would be resistance.
+However, there was an underlying emotional memory that was a reaction to the abandonment they had experienced as the early penal colony. This created in them an unconscious desire to have nothing to do with those who abandoned them.
+
+After thousands of years of evolution, they developed a society that utilized technology.
+
+When they were approaching planetary consciousness, they then began to question the idea of whether to build devices to take themselves off the planet. The species pain was still there concerning their abandonment, so the drive to go back out into space was not strong. They had an intense curiosity to see what was out there, but at the same time the pain they felt thinking about it kept them from building any machines to take them off the planet.
+
+Using the garden-hose analogy, because they were unwilling to look at this pain, they formed a blockage. This blockage stopped the natural flow of species evolution. The inhabitants of Beta-4 were ready at this point to be indoctrinated into the galactic community. 
+
+The ETs who began coming to their planet knew it would be challenging to assimilate that planet to the greater reality. They knew there would be resistance.
 
 The ETs began simply by flying ships into areas where there were many people. The ships were never seen. Their focus in perception was so tight that the Betans literally could not perceive the reality of these ships.
 
-This was a period when there was still a lot of conflict going on between the Lyran and Vegan empires. The extraterrestrials who were attempting communication with Beta-4 were aware that there was a possible threat coming because of these conflicts. It was imperative that contact be made. However, they tried many different ways to make contact but were unsuccessful. They tried landing; they tried approaching people. What ensued between the ETs and the Betans could be compared to a comedy on your world. It was as if they could not speak the same language. Any conversations made between these ETs and the Betans created total, absolute confusion.
+This was a period when there was still a lot of conflict going on between the Lyran and Vegan empires. 
 
-From the point of view of the Betans, they were being talked to by a member of their own race. This member somehow was not able to communicate clearly. The Betan would simply walk away in confusion. The Betans would not see these ETs as being anything other than members of their own race. It was total limited vision. These encounters would shake the Betans very deeply internally, but because it was so abstract they would not discuss it amongst themselves. This phenomenon became something that could not enter the parameters of their reality.
+The ETs who were attempting communication with Beta-4 were aware that there was a possible threat coming because of these conflicts. It was imperative that contact be made. 
+
+However, they tried many different ways to make contact but were unsuccessful. They tried landing; they tried approaching people. What ensued between the ETs and the Betans could be compared to a comedy on your world. It was as if they could not speak the same language. Any conversations made between these ETs and the Betans created total, absolute confusion.
+
+From the point of view of the Betans, they were being talked to by a member of their own race. This member somehow was not able to communicate clearly. 
+
+The Betan would simply walk away in confusion. The Betans would not see these ETs as being anything other than members of their own race. It was total limited vision. These encounters would shake the Betans very deeply internally, but because it was so abstract they would not discuss it amongst themselves. This phenomenon became something that could not enter the parameters of their reality.
 
 Upon further consideration by the visiting ETs, it was understood that external attempts were fruitless. The next stage was to make internal attempts at communication. Originally the ETs had skipped the internal stages because they thought the external stages would be more effective. However, they realized that they needed to utilize more internal methods of communication. This is where it becomes very surreal.
 
 They began by entering the dream state of the Betans. Night after night every Betan was bombarded with dream imagery and communication from this ET intelligence. The Betans deliberately resisted this information, and a strain on their psyches was created. It got to the point where the pressure was so great that - using the garden-hose analogy - there had to be a bursting point.
 
-The bursting point manifested itself as what you call "poltergeist activity." Strange things began happening in the reality of just about every individual on the planet. First it began with the individuals who were more spiritual in nature because they were the more receptive. Then it happened to every member of society. Translating this into your reality, this poltergeist phenomenon would take the form of strange images on the television, confusing messages printed on computer screens, and bizarre recordings on magnetic tape. These manifestations were created by the Betans' own minds as they attempted to hold back the communication. The phenomenon was not created by the ETs themselves. The psychic energy the Betans were withholding was actually being channeled into other media through which the communication could occur.
+The bursting point manifested itself as what you call "poltergeist activity." Strange things began happening in the reality of just about every individual on the planet.
+
+First it began with the individuals who were more spiritual in nature because they were the more receptive. Then it happened to every member of society. Translating this into your reality, this poltergeist phenomenon would take the form of strange images on the television, confusing messages printed on computer screens, and bizarre recordings on magnetic tape. These manifestations were created by the Betans' own minds as they attempted to hold back the communication. The phenomenon was not created by the ETs themselves. The psychic energy the Betans were withholding was actually being channeled into other media through which the communication could occur.
 
 It got to the point where the stress became too much. When this occurred, the entire framework of their reality paradigm crumbled. It would be as if they were walking outside and everything was normal, and suddenly they felt a disorientation and then experienced a blackout or fainting spell; when they woke up, their reality paradigm was different. Suddenly they were able to see the ships. They were able to communicate between each other about what was going on. The ships remained in the distance for some time until individuals on Beta-4 were able to talk amongst themselves about the reality of this ET presence. Then the ETs began to come closer.
-{{< /l >}}
+
 
 {{< r a="Asker" >}}
 Did the Betans think they were going mad?
@@ -406,9 +437,10 @@ What is the reason for our denial?
 {{< /r >}}
 
 {{< l a="Sasha" >}}
-One reason is the remembrance of the pain that extraterrestrial contact has caused you in your past - the fears of abandonment, the desire for salvation, the dysfunctional family systems that you were a part of with your forefathers. It is a desire to resist that experience in order to keep the pain away.
+One reason is the remembrance of the pain that ET contact has caused you in your past - the fears of abandonment, the desire for salvation, the dysfunctional family systems that you were a part of with your forefathers. It is a desire to resist that experience in order to keep the pain away.
 
 For this reason we have given an example of two different civilizations and the processes they went through in getting themselves ready for contact. Your civilization is a combination of the two, though you will also incorporate more individualistic qualities toward your acceptance of contact because of your sociological development.
 
 We have also talked about how you as a terrestrial civilization are making first contact yourselves with another civilization - the Zeta Reticuli. It doesn't matter that they have come to you. You are opening contact with them by being who you are. You are initiating an intergalactic relationship by your agreement to interact with them. This agreement will continue. However, it will grow and change as you grow and change. Your evolution is intricately entwined.
 {{< /l >}}
+
